@@ -1,0 +1,23 @@
+<!doctype html>
+<!-- A small "trending lyrics" widget: paste it into any page. -->
+<meta charset="utf-8">
+<div id="lf-trending" style="font: 14px/1.5 system-ui, sans-serif; max-width: 360px">
+  <strong>Trending lyrics</strong>
+  <ol id="lf-list" style="padding-left: 1.4em; margin: .4em 0"></ol>
+  <small>Data: <a href="https://lyricsfeast.com/">LyricsFeast</a></small>
+</div>
+<script>
+fetch('https://lyricsfeast.com/charts/v1/trending.json')
+  .then(r => r.json())
+  .then(chart => {
+    const list = document.getElementById('lf-list');
+    chart.songs.slice(0, 10).forEach(s => {
+      const li = document.createElement('li');
+      const a = document.createElement('a');
+      a.href = s.lyrics_url;
+      a.textContent = s.title;
+      li.append(a, ' – ' + s.artist);
+      list.append(li);
+    });
+  });
+</script>
