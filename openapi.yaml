@@ -18,7 +18,7 @@ info:
     url: https://lyricsfeast.com/charts-api.html
     email: pablo@lyricsfeast.com
   x-logo:
-    url: https://lyricsfeast.com/apple-touch-icon.png
+    url: https://lyricsfeast.com/images/lyricsfeast-logo-500.png
 externalDocs:
   description: Documentation
   url: https://lyricsfeast.com/charts-api.html
