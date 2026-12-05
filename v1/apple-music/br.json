@@ -1,0 +1,1586 @@
+{
+    "title": "Apple Music most played: Brazil",
+    "description": "Apple Music's most played songs in Brazil on 2026-12-05, with each song's lyrics and translations on LyricsFeast.",
+    "updated": "2026-12-05T19:20:01Z",
+    "source": "Apple Music (chart positions and apple_music_url) and LyricsFeast (lyrics links)",
+    "attribution": "Please credit LyricsFeast (https://lyricsfeast.com/) with a link when you show this data.",
+    "docs": "https://lyricsfeast.com/charts-api.html",
+    "country": "br",
+    "chart_date": "2026-12-05",
+    "apple_notice": "Chart data from Apple Music. Link to Apple Music with apple_music_url when you show it.",
+    "songs": [
+        {
+            "rank": 1,
+            "title": "Pós (Ao Vivo)",
+            "artist": "Felipe e Rodrigo",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-pos-ao-vivo-lyrics-felipe-e-rodrigo.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-pos-ao-vivo-lyrics-felipe-e-rodrigo.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-pos-ao-vivo-von-felipe-e-rodrigo-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-pos-ao-vivo-testo-felipe-e-rodrigo-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-pos-ao-vivo-de-felipe-e-rodrigo-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-pos-ao-vivo-de-felipe-e-rodrigo-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-pos-ao-vivo-de-felipe-e-rodrigo-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/p%C3%B3s-ao-vivo/6815826568?i=6815826572&uo=4"
+        },
+        {
+            "rank": 2,
+            "title": "Resenha 011 (feat. DLIMA7, Davi Motta, Iguzin, MC Davi, Mc Don Juan, Gaab, MC Dricka & MC Mari)",
+            "artist": "DG e Batidão Stronda",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-resenha-011-feat-dlima7-davi-motta-iguzin-mc-davi-mc-don-juan-gaab-mc-dricka-mc-mari-lyrics-dg-e-batidao-stronda.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-resenha-011-feat-dlima7-davi-motta-iguzin-mc-davi-mc-don-juan-gaab-mc-dricka-mc-mari-lyrics-dg-e-batidao-stronda.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-resenha-011-feat-dlima7-davi-motta-iguzin-mc-davi-mc-don-juan-gaab-mc-dricka-mc-mari-von-dg-e-batidao-stronda-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-resenha-011-feat-dlima7-davi-motta-iguzin-mc-davi-mc-don-juan-gaab-mc-dricka-mc-mari-testo-dg-e-batidao-stronda-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-resenha-011-feat-dlima7-davi-motta-iguzin-mc-davi-mc-don-juan-gaab-mc-dricka-mc-mari-de-dg-e-batidao-stronda-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-resenha-011-feat-dlima7-davi-motta-iguzin-mc-davi-mc-don-juan-gaab-mc-dricka-mc-mari-de-dg-e-batidao-stronda-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-resenha-011-feat-dlima7-davi-motta-iguzin-mc-davi-mc-don-juan-gaab-mc-dricka-mc-mari-de-dg-e-batidao-stronda-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/br/album/resenha-011-feat-dlima7-davi-motta-iguzin-mc-davi-mc/6839342661?i=6839342666&uo=4"
+        },
+        {
+            "rank": 3,
+            "title": "BATE COXA",
+            "artist": "PEDRO SAMPAIO",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-bate-coxa-lyrics-pedro-sampaio.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-bate-coxa-lyrics-pedro-sampaio.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-bate-coxa-von-pedro-sampaio-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-bate-coxa-testo-pedro-sampaio-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-bate-coxa-de-pedro-sampaio-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-bate-coxa-de-pedro-sampaio-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-bate-coxa-de-pedro-sampaio-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/bate-coxa/6835719422?i=6835719611&uo=4"
+        },
+        {
+            "rank": 4,
+            "title": "Flower In A Hurricane",
+            "artist": "Justice",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-flower-in-a-hurricane-lyrics-justice.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-flower-in-a-hurricane-lyrics-justice.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-flower-in-a-hurricane-von-justice-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-flower-in-a-hurricane-testo-justice-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-flower-in-a-hurricane-de-justice-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-flower-in-a-hurricane-de-justice-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-flower-in-a-hurricane-de-justice-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/flower-in-a-hurricane/6812476961?i=6812477273&uo=4"
+        },
+        {
+            "rank": 5,
+            "title": "brand new chanel$",
+            "artist": "Slayyyter",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-brand-new-chanel-lyrics-slayyyter.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-brand-new-chanel-lyrics-slayyyter.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-brand-new-chanel-von-slayyyter-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-brand-new-chanel-testo-slayyyter-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-brand-new-chanel-de-slayyyter-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-brand-new-chanel-de-slayyyter-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-brand-new-chanel-de-slayyyter-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/br/album/brand-new-chanel%24/6793636947?i=6793636948&uo=4"
+        },
+        {
+            "rank": 6,
+            "title": "Housewife",
+            "artist": "Tate McRae",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-housewife-lyrics-tate-mcrae.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-housewife-lyrics-tate-mcrae.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-housewife-von-tate-mcrae-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-housewife-testo-tate-mcrae-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-housewife-de-tate-mcrae-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-housewife-de-tate-mcrae-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-housewife-de-tate-mcrae-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-housewife-песни-tate-mcrae-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-housewife-歌詞-tate-mcrae-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/housewife/6822497770?i=6822497774&uo=4"
+        },
+        {
+            "rank": 7,
+            "title": "Postinho de Gasolina",
+            "artist": "João Gustavo e Murilo",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-postinho-de-gasolina-lyrics-joao-gustavo-e-murilo.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-postinho-de-gasolina-lyrics-joao-gustavo-e-murilo.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-postinho-de-gasolina-von-joao-gustavo-e-murilo-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-postinho-de-gasolina-testo-joao-gustavo-e-murilo-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-postinho-de-gasolina-de-joao-gustavo-e-murilo-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-postinho-de-gasolina-de-joao-gustavo-e-murilo-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-postinho-de-gasolina-de-joao-gustavo-e-murilo-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/postinho-de-gasolina/6794359613?i=6794359884&uo=4"
+        },
+        {
+            "rank": 8,
+            "title": "Nocaute",
+            "artist": "Jorge & Mateus",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-nocaute-lyrics-jorge-mateus.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-nocaute-lyrics-jorge-mateus.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-nocaute-von-jorge-mateus-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-nocaute-testo-jorge-mateus-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-nocaute-de-jorge-mateus-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-nocaute-de-jorge-mateus-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-nocaute-de-jorge-mateus-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/nocaute/971393095?i=971393837&uo=4"
+        },
+        {
+            "rank": 9,
+            "title": "Geme Baixo (feat. DJ JOAO PEREIRA, Galdino & Honaiser)",
+            "artist": "MC Jvila",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-geme-baixo-feat-dj-joao-pereira-galdino-honaiser-lyrics-mc-jvila.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-geme-baixo-feat-dj-joao-pereira-galdino-honaiser-lyrics-mc-jvila.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-geme-baixo-feat-dj-joao-pereira-galdino-honaiser-von-mc-jvila-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-geme-baixo-feat-dj-joao-pereira-galdino-honaiser-testo-mc-jvila-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-geme-baixo-feat-dj-joao-pereira-galdino-honaiser-de-mc-jvila-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-geme-baixo-feat-dj-joao-pereira-galdino-honaiser-de-mc-jvila-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-geme-baixo-feat-dj-joao-pereira-galdino-honaiser-de-mc-jvila-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/br/album/geme-baixo-feat-dj-joao-pereira-galdino-honaiser/6818312371?i=6818312381&uo=4"
+        },
+        {
+            "rank": 11,
+            "title": "Nicole Kidman",
+            "artist": "ADÉLA",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-nicole-kidman-lyrics-adela.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-nicole-kidman-lyrics-adela.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-nicole-kidman-von-adela-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-nicole-kidman-testo-adela-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-nicole-kidman-de-adela-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-nicole-kidman-de-adela-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-nicole-kidman-de-adela-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-nicole-kidman-песни-adela-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-nicole-kidman-歌詞-adela-和訳.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/de/album/nicole-kidman/6792883860?i=6792884088&uo=4"
+        },
+        {
+            "rank": 12,
+            "title": "the cure",
+            "artist": "Olivia Rodrigo",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-the-cure-lyrics-olivia-rodrigo.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-the-cure-lyrics-olivia-rodrigo.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-the-cure-von-olivia-rodrigo-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-the-cure-testo-olivia-rodrigo-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-the-cure-de-olivia-rodrigo-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-the-cure-de-olivia-rodrigo-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-the-cure-de-olivia-rodrigo-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-the-cure-песни-olivia-rodrigo-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-the-cure-歌詞-olivia-rodrigo-和訳.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/de/album/the-cure/1889992111?i=1889992123&uo=4"
+        },
+        {
+            "rank": 13,
+            "title": "Whisky e Gelo (Acústico)",
+            "artist": "Zé Neto & Cristiano",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-whisky-e-gelo-acustico-lyrics-ze-neto-cristiano.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-whisky-e-gelo-acustico-lyrics-ze-neto-cristiano.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-whisky-e-gelo-acustico-von-ze-neto-cristiano-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-whisky-e-gelo-acustico-testo-ze-neto-cristiano-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-whisky-e-gelo-acustico-de-ze-neto-cristiano-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-whisky-e-gelo-acustico-de-ze-neto-cristiano-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-whisky-e-gelo-acustico-de-ze-neto-cristiano-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/whisky-e-gelo-ac%C3%BAstico/1449029649?i=1449030010&uo=4"
+        },
+        {
+            "rank": 14,
+            "title": "Mega Hair (Ao Vivo)",
+            "artist": "Netto Brito",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-mega-hair-ao-vivo-lyrics-netto-brito.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-mega-hair-ao-vivo-lyrics-netto-brito.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-mega-hair-ao-vivo-von-netto-brito-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-mega-hair-ao-vivo-testo-netto-brito-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-mega-hair-ao-vivo-de-netto-brito-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-mega-hair-ao-vivo-de-netto-brito-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-mega-hair-ao-vivo-de-netto-brito-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/mega-hair-ao-vivo/6807174941?i=6807174942&uo=4"
+        },
+        {
+            "rank": 15,
+            "title": "Resenha dos Amigos 2.0 ( Especial ) [feat. Ana Liz, Sofia Reis, Davi Motta & Camila Miranda]",
+            "artist": "DG e Batidão Stronda",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-resenha-dos-amigos-2-0-especial-feat-ana-liz-sofia-reis-davi-motta-camila-miranda-lyrics-dg-e-batidao-stronda.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-resenha-dos-amigos-2-0-especial-feat-ana-liz-sofia-reis-davi-motta-camila-miranda-lyrics-dg-e-batidao-stronda.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-resenha-dos-amigos-2-0-especial-feat-ana-liz-sofia-reis-davi-motta-camila-miranda-von-dg-e-batidao-stronda-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-resenha-dos-amigos-2-0-especial-feat-ana-liz-sofia-reis-davi-motta-camila-miranda-testo-dg-e-batidao-stronda-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-resenha-dos-amigos-2-0-especial-feat-ana-liz-sofia-reis-davi-motta-camila-miranda-de-dg-e-batidao-stronda-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-resenha-dos-amigos-2-0-especial-feat-ana-liz-sofia-reis-davi-motta-camila-miranda-de-dg-e-batidao-stronda-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-resenha-dos-amigos-2-0-especial-feat-ana-liz-sofia-reis-davi-motta-camila-miranda-de-dg-e-batidao-stronda-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/resenha-dos-amigos-2-0-especial-feat-ana-liz-sofia/6833130778?i=6833130782&uo=4"
+        },
+        {
+            "rank": 16,
+            "title": "nekromantik!",
+            "artist": "Slayyyter",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-nekromantik-lyrics-slayyyter.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-nekromantik-lyrics-slayyyter.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-nekromantik-von-slayyyter-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-nekromantik-testo-slayyyter-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-nekromantik-de-slayyyter-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-nekromantik-de-slayyyter-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-nekromantik-de-slayyyter-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/es/album/nekromantik/6818244685?i=6818244692&uo=4"
+        },
+        {
+            "rank": 17,
+            "title": "Cadeira Cativa (Ao Vivo)",
+            "artist": "Zé Neto & Cristiano",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-cadeira-cativa-ao-vivo-lyrics-ze-neto-cristiano.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-cadeira-cativa-ao-vivo-lyrics-ze-neto-cristiano.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-cadeira-cativa-ao-vivo-von-ze-neto-cristiano-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-cadeira-cativa-ao-vivo-testo-ze-neto-cristiano-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-cadeira-cativa-ao-vivo-de-ze-neto-cristiano-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-cadeira-cativa-ao-vivo-de-ze-neto-cristiano-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-cadeira-cativa-ao-vivo-de-ze-neto-cristiano-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/cadeira-cativa-ao-vivo/6774797126?i=6774797127&uo=4"
+        },
+        {
+            "rank": 18,
+            "title": "stupid song",
+            "artist": "Olivia Rodrigo",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-stupid-song-lyrics-olivia-rodrigo.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-stupid-song-lyrics-olivia-rodrigo.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-stupid-song-von-olivia-rodrigo-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-stupid-song-testo-olivia-rodrigo-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-stupid-song-de-olivia-rodrigo-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-stupid-song-de-olivia-rodrigo-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-stupid-song-de-olivia-rodrigo-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-stupid-song-песни-olivia-rodrigo-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-stupid-song-歌詞-olivia-rodrigo-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/stupid-song/1889992111?i=1889992115&uo=4"
+        },
+        {
+            "rank": 19,
+            "title": "Puxa o Lança (feat. Honaiser, Nagalli, Stick & Toledo)",
+            "artist": "MC Jvila",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-puxa-o-lanca-feat-honaiser-nagalli-stick-toledo-lyrics-mc-jvila.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-puxa-o-lanca-feat-honaiser-nagalli-stick-toledo-lyrics-mc-jvila.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-puxa-o-lanca-feat-honaiser-nagalli-stick-toledo-von-mc-jvila-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-puxa-o-lanca-feat-honaiser-nagalli-stick-toledo-testo-mc-jvila-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-puxa-o-lanca-feat-honaiser-nagalli-stick-toledo-de-mc-jvila-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-puxa-o-lanca-feat-honaiser-nagalli-stick-toledo-de-mc-jvila-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-puxa-o-lanca-feat-honaiser-nagalli-stick-toledo-de-mc-jvila-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/br/album/puxa-o-lan%C3%A7a-feat-honaiser-nagalli-stick-toledo/6804034288?i=6804034298&uo=4"
+        },
+        {
+            "rank": 20,
+            "title": "Eu Te Seguro (Ao Vivo)",
+            "artist": "Panda",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-eu-te-seguro-ao-vivo-lyrics-panda.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-eu-te-seguro-ao-vivo-lyrics-panda.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-eu-te-seguro-ao-vivo-von-panda-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-eu-te-seguro-ao-vivo-testo-panda-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-eu-te-seguro-ao-vivo-de-panda-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-eu-te-seguro-ao-vivo-de-panda-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-eu-te-seguro-ao-vivo-de-panda-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/eu-te-seguro-ao-vivo/1838576009?i=1838576011&uo=4"
+        },
+        {
+            "rank": 21,
+            "title": "JETSKI",
+            "artist": "PEDRO SAMPAIO",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-jetski-lyrics-pedro-sampaio.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-jetski-lyrics-pedro-sampaio.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-jetski-von-pedro-sampaio-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-jetski-testo-pedro-sampaio-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-jetski-de-pedro-sampaio-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-jetski-de-pedro-sampaio-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-jetski-de-pedro-sampaio-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/br/album/jetski/1860312605?i=1860312608&uo=4"
+        },
+        {
+            "rank": 22,
+            "title": "hate that i made you love me",
+            "artist": "Ariana Grande",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-hate-that-i-made-you-love-me-lyrics-ariana-grande.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-hate-that-i-made-you-love-me-lyrics-ariana-grande.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-hate-that-i-made-you-love-me-von-ariana-grande-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-hate-that-i-made-you-love-me-testo-ariana-grande-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-hate-that-i-made-you-love-me-de-ariana-grande-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-hate-that-i-made-you-love-me-de-ariana-grande-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-hate-that-i-made-you-love-me-de-ariana-grande-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/hate-that-i-made-you-love-me/1895420989?i=6763656876&uo=4"
+        },
+        {
+            "rank": 23,
+            "title": "Ain't In LA",
+            "artist": "ADÉLA",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-ain-t-in-la-lyrics-adela.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-ain-t-in-la-lyrics-adela.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-ain-t-in-la-von-adela-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-ain-t-in-la-testo-adela-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-ain-t-in-la-de-adela-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-ain-t-in-la-de-adela-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-ain-t-in-la-de-adela-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/de/album/aint-in-la/6792883860?i=6792884101&uo=4"
+        },
+        {
+            "rank": 24,
+            "title": "Melhor Que Muita Gente (O Copo Não Mente)",
+            "artist": "Israel & Rodolffo",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-melhor-que-muita-gente-o-copo-nao-mente-lyrics-israel-rodolffo.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-melhor-que-muita-gente-o-copo-nao-mente-lyrics-israel-rodolffo.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-melhor-que-muita-gente-o-copo-nao-mente-von-israel-rodolffo-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-melhor-que-muita-gente-o-copo-nao-mente-testo-israel-rodolffo-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-melhor-que-muita-gente-o-copo-nao-mente-de-israel-rodolffo-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-melhor-que-muita-gente-o-copo-nao-mente-de-israel-rodolffo-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-melhor-que-muita-gente-o-copo-nao-mente-de-israel-rodolffo-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/melhor-que-muita-gente-o-copo-n%C3%A3o-mente/1579983501?i=1579983762&uo=4"
+        },
+        {
+            "rank": 25,
+            "title": "hey boyyy",
+            "artist": "Slayyyter",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-hey-boyyy-lyrics-slayyyter.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-hey-boyyy-lyrics-slayyyter.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-hey-boyyy-von-slayyyter-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-hey-boyyy-testo-slayyyter-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-hey-boyyy-de-slayyyter-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-hey-boyyy-de-slayyyter-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-hey-boyyy-de-slayyyter-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/hey-boyyy/6818244685?i=6818244697&uo=4"
+        },
+        {
+            "rank": 26,
+            "title": "P do Pecado (Ao Vivo)",
+            "artist": "Grupo Menos É Mais",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-p-do-pecado-ao-vivo-lyrics-grupo-menos-e-mais.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-p-do-pecado-ao-vivo-lyrics-grupo-menos-e-mais.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-p-do-pecado-ao-vivo-von-grupo-menos-e-mais-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-p-do-pecado-ao-vivo-testo-grupo-menos-e-mais-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-p-do-pecado-ao-vivo-de-grupo-menos-e-mais-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-p-do-pecado-ao-vivo-de-grupo-menos-e-mais-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-p-do-pecado-ao-vivo-de-grupo-menos-e-mais-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/p-do-pecado-ao-vivo/1809247774?i=1809247776&uo=4"
+        },
+        {
+            "rank": 27,
+            "title": "$$$",
+            "artist": "Slayyyter",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-song-6818244691-lyrics-slayyyter.html",
+            "pages": {},
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/es/album/%24%24%24/6818244685?i=6818244691&uo=4"
+        },
+        {
+            "rank": 28,
+            "title": "Ordinary",
+            "artist": "Alex Warren",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-ordinary-lyrics-alex-warren.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-ordinary-lyrics-alex-warren.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-ordinary-von-alex-warren-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-ordinary-testo-alex-warren-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-ordinary-de-alex-warren-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-ordinary-de-alex-warren-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-ordinary-de-alex-warren-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/ordinary/1793663382?i=1793663645&uo=4"
+        },
+        {
+            "rank": 29,
+            "title": "Cuida do Pet (feat. Mc Negão Original, DU'L & Dj Aladin GDB)",
+            "artist": "Oldilla",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-cuida-do-pet-feat-mc-negao-original-du-l-dj-aladin-gdb-lyrics-oldilla.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-cuida-do-pet-feat-mc-negao-original-du-l-dj-aladin-gdb-lyrics-oldilla.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-cuida-do-pet-feat-mc-negao-original-du-l-dj-aladin-gdb-von-oldilla-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-cuida-do-pet-feat-mc-negao-original-du-l-dj-aladin-gdb-testo-oldilla-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-cuida-do-pet-feat-mc-negao-original-du-l-dj-aladin-gdb-de-oldilla-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-cuida-do-pet-feat-mc-negao-original-du-l-dj-aladin-gdb-de-oldilla-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-cuida-do-pet-feat-mc-negao-original-du-l-dj-aladin-gdb-de-oldilla-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/br/album/cuida-do-pet-feat-mc-neg%C3%A3o-original-dul-dj-aladin-gdb/6766616262?i=6766616374&uo=4"
+        },
+        {
+            "rank": 30,
+            "title": "Foi por Conveniência",
+            "artist": "Marília Mendonça",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-foi-por-conveniencia-lyrics-marilia-mendonca.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-foi-por-conveniencia-lyrics-marilia-mendonca.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-foi-por-conveniencia-von-marilia-mendonca-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-foi-por-conveniencia-testo-marilia-mendonca-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-foi-por-conveniencia-de-marilia-mendonca-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-foi-por-conveniencia-de-marilia-mendonca-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-foi-por-conveniencia-de-marilia-mendonca-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/foi-por-conveni%C3%AAncia/1572920010?i=1572920324&uo=4"
+        },
+        {
+            "rank": 31,
+            "title": "DESFILE BÉLICO",
+            "artist": "TOKIODK",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-desfile-belico-lyrics-tokiodk.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-desfile-belico-lyrics-tokiodk.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-desfile-belico-von-tokiodk-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-desfile-belico-testo-tokiodk-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-desfile-belico-de-tokiodk-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-desfile-belico-de-tokiodk-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-desfile-belico-de-tokiodk-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/desfile-b%C3%A9lico/6829088987?i=6829089538&uo=4"
+        },
+        {
+            "rank": 32,
+            "title": "Flash (Minha Mente)",
+            "artist": "Hugo & Guilherme",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-flash-minha-mente-lyrics-hugo-guilherme.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-flash-minha-mente-lyrics-hugo-guilherme.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-flash-minha-mente-von-hugo-guilherme-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-flash-minha-mente-testo-hugo-guilherme-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-flash-minha-mente-de-hugo-guilherme-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-flash-minha-mente-de-hugo-guilherme-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-flash-minha-mente-de-hugo-guilherme-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/flash-minha-mente/6817938057?i=6817938389&uo=4"
+        },
+        {
+            "rank": 33,
+            "title": "parking lot",
+            "artist": "Slayyyter",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-parking-lot-lyrics-slayyyter.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-parking-lot-lyrics-slayyyter.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-parking-lot-von-slayyyter-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-parking-lot-testo-slayyyter-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-parking-lot-de-slayyyter-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-parking-lot-de-slayyyter-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-parking-lot-de-slayyyter-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/es/album/parking-lot/6818244685?i=6818244700&uo=4"
+        },
+        {
+            "rank": 34,
+            "title": "Você Já Sabe",
+            "artist": "Anitta",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-voce-ja-sabe-lyrics-anitta.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-voce-ja-sabe-lyrics-anitta.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-voce-ja-sabe-von-anitta-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-voce-ja-sabe-testo-anitta-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-voce-ja-sabe-de-anitta-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-voce-ja-sabe-de-anitta-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-voce-ja-sabe-de-anitta-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/voc%C3%AA-j%C3%A1-sabe/6793770395?i=6793770617&uo=4"
+        },
+        {
+            "rank": 35,
+            "title": "i think he's got a girl",
+            "artist": "Slayyyter",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-i-think-he-s-got-a-girl-lyrics-slayyyter.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-i-think-he-s-got-a-girl-lyrics-slayyyter.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-i-think-he-s-got-a-girl-von-slayyyter-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-i-think-he-s-got-a-girl-testo-slayyyter-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-i-think-he-s-got-a-girl-de-slayyyter-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-i-think-he-s-got-a-girl-de-slayyyter-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-i-think-he-s-got-a-girl-de-slayyyter-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/i-think-hes-got-a-girl/6818244685?i=6818244694&uo=4"
+        },
+        {
+            "rank": 36,
+            "title": "Última Saudade (Ao Vivo)",
+            "artist": "Henrique & Juliano",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-ultima-saudade-ao-vivo-lyrics-henrique-juliano.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-ultima-saudade-ao-vivo-lyrics-henrique-juliano.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-ultima-saudade-ao-vivo-von-henrique-juliano-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-ultima-saudade-ao-vivo-testo-henrique-juliano-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-ultima-saudade-ao-vivo-de-henrique-juliano-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-ultima-saudade-ao-vivo-de-henrique-juliano-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-ultima-saudade-ao-vivo-de-henrique-juliano-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/%C3%BAltima-saudade-ao-vivo/1881788120?i=1881788123&uo=4"
+        },
+        {
+            "rank": 37,
+            "title": "Flash (Ao Vivo)",
+            "artist": "Hugo & Guilherme",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-flash-ao-vivo-lyrics-hugo-guilherme.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-flash-ao-vivo-lyrics-hugo-guilherme.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-flash-ao-vivo-von-hugo-guilherme-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-flash-ao-vivo-testo-hugo-guilherme-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-flash-ao-vivo-de-hugo-guilherme-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-flash-ao-vivo-de-hugo-guilherme-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-flash-ao-vivo-de-hugo-guilherme-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/flash-ao-vivo/6797688529?i=6797688530&uo=4"
+        },
+        {
+            "rank": 38,
+            "title": "Arruma Um Bão",
+            "artist": "Israel & Rodolffo",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-arruma-um-bao-lyrics-israel-rodolffo.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-arruma-um-bao-lyrics-israel-rodolffo.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-arruma-um-bao-von-israel-rodolffo-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-arruma-um-bao-testo-israel-rodolffo-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-arruma-um-bao-de-israel-rodolffo-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-arruma-um-bao-de-israel-rodolffo-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-arruma-um-bao-de-israel-rodolffo-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/arruma-um-b%C3%A3o/1769640067?i=1769640075&uo=4"
+        },
+        {
+            "rank": 39,
+            "title": "Apaga Apaga Apaga (Ao Vivo)",
+            "artist": "Danilo e Davi",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-apaga-apaga-apaga-ao-vivo-lyrics-danilo-e-davi.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-apaga-apaga-apaga-ao-vivo-lyrics-danilo-e-davi.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-apaga-apaga-apaga-ao-vivo-von-danilo-e-davi-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-apaga-apaga-apaga-ao-vivo-testo-danilo-e-davi-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-apaga-apaga-apaga-ao-vivo-de-danilo-e-davi-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-apaga-apaga-apaga-ao-vivo-de-danilo-e-davi-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-apaga-apaga-apaga-ao-vivo-de-danilo-e-davi-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/apaga-apaga-apaga-ao-vivo/1759670683?i=1759670687&uo=4"
+        },
+        {
+            "rank": 40,
+            "title": "crank 2",
+            "artist": "Slayyyter",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-crank-2-lyrics-slayyyter.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-crank-2-lyrics-slayyyter.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-crank-2-von-slayyyter-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-crank-2-testo-slayyyter-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-crank-2-de-slayyyter-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-crank-2-de-slayyyter-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-crank-2-de-slayyyter-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/crank-2/6808004133?i=6808004347&uo=4"
+        },
+        {
+            "rank": 41,
+            "title": "Man I Need",
+            "artist": "Olivia Dean",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-man-i-need-lyrics-olivia-dean.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-man-i-need-lyrics-olivia-dean.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-man-i-need-von-olivia-dean-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-man-i-need-testo-olivia-dean-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-man-i-need-de-olivia-dean-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-man-i-need-de-olivia-dean-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-man-i-need-de-olivia-dean-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/man-i-need/1817609404?i=1817609509&uo=4"
+        },
+        {
+            "rank": 42,
+            "title": "Primavera",
+            "artist": "Jorge & Mateus",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-primavera-lyrics-jorge-mateus.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-primavera-lyrics-jorge-mateus.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-primavera-von-jorge-mateus-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-primavera-testo-jorge-mateus-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-primavera-de-jorge-mateus-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-primavera-de-jorge-mateus-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-primavera-de-jorge-mateus-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/primavera/6821138420?i=6821138704&uo=4"
+        },
+        {
+            "rank": 43,
+            "title": "Peão Todo Tatuado",
+            "artist": "Jeninho",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-peao-todo-tatuado-lyrics-jeninho.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-peao-todo-tatuado-lyrics-jeninho.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-peao-todo-tatuado-von-jeninho-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-peao-todo-tatuado-testo-jeninho-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-peao-todo-tatuado-de-jeninho-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-peao-todo-tatuado-de-jeninho-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-peao-todo-tatuado-de-jeninho-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/pe%C3%A3o-todo-tatuado/1884169310?i=1884169311&uo=4"
+        },
+        {
+            "rank": 44,
+            "title": "O Que Eu Faço Amanhã (Ao Vivo)",
+            "artist": "Ferrugem",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-o-que-eu-faco-amanha-ao-vivo-lyrics-ferrugem.html",
+            "pages": {},
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/o-que-eu-fa%C3%A7o-amanh%C3%A3-ao-vivo/6837047996?i=6837048022&uo=4"
+        },
+        {
+            "rank": 45,
+            "title": "Molhando o Volante",
+            "artist": "Jorge & Mateus",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-molhando-o-volante-lyrics-jorge-mateus.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-molhando-o-volante-lyrics-jorge-mateus.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-molhando-o-volante-von-jorge-mateus-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-molhando-o-volante-testo-jorge-mateus-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-molhando-o-volante-de-jorge-mateus-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-molhando-o-volante-de-jorge-mateus-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-molhando-o-volante-de-jorge-mateus-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/molhando-o-volante/1597533611?i=1597533613&uo=4"
+        },
+        {
+            "rank": 46,
+            "title": "Posso Até Não Te Dar Flores (feat. DJ DAVI DOGDOG)",
+            "artist": "MC Meno K",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-posso-ate-nao-te-dar-flores-feat-dj-davi-dogdog-lyrics-mc-meno-k.html",
+            "pages": {},
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/br/album/posso-at%C3%A9-n%C3%A3o-te-dar-flores-feat-dj-davi-dogdog/1880033669?i=1880033670&uo=4"
+        },
+        {
+            "rank": 47,
+            "title": "Wonderwall (Remastered)",
+            "artist": "Oasis",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-wonderwall-remastered-lyrics-oasis.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-wonderwall-remastered-lyrics-oasis.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-wonderwall-remastered-von-oasis-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-wonderwall-remastered-testo-oasis-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-wonderwall-remastered-de-oasis-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-wonderwall-remastered-de-oasis-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-wonderwall-remastered-de-oasis-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/wonderwall-remastered/895127002?i=895127012&uo=4"
+        },
+        {
+            "rank": 48,
+            "title": "perfect woman",
+            "artist": "Slayyyter",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-perfect-woman-lyrics-slayyyter.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-perfect-woman-lyrics-slayyyter.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-perfect-woman-von-slayyyter-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-perfect-woman-testo-slayyyter-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-perfect-woman-de-slayyyter-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-perfect-woman-de-slayyyter-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-perfect-woman-de-slayyyter-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/perfect-woman/6818244685?i=6818244701&uo=4"
+        },
+        {
+            "rank": 49,
+            "title": "Expectativa x Realidade",
+            "artist": "Matheus & Kauan",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-expectativa-x-realidade-lyrics-matheus-kauan.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-expectativa-x-realidade-lyrics-matheus-kauan.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-expectativa-x-realidade-von-matheus-kauan-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-expectativa-x-realidade-testo-matheus-kauan-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-expectativa-x-realidade-de-matheus-kauan-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-expectativa-x-realidade-de-matheus-kauan-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-expectativa-x-realidade-de-matheus-kauan-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/expectativa-x-realidade/1572917954?i=1572917957&uo=4"
+        },
+        {
+            "rank": 50,
+            "title": "Além da Cama (Ao Vivo)",
+            "artist": "Ferrugem",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-alem-da-cama-ao-vivo-lyrics-ferrugem.html",
+            "pages": {},
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/al%C3%A9m-da-cama-ao-vivo/6837047996?i=6837048017&uo=4"
+        },
+        {
+            "rank": 51,
+            "title": "Go Easy",
+            "artist": "Dua Lipa",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-go-easy-lyrics-dua-lipa.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-go-easy-lyrics-dua-lipa.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-go-easy-von-dua-lipa-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-go-easy-testo-dua-lipa-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-go-easy-de-dua-lipa-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-go-easy-de-dua-lipa-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-go-easy-de-dua-lipa-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/go-easy/6812476961?i=6812477282&uo=4"
+        },
+        {
+            "rank": 52,
+            "title": "Devagarinho",
+            "artist": "Wesley Safadão",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-devagarinho-lyrics-wesley-safadao.html",
+            "pages": {},
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/devagarinho/6841765995?i=6841765998&uo=4"
+        },
+        {
+            "rank": 53,
+            "title": "Plano C (Ao Vivo)",
+            "artist": "Zé Neto & Cristiano",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-plano-c-ao-vivo-lyrics-ze-neto-cristiano.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-plano-c-ao-vivo-lyrics-ze-neto-cristiano.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-plano-c-ao-vivo-von-ze-neto-cristiano-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-plano-c-ao-vivo-testo-ze-neto-cristiano-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-plano-c-ao-vivo-de-ze-neto-cristiano-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-plano-c-ao-vivo-de-ze-neto-cristiano-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-plano-c-ao-vivo-de-ze-neto-cristiano-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/plano-c-ao-vivo/6774797126?i=6774797684&uo=4"
+        },
+        {
+            "rank": 55,
+            "title": "Beauty and a Beat (feat. Nicki Minaj)",
+            "artist": "Justin Bieber",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-beauty-and-a-beat-feat-nicki-minaj-lyrics-justin-bieber.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-beauty-and-a-beat-feat-nicki-minaj-lyrics-justin-bieber.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-beauty-and-a-beat-feat-nicki-minaj-von-justin-bieber-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-beauty-and-a-beat-feat-nicki-minaj-testo-justin-bieber-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-beauty-and-a-beat-feat-nicki-minaj-de-justin-bieber-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-beauty-and-a-beat-feat-nicki-minaj-de-justin-bieber-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-beauty-and-a-beat-feat-nicki-minaj-de-justin-bieber-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/beauty-and-a-beat-feat-nicki-minaj/1440650852?i=1440650961&uo=4"
+        },
+        {
+            "rank": 56,
+            "title": "Tá Pedindo Toma",
+            "artist": "MC Leozinho Zs",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-ta-pedindo-toma-lyrics-mc-leozinho-zs.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-ta-pedindo-toma-lyrics-mc-leozinho-zs.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-ta-pedindo-toma-von-mc-leozinho-zs-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-ta-pedindo-toma-testo-mc-leozinho-zs-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-ta-pedindo-toma-de-mc-leozinho-zs-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-ta-pedindo-toma-de-mc-leozinho-zs-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-ta-pedindo-toma-de-mc-leozinho-zs-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/br/album/t%C3%A1-pedindo-toma/6782224719?i=6782225004&uo=4"
+        },
+        {
+            "rank": 57,
+            "title": "Stop The Wedding!",
+            "artist": "Ashe",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-stop-the-wedding-lyrics-ashe.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-stop-the-wedding-lyrics-ashe.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-stop-the-wedding-von-ashe-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-stop-the-wedding-testo-ashe-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-stop-the-wedding-de-ashe-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-stop-the-wedding-de-ashe-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-stop-the-wedding-de-ashe-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-stop-the-wedding-песни-ashe-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-stop-the-wedding-歌詞-ashe-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/stop-the-wedding/6795697684?i=6795697687&uo=4"
+        },
+        {
+            "rank": 58,
+            "title": "Die With A Smile",
+            "artist": "Lady Gaga",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-die-with-a-smile-lyrics-lady-gaga.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-die-with-a-smile-lyrics-lady-gaga.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-die-with-a-smile-von-lady-gaga-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-die-with-a-smile-testo-lady-gaga-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-die-with-a-smile-de-lady-gaga-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-die-with-a-smile-de-lady-gaga-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-die-with-a-smile-de-lady-gaga-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/die-with-a-smile/1762656724?i=1762656732&uo=4"
+        },
+        {
+            "rank": 59,
+            "title": "DANCE...",
+            "artist": "Slayyyter",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-dance-lyrics-slayyyter.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-dance-lyrics-slayyyter.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-dance-von-slayyyter-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-dance-testo-slayyyter-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-dance-de-slayyyter-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-dance-de-slayyyter-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-dance-de-slayyyter-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/br/album/dance/1867530577?i=1867531306&uo=4"
+        },
+        {
+            "rank": 60,
+            "title": "Sweet Child O' Mine",
+            "artist": "Guns N Roses",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-sweet-child-o-mine-lyrics-guns-n-roses.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-sweet-child-o-mine-lyrics-guns-n-roses.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-sweet-child-o-mine-von-guns-n-roses-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-sweet-child-o-mine-testo-guns-n-roses-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-sweet-child-o-mine-de-guns-n-roses-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-sweet-child-o-mine-de-guns-n-roses-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-sweet-child-o-mine-de-guns-n-roses-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/sweet-child-o-mine/1377826053?i=1377826892&uo=4"
+        },
+        {
+            "rank": 61,
+            "title": "New Rules",
+            "artist": "Dua Lipa",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-new-rules-lyrics-dua-lipa.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-new-rules-lyrics-dua-lipa.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-new-rules-von-dua-lipa-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-new-rules-testo-dua-lipa-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-new-rules-de-dua-lipa-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-new-rules-de-dua-lipa-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-new-rules-de-dua-lipa-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-new-rules-песни-dua-lipa-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-new-rules-歌詞-dua-lipa-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/new-rules/1228739599?i=1228739609&uo=4"
+        },
+        {
+            "rank": 62,
+            "title": "Choosin' Texas",
+            "artist": "Ella Langley",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-choosin-texas-lyrics-ella-langley.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-choosin-texas-lyrics-ella-langley.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-choosin-texas-von-ella-langley-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-choosin-texas-testo-ella-langley-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-choosin-texas-de-ella-langley-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-choosin-texas-de-ella-langley-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-choosin-texas-de-ella-langley-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-choosin-texas-песни-ella-langley-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-choosin-texas-歌詞-ella-langley-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150&uo=4"
+        },
+        {
+            "rank": 63,
+            "title": "*hymn*",
+            "artist": "Slayyyter",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-hymn-lyrics-slayyyter.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-hymn-lyrics-slayyyter.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-hymn-von-slayyyter-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-hymn-testo-slayyyter-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-hymn-de-slayyyter-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-hymn-de-slayyyter-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-hymn-de-slayyyter-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/hymn/6818244685?i=6818244702&uo=4"
+        },
+        {
+            "rank": 64,
+            "title": "In The End",
+            "artist": "Linkin Park",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-in-the-end-lyrics-linkin-park.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-in-the-end-lyrics-linkin-park.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-in-the-end-von-linkin-park-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-in-the-end-testo-linkin-park-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-in-the-end-de-linkin-park-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-in-the-end-de-linkin-park-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-in-the-end-de-linkin-park-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-in-the-end-песни-linkin-park-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-in-the-end-歌詞-linkin-park-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/in-the-end/590431776?i=590431785&uo=4"
+        },
+        {
+            "rank": 66,
+            "title": "SEQUÊNCIA FEITICEIRA (feat. MC Nito)",
+            "artist": "PEDRO SAMPAIO",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-sequencia-feiticeira-feat-mc-nito-lyrics-pedro-sampaio.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-sequencia-feiticeira-feat-mc-nito-lyrics-pedro-sampaio.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-sequencia-feiticeira-feat-mc-nito-von-pedro-sampaio-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-sequencia-feiticeira-feat-mc-nito-testo-pedro-sampaio-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-sequencia-feiticeira-feat-mc-nito-de-pedro-sampaio-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-sequencia-feiticeira-feat-mc-nito-de-pedro-sampaio-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-sequencia-feiticeira-feat-mc-nito-de-pedro-sampaio-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/sequ%C3%AAncia-feiticeira-feat-mc-nito/1833592435?i=1833592436&uo=4"
+        },
+        {
+            "rank": 67,
+            "title": "Sal Grosso",
+            "artist": "Anitta",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-sal-grosso-lyrics-anitta.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-sal-grosso-lyrics-anitta.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-sal-grosso-von-anitta-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-sal-grosso-testo-anitta-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-sal-grosso-de-anitta-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-sal-grosso-de-anitta-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-sal-grosso-de-anitta-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/sal-grosso/6793770395?i=6793770624&uo=4"
+        },
+        {
+            "rank": 68,
+            "title": "So Easy (To Fall In Love)",
+            "artist": "Olivia Dean",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-so-easy-to-fall-in-love-lyrics-olivia-dean.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-so-easy-to-fall-in-love-lyrics-olivia-dean.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-so-easy-to-fall-in-love-von-olivia-dean-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-so-easy-to-fall-in-love-testo-olivia-dean-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-so-easy-to-fall-in-love-de-olivia-dean-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-so-easy-to-fall-in-love-de-olivia-dean-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-so-easy-to-fall-in-love-de-olivia-dean-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/so-easy-to-fall-in-love/1817609404?i=1817609507&uo=4"
+        },
+        {
+            "rank": 69,
+            "title": "7 Rings",
+            "artist": "Ariana Grande",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-7-rings-lyrics-ariana-grande.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-7-rings-lyrics-ariana-grande.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-7-rings-von-ariana-grande-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-7-rings-testo-ariana-grande-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-7-rings-de-ariana-grande-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-7-rings-de-ariana-grande-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-7-rings-de-ariana-grande-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-7-rings-песни-ariana-grande-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-7-rings-歌詞-ariana-grande-和訳.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/br/album/7-rings/1450330588?i=1450330685&uo=4"
+        },
+        {
+            "rank": 70,
+            "title": "Paraquedas (feat. Gusttavo Lima)",
+            "artist": "Matheus & Kauan",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-paraquedas-feat-gusttavo-lima-lyrics-matheus-kauan.html",
+            "pages": {},
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/paraquedas-feat-gusttavo-lima/1815515096?i=1815515099&uo=4"
+        },
+        {
+            "rank": 71,
+            "title": "Pirulito Vermelho",
+            "artist": "Diego & Victor Hugo",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-pirulito-vermelho-lyrics-diego-victor-hugo.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-pirulito-vermelho-lyrics-diego-victor-hugo.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-pirulito-vermelho-von-diego-victor-hugo-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-pirulito-vermelho-testo-diego-victor-hugo-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-pirulito-vermelho-de-diego-victor-hugo-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-pirulito-vermelho-de-diego-victor-hugo-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-pirulito-vermelho-de-diego-victor-hugo-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/pirulito-vermelho/1691209647?i=1691209649&uo=4"
+        },
+        {
+            "rank": 72,
+            "title": "Tempo Perdido",
+            "artist": "Legião Urbana",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-tempo-perdido-lyrics-legião-urbana.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-tempo-perdido-lyrics-legião-urbana.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-tempo-perdido-von-legião-urbana-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-tempo-perdido-testo-legião-urbana-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-tempo-perdido-de-legião-urbana-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-tempo-perdido-de-legião-urbana-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-tempo-perdido-de-legião-urbana-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-tempo-perdido-песни-legião-urbana-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-tempo-perdido-歌詞-legião-urbana-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/tempo-perdido/713514746?i=713514810&uo=4"
+        },
+        {
+            "rank": 74,
+            "title": "drop dead",
+            "artist": "Olivia Rodrigo",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-drop-dead-lyrics-olivia-rodrigo.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-drop-dead-lyrics-olivia-rodrigo.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-drop-dead-von-olivia-rodrigo-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-drop-dead-testo-olivia-rodrigo-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-drop-dead-de-olivia-rodrigo-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-drop-dead-de-olivia-rodrigo-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-drop-dead-de-olivia-rodrigo-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/drop-dead/1889992111?i=1889992113&uo=4"
+        },
+        {
+            "rank": 75,
+            "title": "Sign Of The Times",
+            "artist": "Harry Styles",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-sign-of-the-times-lyrics-harry-styles.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-sign-of-the-times-lyrics-harry-styles.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-sign-of-the-times-von-harry-styles-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-sign-of-the-times-testo-harry-styles-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-sign-of-the-times-de-harry-styles-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-sign-of-the-times-de-harry-styles-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-sign-of-the-times-de-harry-styles-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-sign-of-the-times-песни-harry-styles-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-sign-of-the-times-歌詞-harry-styles-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/sign-of-the-times/1226034336?i=1226034393&uo=4"
+        },
+        {
+            "rank": 76,
+            "title": "Pela Última Vez (Ao Vivo)",
+            "artist": "Grupo Menos É Mais",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-pela-ultima-vez-ao-vivo-lyrics-grupo-menos-e-mais.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-pela-ultima-vez-ao-vivo-lyrics-grupo-menos-e-mais.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-pela-ultima-vez-ao-vivo-von-grupo-menos-e-mais-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-pela-ultima-vez-ao-vivo-testo-grupo-menos-e-mais-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-pela-ultima-vez-ao-vivo-de-grupo-menos-e-mais-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-pela-ultima-vez-ao-vivo-de-grupo-menos-e-mais-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-pela-ultima-vez-ao-vivo-de-grupo-menos-e-mais-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/pela-%C3%BAltima-vez-ao-vivo/1832056208?i=1832056420&uo=4"
+        },
+        {
+            "rank": 77,
+            "title": "Coração Partido (Corazón Partío) [Ao Vivo]",
+            "artist": "Grupo Menos É Mais",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-coracao-partido-corazon-partio-ao-vivo-lyrics-grupo-menos-e-mais.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-coracao-partido-corazon-partio-ao-vivo-lyrics-grupo-menos-e-mais.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-coracao-partido-corazon-partio-ao-vivo-von-grupo-menos-e-mais-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-coracao-partido-corazon-partio-ao-vivo-testo-grupo-menos-e-mais-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-coracao-partido-corazon-partio-ao-vivo-de-grupo-menos-e-mais-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-coracao-partido-corazon-partio-ao-vivo-de-grupo-menos-e-mais-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-coracao-partido-corazon-partio-ao-vivo-de-grupo-menos-e-mais-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/cora%C3%A7%C3%A3o-partido-coraz%C3%B3n-part%C3%ADo-ao-vivo/1763712154?i=1763712155&uo=4"
+        },
+        {
+            "rank": 78,
+            "title": "Tubarões (Ao Vivo)",
+            "artist": "Diego & Victor Hugo",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-tubaroes-ao-vivo-lyrics-diego-victor-hugo.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-tubaroes-ao-vivo-lyrics-diego-victor-hugo.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-tubaroes-ao-vivo-von-diego-victor-hugo-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-tubaroes-ao-vivo-testo-diego-victor-hugo-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-tubaroes-ao-vivo-de-diego-victor-hugo-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-tubaroes-ao-vivo-de-diego-victor-hugo-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-tubaroes-ao-vivo-de-diego-victor-hugo-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/tubar%C3%B5es-ao-vivo/1852125136?i=1852125137&uo=4"
+        },
+        {
+            "rank": 79,
+            "title": "Mon Amour",
+            "artist": "Baco Exu do Blues",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-mon-amour-lyrics-baco-exu-do-blues.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-mon-amour-lyrics-baco-exu-do-blues.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-mon-amour-von-baco-exu-do-blues-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-mon-amour-testo-baco-exu-do-blues-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-mon-amour-de-baco-exu-do-blues-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-mon-amour-de-baco-exu-do-blues-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-mon-amour-de-baco-exu-do-blues-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/mon-amour/6823234578?i=6823234895&uo=4"
+        },
+        {
+            "rank": 80,
+            "title": "DtMF",
+            "artist": "Bad Bunny",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-dtmf-lyrics-bad-bunny.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-dtmf-lyrics-bad-bunny.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-dtmf-von-bad-bunny-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-dtmf-testo-bad-bunny-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-dtmf-de-bad-bunny-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-dtmf-de-bad-bunny-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-dtmf-de-bad-bunny-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/dtmf/1787022393?i=1787023936&uo=4"
+        },
+        {
+            "rank": 81,
+            "title": "Vai Toma",
+            "artist": "Wesley Safadão",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-vai-toma-lyrics-wesley-safadao.html",
+            "pages": {},
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/vai-toma/6841765995?i=6841765999&uo=4"
+        },
+        {
+            "rank": 82,
+            "title": "Minha Herança",
+            "artist": "Marília Mendonça",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-minha-heranca-lyrics-marilia-mendonca.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-minha-heranca-lyrics-marilia-mendonca.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-minha-heranca-von-marilia-mendonca-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-minha-heranca-testo-marilia-mendonca-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-minha-heranca-de-marilia-mendonca-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-minha-heranca-de-marilia-mendonca-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-minha-heranca-de-marilia-mendonca-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/minha-heran%C3%A7a/6818661799?i=6818661800&uo=4"
+        },
+        {
+            "rank": 83,
+            "title": "Shape Of You",
+            "artist": "Ed Sheeran",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-shape-of-you-lyrics-ed-sheeran.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-shape-of-you-lyrics-ed-sheeran.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-shape-of-you-von-ed-sheeran-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-shape-of-you-testo-ed-sheeran-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-shape-of-you-de-ed-sheeran-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-shape-of-you-de-ed-sheeran-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-shape-of-you-de-ed-sheeran-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-shape-of-you-песни-ed-sheeran-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-shape-of-you-歌詞-ed-sheeran-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/shape-of-you/1193701079?i=1193701392&uo=4"
+        },
+        {
+            "rank": 84,
+            "title": "Billie Jean",
+            "artist": "Michael Jackson",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-billie-jean-lyrics-michael-jackson.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-billie-jean-lyrics-michael-jackson.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-billie-jean-von-michael-jackson-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-billie-jean-testo-michael-jackson-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-billie-jean-de-michael-jackson-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-billie-jean-de-michael-jackson-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-billie-jean-de-michael-jackson-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-billie-jean-песни-michael-jackson-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-billie-jean-歌詞-michael-jackson-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/billie-jean/269572838?i=269573364&uo=4"
+        },
+        {
+            "rank": 85,
+            "title": "Não Me Cutuca",
+            "artist": "Anitta",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-nao-me-cutuca-lyrics-anitta.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-nao-me-cutuca-lyrics-anitta.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-nao-me-cutuca-von-anitta-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-nao-me-cutuca-testo-anitta-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-nao-me-cutuca-de-anitta-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-nao-me-cutuca-de-anitta-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-nao-me-cutuca-de-anitta-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/n%C3%A3o-me-cutuca/6793770395?i=6793770625&uo=4"
+        },
+        {
+            "rank": 86,
+            "title": "Desgraça",
+            "artist": "Anitta",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-desgraca-lyrics-anitta.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-desgraca-lyrics-anitta.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-desgraca-von-anitta-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-desgraca-testo-anitta-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-desgraca-de-anitta-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-desgraca-de-anitta-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-desgraca-de-anitta-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/desgra%C3%A7a/1893225297?i=1893225298&uo=4"
+        },
+        {
+            "rank": 87,
+            "title": "Bala Alojada (Ao Vivo)",
+            "artist": "Gusttavo Lima",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-bala-alojada-ao-vivo-lyrics-gusttavo-lima.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-bala-alojada-ao-vivo-lyrics-gusttavo-lima.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-bala-alojada-ao-vivo-von-gusttavo-lima-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-bala-alojada-ao-vivo-testo-gusttavo-lima-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-bala-alojada-ao-vivo-de-gusttavo-lima-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-bala-alojada-ao-vivo-de-gusttavo-lima-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-bala-alojada-ao-vivo-de-gusttavo-lima-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/bala-alojada-ao-vivo/6781402697?i=6781402699&uo=4"
+        },
+        {
+            "rank": 89,
+            "title": "Anjos (Pra Quem Tem Fé)",
+            "artist": "O Rappa",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-anjos-pra-quem-tem-fé-lyrics-o-rappa.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-anjos-pra-quem-tem-fé-lyrics-o-rappa.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-anjos-pra-quem-tem-fé-von-o-rappa-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-anjos-pra-quem-tem-fé-testo-o-rappa-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-anjos-pra-quem-tem-fé-de-o-rappa-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-anjos-pra-quem-tem-fé-de-o-rappa-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-anjos-pra-quem-tem-fé-de-o-rappa-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-anjos-pra-quem-tem-fé-песни-o-rappa-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-anjos-pra-quem-tem-fé-歌詞-o-rappa-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/anjos-pra-quem-tem-f%C3%A9/680965779?i=680965884&uo=4"
+        },
+        {
+            "rank": 90,
+            "title": "Hackearam-me",
+            "artist": "Marília Mendonça",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-hackearam-me-lyrics-marilia-mendonca.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-hackearam-me-lyrics-marilia-mendonca.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-hackearam-me-von-marilia-mendonca-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-hackearam-me-testo-marilia-mendonca-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-hackearam-me-de-marilia-mendonca-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-hackearam-me-de-marilia-mendonca-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-hackearam-me-de-marilia-mendonca-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/hackearam-me/1687688227?i=1687689170&uo=4"
+        },
+        {
+            "rank": 91,
+            "title": "Faz Uma Loucura Por Mim (Ao Vivo)",
+            "artist": "Ferrugem",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-faz-uma-loucura-por-mim-ao-vivo-lyrics-ferrugem.html",
+            "pages": {},
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/faz-uma-loucura-por-mim-ao-vivo/6837047996?i=6837048178&uo=4"
+        },
+        {
+            "rank": 92,
+            "title": "Romântico (Ao Vivo)",
+            "artist": "Henrique & Juliano",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-romantico-ao-vivo-lyrics-henrique-juliano.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-romantico-ao-vivo-lyrics-henrique-juliano.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-romantico-ao-vivo-von-henrique-juliano-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-romantico-ao-vivo-testo-henrique-juliano-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-romantico-ao-vivo-de-henrique-juliano-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-romantico-ao-vivo-de-henrique-juliano-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-romantico-ao-vivo-de-henrique-juliano-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/rom%C3%A2ntico-ao-vivo/1881634308?i=1881634721&uo=4"
+        },
+        {
+            "rank": 93,
+            "title": "Feitiço",
+            "artist": "Anitta",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-feitico-lyrics-anitta.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-feitico-lyrics-anitta.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-feitico-von-anitta-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-feitico-testo-anitta-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-feitico-de-anitta-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-feitico-de-anitta-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-feitico-de-anitta-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/feiti%C3%A7o/6793770395?i=6793770627&uo=4"
+        },
+        {
+            "rank": 94,
+            "title": "Mandinga",
+            "artist": "Anitta",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-mandinga-lyrics-anitta.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-mandinga-lyrics-anitta.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-mandinga-von-anitta-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-mandinga-testo-anitta-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-mandinga-de-anitta-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-mandinga-de-anitta-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-mandinga-de-anitta-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/mandinga/1893225297?i=1893225300&uo=4"
+        },
+        {
+            "rank": 95,
+            "title": "Espresso",
+            "artist": "Sabrina Carpenter",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-espresso-lyrics-sabrina-carpenter.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-espresso-lyrics-sabrina-carpenter.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-espresso-von-sabrina-carpenter-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-espresso-testo-sabrina-carpenter-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-espresso-de-sabrina-carpenter-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-espresso-de-sabrina-carpenter-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-espresso-de-sabrina-carpenter-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/br/album/espresso/1740212432?i=1740212434&uo=4"
+        },
+        {
+            "rank": 96,
+            "title": "BIRDS OF A FEATHER",
+            "artist": "Billie Eilish",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-birds-of-a-feather-lyrics-billie-eilish.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-birds-of-a-feather-lyrics-billie-eilish.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-birds-of-a-feather-von-billie-eilish-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-birds-of-a-feather-testo-billie-eilish-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-birds-of-a-feather-de-billie-eilish-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-birds-of-a-feather-de-billie-eilish-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-birds-of-a-feather-de-billie-eilish-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/birds-of-a-feather/1739659134?i=1739659142&uo=4"
+        },
+        {
+            "rank": 97,
+            "title": "VOGUE",
+            "artist": "Don Toliver",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-vogue-lyrics-don-toliver.html",
+            "pages": {},
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/vogue/6842594048?i=6842594052&uo=4"
+        },
+        {
+            "rank": 98,
+            "title": "Manchild",
+            "artist": "Sabrina Carpenter",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-manchild-lyrics-sabrina-carpenter.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-manchild-lyrics-sabrina-carpenter.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-manchild-von-sabrina-carpenter-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-manchild-testo-sabrina-carpenter-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-manchild-de-sabrina-carpenter-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-manchild-de-sabrina-carpenter-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-manchild-de-sabrina-carpenter-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/br/album/manchild/1818103444?i=1818103445&uo=4"
+        },
+        {
+            "rank": 99,
+            "title": "Ritmo do Encaixa",
+            "artist": "Wesley Safadão",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-ritmo-do-encaixa-lyrics-wesley-safadao.html",
+            "pages": {},
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/ritmo-do-encaixa/6841765995?i=6841766004&uo=4"
+        },
+        {
+            "rank": 100,
+            "title": "Love is Blind (feat. Jung Kook)",
+            "artist": "CODE KUNST",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-love-is-blind-feat-jung-kook-lyrics-code-kunst.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-love-is-blind-feat-jung-kook-lyrics-code-kunst.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-love-is-blind-feat-jung-kook-von-code-kunst-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-love-is-blind-feat-jung-kook-testo-code-kunst-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-love-is-blind-feat-jung-kook-de-code-kunst-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-love-is-blind-feat-jung-kook-de-code-kunst-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-love-is-blind-feat-jung-kook-de-code-kunst-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/love-is-blind-feat-jung-kook/6841269747?i=6841269754&uo=4"
+        }
+    ]
+}

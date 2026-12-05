@@ -1,0 +1,909 @@
+{
+    "title": "Top lyrics this month (English)",
+    "description": "The most read songs of the last 30 days on LyricsFeast's English site; page_url is the song's page there.",
+    "updated": "2026-12-05T19:20:01Z",
+    "source": "LyricsFeast page views",
+    "attribution": "Please credit LyricsFeast (https://lyricsfeast.com/) with a link when you show this data.",
+    "docs": "https://lyricsfeast.com/charts-api.html",
+    "language": "en",
+    "songs": [
+        {
+            "rank": 1,
+            "title": "LA QUEMONA",
+            "artist": "Masterboy",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-la-quemona-lyrics-masterboy.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-la-quemona-lyrics-masterboy.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-la-quemona-von-masterboy-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-la-quemona-testo-masterboy-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-la-quemona-de-masterboy-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-la-quemona-de-masterboy-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-la-quemona-de-masterboy-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-la-quemona-песни-masterboy-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-la-quemona-歌詞-masterboy-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-la-quemona-lyrics-masterboy.html"
+        },
+        {
+            "rank": 2,
+            "title": "Everything On Fire",
+            "artist": "Maia Toakley",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-everything-on-fire-lyrics-maia-toakley.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-everything-on-fire-lyrics-maia-toakley.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-everything-on-fire-von-maia-toakley-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-everything-on-fire-testo-maia-toakley-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-everything-on-fire-de-maia-toakley-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-everything-on-fire-de-maia-toakley-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-everything-on-fire-de-maia-toakley-tradução-português.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-everything-on-fire-lyrics-maia-toakley.html"
+        },
+        {
+            "rank": 3,
+            "title": "Cinderella",
+            "artist": "Mac Miller",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-cinderella-lyrics-mac-miller.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-cinderella-lyrics-mac-miller.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-cinderella-von-mac-miller-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-cinderella-testo-mac-miller-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-cinderella-de-mac-miller-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-cinderella-de-mac-miller-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-cinderella-de-mac-miller-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-cinderella-песни-mac-miller-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-cinderella-歌詞-mac-miller-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-cinderella-lyrics-mac-miller.html"
+        },
+        {
+            "rank": 4,
+            "title": "Carrasecare",
+            "artist": "Tazenda",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-carrasecare-lyrics-tazenda.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-carrasecare-lyrics-tazenda.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-carrasecare-von-tazenda-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-carrasecare-testo-tazenda-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-carrasecare-de-tazenda-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-carrasecare-de-tazenda-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-carrasecare-de-tazenda-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-carrasecare-песни-tazenda-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-carrasecare-歌詞-tazenda-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-carrasecare-lyrics-tazenda.html"
+        },
+        {
+            "rank": 5,
+            "title": "Oh! La, La L'amour!",
+            "artist": "Julio Iglesias",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-oh-la-la-l-amour-lyrics-julio-iglesias.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-oh-la-la-l-amour-lyrics-julio-iglesias.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-oh-la-la-l-amour-von-julio-iglesias-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-oh-la-la-l-amour-testo-julio-iglesias-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-oh-la-la-l-amour-de-julio-iglesias-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-oh-la-la-l-amour-de-julio-iglesias-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-oh-la-la-l-amour-de-julio-iglesias-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-oh-la-la-l-amour-песни-julio-iglesias-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-oh-la-la-l-amour-歌詞-julio-iglesias-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-oh-la-la-l-amour-lyrics-julio-iglesias.html"
+        },
+        {
+            "rank": 6,
+            "title": "Or Nah (remix)",
+            "artist": "The Weeknd",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-or-nah-remix-lyrics-the-weeknd.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-or-nah-remix-lyrics-the-weeknd.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-or-nah-remix-von-the-weeknd-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-or-nah-remix-testo-the-weeknd-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-or-nah-remix-de-the-weeknd-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-or-nah-remix-de-the-weeknd-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-or-nah-remix-de-the-weeknd-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-or-nah-remix-песни-the-weeknd-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-or-nah-remix-歌詞-the-weeknd-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-or-nah-remix-lyrics-the-weeknd.html"
+        },
+        {
+            "rank": 7,
+            "title": "Like Glue",
+            "artist": "Sean Paul",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-like-glue-lyrics-sean-paul.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-like-glue-lyrics-sean-paul.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-like-glue-von-sean-paul-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-like-glue-testo-sean-paul-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-like-glue-de-sean-paul-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-like-glue-de-sean-paul-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-like-glue-de-sean-paul-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-like-glue-песни-sean-paul-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-like-glue-歌詞-sean-paul-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-like-glue-lyrics-sean-paul.html"
+        },
+        {
+            "rank": 8,
+            "title": "I Want Your Soul",
+            "artist": "Armand Van Helden",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-i-want-your-soul-lyrics-armand-van-helden.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-i-want-your-soul-lyrics-armand-van-helden.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-i-want-your-soul-von-armand-van-helden-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-i-want-your-soul-testo-armand-van-helden-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-i-want-your-soul-de-armand-van-helden-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-i-want-your-soul-de-armand-van-helden-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-i-want-your-soul-de-armand-van-helden-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-i-want-your-soul-песни-armand-van-helden-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-i-want-your-soul-歌詞-armand-van-helden-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-i-want-your-soul-lyrics-armand-van-helden.html"
+        },
+        {
+            "rank": 9,
+            "title": "Take A Little Time To Smile",
+            "artist": "Peggy Lee",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-take-a-little-time-to-smile-lyrics-peggy-lee.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-take-a-little-time-to-smile-lyrics-peggy-lee.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-take-a-little-time-to-smile-von-peggy-lee-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-take-a-little-time-to-smile-testo-peggy-lee-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-take-a-little-time-to-smile-de-peggy-lee-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-take-a-little-time-to-smile-de-peggy-lee-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-take-a-little-time-to-smile-de-peggy-lee-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-take-a-little-time-to-smile-песни-peggy-lee-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-take-a-little-time-to-smile-歌詞-peggy-lee-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-take-a-little-time-to-smile-lyrics-peggy-lee.html"
+        },
+        {
+            "rank": 10,
+            "title": "Missing (Todd Terry Remix)",
+            "artist": "Everything But The Girl",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-missing-todd-terry-remix-lyrics-everything-but-the-girl.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-missing-todd-terry-remix-lyrics-everything-but-the-girl.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-missing-todd-terry-remix-von-everything-but-the-girl-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-missing-todd-terry-remix-testo-everything-but-the-girl-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-missing-todd-terry-remix-de-everything-but-the-girl-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-missing-todd-terry-remix-de-everything-but-the-girl-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-missing-todd-terry-remix-de-everything-but-the-girl-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-missing-todd-terry-remix-песни-everything-but-the-girl-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-missing-todd-terry-remix-歌詞-everything-but-the-girl-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-missing-todd-terry-remix-lyrics-everything-but-the-girl.html"
+        },
+        {
+            "rank": 11,
+            "title": "Wandering",
+            "artist": "Frank Sinatra",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-wandering-lyrics-frank-sinatra.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-wandering-lyrics-frank-sinatra.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-wandering-von-frank-sinatra-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-wandering-testo-frank-sinatra-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-wandering-de-frank-sinatra-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-wandering-de-frank-sinatra-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-wandering-de-frank-sinatra-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-wandering-песни-frank-sinatra-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-wandering-歌詞-frank-sinatra-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-wandering-lyrics-frank-sinatra.html"
+        },
+        {
+            "rank": 12,
+            "title": "BbY WOW",
+            "artist": "KAROL G",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-bby-wow-lyrics-karol-g.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-bby-wow-lyrics-karol-g.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-bby-wow-von-karol-g-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-bby-wow-testo-karol-g-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-bby-wow-de-karol-g-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-bby-wow-de-karol-g-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-bby-wow-de-karol-g-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-bby-wow-песни-karol-g-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-bby-wow-歌詞-karol-g-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-bby-wow-lyrics-karol-g.html"
+        },
+        {
+            "rank": 13,
+            "title": "Maché Bécif",
+            "artist": "Dub Incorporation",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-maché-bécif-lyrics-dub-incorporation.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-maché-bécif-lyrics-dub-incorporation.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-maché-bécif-von-dub-incorporation-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-maché-bécif-testo-dub-incorporation-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-maché-bécif-de-dub-incorporation-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-maché-bécif-de-dub-incorporation-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-maché-bécif-de-dub-incorporation-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-maché-bécif-песни-dub-incorporation-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-maché-bécif-歌詞-dub-incorporation-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-maché-bécif-lyrics-dub-incorporation.html"
+        },
+        {
+            "rank": 14,
+            "title": "Snowing",
+            "artist": "Sonya Kitchell",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-snowing-lyrics-sonya-kitchell.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-snowing-lyrics-sonya-kitchell.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-snowing-von-sonya-kitchell-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-snowing-testo-sonya-kitchell-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-snowing-de-sonya-kitchell-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-snowing-de-sonya-kitchell-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-snowing-de-sonya-kitchell-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-snowing-песни-sonya-kitchell-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-snowing-歌詞-sonya-kitchell-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-snowing-lyrics-sonya-kitchell.html"
+        },
+        {
+            "rank": 15,
+            "title": "El Telefono",
+            "artist": "Wisin & Yandel",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-el-telefono-lyrics-wisin-yandel.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-el-telefono-lyrics-wisin-yandel.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-el-telefono-von-wisin-yandel-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-el-telefono-testo-wisin-yandel-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-el-telefono-de-wisin-yandel-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-el-telefono-de-wisin-yandel-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-el-telefono-de-wisin-yandel-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-el-telefono-песни-wisin-yandel-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-el-telefono-歌詞-wisin-yandel-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-el-telefono-lyrics-wisin-yandel.html"
+        },
+        {
+            "rank": 16,
+            "title": "Baila Me",
+            "artist": "Gipsy Kings",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-baila-me-lyrics-gipsy-kings.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-baila-me-lyrics-gipsy-kings.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-baila-me-von-gipsy-kings-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-baila-me-testo-gipsy-kings-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-baila-me-de-gipsy-kings-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-baila-me-de-gipsy-kings-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-baila-me-de-gipsy-kings-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-baila-me-песни-gipsy-kings-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-baila-me-歌詞-gipsy-kings-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-baila-me-lyrics-gipsy-kings.html"
+        },
+        {
+            "rank": 17,
+            "title": "What's Luv?",
+            "artist": "Fat Joe",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-what-s-luv-lyrics-fat-joe.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-what-s-luv-lyrics-fat-joe.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-what-s-luv-von-fat-joe-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-what-s-luv-testo-fat-joe-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-what-s-luv-de-fat-joe-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-what-s-luv-de-fat-joe-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-what-s-luv-de-fat-joe-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-what-s-luv-песни-fat-joe-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-what-s-luv-歌詞-fat-joe-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-what-s-luv-lyrics-fat-joe.html"
+        },
+        {
+            "rank": 18,
+            "title": "Hustlers Ambition",
+            "artist": "50 Cent",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-hustlers-ambition-lyrics-50-cent.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-hustlers-ambition-lyrics-50-cent.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-hustlers-ambition-von-50-cent-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-hustlers-ambition-testo-50-cent-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-hustlers-ambition-de-50-cent-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-hustlers-ambition-de-50-cent-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-hustlers-ambition-de-50-cent-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-hustlers-ambition-песни-50-cent-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-hustlers-ambition-歌詞-50-cent-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-hustlers-ambition-lyrics-50-cent.html"
+        },
+        {
+            "rank": 19,
+            "title": "You",
+            "artist": "Lloyd",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-you-lyrics-lloyd.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-you-lyrics-lloyd.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-you-von-lloyd-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-you-testo-lloyd-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-you-de-lloyd-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-you-de-lloyd-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-you-de-lloyd-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-you-песни-lloyd-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-you-歌詞-lloyd-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-you-lyrics-lloyd.html"
+        },
+        {
+            "rank": 20,
+            "title": "Dale Don Dale",
+            "artist": "Don Omar",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-dale-don-dale-lyrics-don-omar.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-dale-don-dale-lyrics-don-omar.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-dale-don-dale-von-don-omar-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-dale-don-dale-testo-don-omar-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-dale-don-dale-de-don-omar-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-dale-don-dale-de-don-omar-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-dale-don-dale-de-don-omar-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-dale-don-dale-песни-don-omar-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-dale-don-dale-歌詞-don-omar-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-dale-don-dale-lyrics-don-omar.html"
+        },
+        {
+            "rank": 21,
+            "title": "Deseandote",
+            "artist": "Frankie Ruiz",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-deseandote-lyrics-frankie-ruiz.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-deseandote-lyrics-frankie-ruiz.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-deseandote-von-frankie-ruiz-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-deseandote-testo-frankie-ruiz-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-deseandote-de-frankie-ruiz-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-deseandote-de-frankie-ruiz-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-deseandote-de-frankie-ruiz-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-deseandote-песни-frankie-ruiz-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-deseandote-歌詞-frankie-ruiz-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-deseandote-lyrics-frankie-ruiz.html"
+        },
+        {
+            "rank": 22,
+            "title": "So This Is Christmas",
+            "artist": "John Lennon",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-so-this-is-christmas-lyrics-john-lennon.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-so-this-is-christmas-lyrics-john-lennon.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-so-this-is-christmas-von-john-lennon-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-so-this-is-christmas-testo-john-lennon-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-so-this-is-christmas-de-john-lennon-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-so-this-is-christmas-de-john-lennon-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-so-this-is-christmas-de-john-lennon-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-so-this-is-christmas-песни-john-lennon-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-so-this-is-christmas-歌詞-john-lennon-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-so-this-is-christmas-lyrics-john-lennon.html"
+        },
+        {
+            "rank": 23,
+            "title": "Yakko's World",
+            "artist": "Animaniacs",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-yakko-s-world-lyrics-animaniacs.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-yakko-s-world-lyrics-animaniacs.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-yakko-s-world-von-animaniacs-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-yakko-s-world-testo-animaniacs-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-yakko-s-world-de-animaniacs-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-yakko-s-world-de-animaniacs-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-yakko-s-world-de-animaniacs-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-yakko-s-world-песни-animaniacs-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-yakko-s-world-歌詞-animaniacs-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-yakko-s-world-lyrics-animaniacs.html"
+        },
+        {
+            "rank": 24,
+            "title": "Con La Misma Piedra",
+            "artist": "Julio Iglesias",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-con-la-misma-piedra-lyrics-julio-iglesias.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-con-la-misma-piedra-lyrics-julio-iglesias.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-con-la-misma-piedra-von-julio-iglesias-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-con-la-misma-piedra-testo-julio-iglesias-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-con-la-misma-piedra-de-julio-iglesias-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-con-la-misma-piedra-de-julio-iglesias-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-con-la-misma-piedra-de-julio-iglesias-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-con-la-misma-piedra-песни-julio-iglesias-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-con-la-misma-piedra-歌詞-julio-iglesias-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-con-la-misma-piedra-lyrics-julio-iglesias.html"
+        },
+        {
+            "rank": 25,
+            "title": "Housewife",
+            "artist": "Tate McRae",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-housewife-lyrics-tate-mcrae.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-housewife-lyrics-tate-mcrae.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-housewife-von-tate-mcrae-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-housewife-testo-tate-mcrae-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-housewife-de-tate-mcrae-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-housewife-de-tate-mcrae-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-housewife-de-tate-mcrae-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-housewife-песни-tate-mcrae-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-housewife-歌詞-tate-mcrae-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-housewife-lyrics-tate-mcrae.html"
+        },
+        {
+            "rank": 26,
+            "title": "Choosin' Texas",
+            "artist": "Ella Langley",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-choosin-texas-lyrics-ella-langley.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-choosin-texas-lyrics-ella-langley.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-choosin-texas-von-ella-langley-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-choosin-texas-testo-ella-langley-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-choosin-texas-de-ella-langley-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-choosin-texas-de-ella-langley-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-choosin-texas-de-ella-langley-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-choosin-texas-песни-ella-langley-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-choosin-texas-歌詞-ella-langley-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-choosin-texas-lyrics-ella-langley.html"
+        },
+        {
+            "rank": 27,
+            "title": "The Happiest Christmas Tree",
+            "artist": "Nat King Cole",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-the-happiest-christmas-tree-lyrics-nat-king-cole.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-the-happiest-christmas-tree-lyrics-nat-king-cole.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-the-happiest-christmas-tree-von-nat-king-cole-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-the-happiest-christmas-tree-testo-nat-king-cole-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-the-happiest-christmas-tree-de-nat-king-cole-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-the-happiest-christmas-tree-de-nat-king-cole-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-the-happiest-christmas-tree-de-nat-king-cole-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-the-happiest-christmas-tree-песни-nat-king-cole-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-the-happiest-christmas-tree-歌詞-nat-king-cole-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-the-happiest-christmas-tree-lyrics-nat-king-cole.html"
+        },
+        {
+            "rank": 28,
+            "title": "Work It",
+            "artist": "Missy Elliott",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-work-it-lyrics-missy-elliott.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-work-it-lyrics-missy-elliott.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-work-it-von-missy-elliott-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-work-it-testo-missy-elliott-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-work-it-de-missy-elliott-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-work-it-de-missy-elliott-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-work-it-de-missy-elliott-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-work-it-песни-missy-elliott-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-work-it-歌詞-missy-elliott-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-work-it-lyrics-missy-elliott.html"
+        },
+        {
+            "rank": 29,
+            "title": "Fine Di Un Amore",
+            "artist": "Paola Turci",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-fine-di-un-amore-lyrics-paola-turci.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-fine-di-un-amore-lyrics-paola-turci.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-fine-di-un-amore-von-paola-turci-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-fine-di-un-amore-testo-paola-turci-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-fine-di-un-amore-de-paola-turci-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-fine-di-un-amore-de-paola-turci-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-fine-di-un-amore-de-paola-turci-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-fine-di-un-amore-песни-paola-turci-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-fine-di-un-amore-歌詞-paola-turci-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-fine-di-un-amore-lyrics-paola-turci.html"
+        },
+        {
+            "rank": 30,
+            "title": "Tower Of Song",
+            "artist": "Tom Jones",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-tower-of-song-lyrics-tom-jones.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-tower-of-song-lyrics-tom-jones.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-tower-of-song-von-tom-jones-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-tower-of-song-testo-tom-jones-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-tower-of-song-de-tom-jones-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-tower-of-song-de-tom-jones-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-tower-of-song-de-tom-jones-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-tower-of-song-песни-tom-jones-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-tower-of-song-歌詞-tom-jones-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-tower-of-song-lyrics-tom-jones.html"
+        },
+        {
+            "rank": 31,
+            "title": "November Rain",
+            "artist": "Guns N Roses",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-november-rain-lyrics-guns-n-roses.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-november-rain-lyrics-guns-n-roses.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-november-rain-von-guns-n-roses-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-november-rain-testo-guns-n-roses-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-november-rain-de-guns-n-roses-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-november-rain-de-guns-n-roses-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-november-rain-de-guns-n-roses-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-november-rain-песни-guns-n-roses-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-november-rain-歌詞-guns-n-roses-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-november-rain-lyrics-guns-n-roses.html"
+        },
+        {
+            "rank": 32,
+            "title": "Loco De Amor",
+            "artist": "Juanes",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-loco-de-amor-lyrics-juanes.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-loco-de-amor-lyrics-juanes.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-loco-de-amor-von-juanes-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-loco-de-amor-testo-juanes-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-loco-de-amor-de-juanes-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-loco-de-amor-de-juanes-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-loco-de-amor-de-juanes-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-loco-de-amor-песни-juanes-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-loco-de-amor-歌詞-juanes-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-loco-de-amor-lyrics-juanes.html"
+        },
+        {
+            "rank": 33,
+            "title": "Bad Girl",
+            "artist": "And One",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-bad-girl-lyrics-and-one.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-bad-girl-lyrics-and-one.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-bad-girl-von-and-one-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-bad-girl-testo-and-one-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-bad-girl-de-and-one-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-bad-girl-de-and-one-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-bad-girl-de-and-one-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-bad-girl-песни-and-one-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-bad-girl-歌詞-and-one-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-bad-girl-lyrics-and-one.html"
+        },
+        {
+            "rank": 34,
+            "title": "Janice STFU",
+            "artist": "Drake",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-janice-stfu-lyrics-drake.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-janice-stfu-lyrics-drake.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-janice-stfu-von-drake-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-janice-stfu-testo-drake-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-janice-stfu-de-drake-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-janice-stfu-de-drake-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-janice-stfu-de-drake-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-janice-stfu-песни-drake-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-janice-stfu-歌詞-drake-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-janice-stfu-lyrics-drake.html"
+        },
+        {
+            "rank": 35,
+            "title": "The Winner Is (From \"Little Miss Sunshine\")",
+            "artist": "DeVotchKa",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-the-winner-is-from-little-miss-sunshine-lyrics-devotchka.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-the-winner-is-from-little-miss-sunshine-lyrics-devotchka.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-the-winner-is-from-little-miss-sunshine-von-devotchka-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-the-winner-is-from-little-miss-sunshine-testo-devotchka-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-the-winner-is-from-little-miss-sunshine-de-devotchka-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-the-winner-is-from-little-miss-sunshine-de-devotchka-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-the-winner-is-from-little-miss-sunshine-de-devotchka-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-the-winner-is-from-little-miss-sunshine-песни-devotchka-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-the-winner-is-from-little-miss-sunshine-歌詞-devotchka-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-the-winner-is-from-little-miss-sunshine-lyrics-devotchka.html"
+        },
+        {
+            "rank": 36,
+            "title": "The Best Side Of Life",
+            "artist": "Sarah Connor",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-the-best-side-of-life-lyrics-sarah-connor.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-the-best-side-of-life-lyrics-sarah-connor.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-the-best-side-of-life-von-sarah-connor-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-the-best-side-of-life-testo-sarah-connor-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-the-best-side-of-life-de-sarah-connor-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-the-best-side-of-life-de-sarah-connor-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-the-best-side-of-life-de-sarah-connor-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-the-best-side-of-life-песни-sarah-connor-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-the-best-side-of-life-歌詞-sarah-connor-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-the-best-side-of-life-lyrics-sarah-connor.html"
+        },
+        {
+            "rank": 37,
+            "title": "Soy Asi",
+            "artist": "Valentin Elizalde",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-soy-asi-lyrics-valentin-elizalde.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-soy-asi-lyrics-valentin-elizalde.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-soy-asi-von-valentin-elizalde-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-soy-asi-testo-valentin-elizalde-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-soy-asi-de-valentin-elizalde-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-soy-asi-de-valentin-elizalde-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-soy-asi-de-valentin-elizalde-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-soy-asi-песни-valentin-elizalde-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-soy-asi-歌詞-valentin-elizalde-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-soy-asi-lyrics-valentin-elizalde.html"
+        },
+        {
+            "rank": 38,
+            "title": "Sunshine On Leith",
+            "artist": "The Proclaimers",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-sunshine-on-leith-lyrics-the-proclaimers.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-sunshine-on-leith-lyrics-the-proclaimers.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-sunshine-on-leith-von-the-proclaimers-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-sunshine-on-leith-testo-the-proclaimers-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-sunshine-on-leith-de-the-proclaimers-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-sunshine-on-leith-de-the-proclaimers-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-sunshine-on-leith-de-the-proclaimers-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-sunshine-on-leith-песни-the-proclaimers-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-sunshine-on-leith-歌詞-the-proclaimers-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-sunshine-on-leith-lyrics-the-proclaimers.html"
+        },
+        {
+            "rank": 39,
+            "title": "Storm In My Heart",
+            "artist": "Colin Hay",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-storm-in-my-heart-lyrics-colin-hay.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-storm-in-my-heart-lyrics-colin-hay.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-storm-in-my-heart-von-colin-hay-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-storm-in-my-heart-testo-colin-hay-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-storm-in-my-heart-de-colin-hay-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-storm-in-my-heart-de-colin-hay-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-storm-in-my-heart-de-colin-hay-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-storm-in-my-heart-песни-colin-hay-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-storm-in-my-heart-歌詞-colin-hay-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-storm-in-my-heart-lyrics-colin-hay.html"
+        },
+        {
+            "rank": 40,
+            "title": "Learn To Love",
+            "artist": "Leeland",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-learn-to-love-lyrics-leeland.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-learn-to-love-lyrics-leeland.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-learn-to-love-von-leeland-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-learn-to-love-testo-leeland-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-learn-to-love-de-leeland-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-learn-to-love-de-leeland-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-learn-to-love-de-leeland-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-learn-to-love-песни-leeland-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-learn-to-love-歌詞-leeland-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-learn-to-love-lyrics-leeland.html"
+        },
+        {
+            "rank": 41,
+            "title": "Movin' To The Sun",
+            "artist": "HUGEL",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-movin-to-the-sun-lyrics-hugel.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-movin-to-the-sun-lyrics-hugel.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-movin-to-the-sun-von-hugel-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-movin-to-the-sun-testo-hugel-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-movin-to-the-sun-de-hugel-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-movin-to-the-sun-de-hugel-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-movin-to-the-sun-de-hugel-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-movin-to-the-sun-песни-hugel-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-movin-to-the-sun-歌詞-hugel-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-movin-to-the-sun-lyrics-hugel.html"
+        },
+        {
+            "rank": 42,
+            "title": "Everything's On Fire",
+            "artist": "Shriekback",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-everything-s-on-fire-lyrics-shriekback.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-everything-s-on-fire-lyrics-shriekback.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-everything-s-on-fire-von-shriekback-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-everything-s-on-fire-testo-shriekback-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-everything-s-on-fire-de-shriekback-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-everything-s-on-fire-de-shriekback-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-everything-s-on-fire-de-shriekback-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-everything-s-on-fire-песни-shriekback-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-everything-s-on-fire-歌詞-shriekback-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-everything-s-on-fire-lyrics-shriekback.html"
+        },
+        {
+            "rank": 43,
+            "title": "Do For Love",
+            "artist": "2Pac",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-do-for-love-lyrics-2pac.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-do-for-love-lyrics-2pac.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-do-for-love-von-2pac-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-do-for-love-testo-2pac-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-do-for-love-de-2pac-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-do-for-love-de-2pac-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-do-for-love-de-2pac-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-do-for-love-песни-2pac-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-do-for-love-歌詞-2pac-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-do-for-love-lyrics-2pac.html"
+        },
+        {
+            "rank": 44,
+            "title": "Keep Control",
+            "artist": "Sono",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-keep-control-lyrics-sono.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-keep-control-lyrics-sono.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-keep-control-von-sono-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-keep-control-testo-sono-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-keep-control-de-sono-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-keep-control-de-sono-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-keep-control-de-sono-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-keep-control-песни-sono-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-keep-control-歌詞-sono-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-keep-control-lyrics-sono.html"
+        },
+        {
+            "rank": 45,
+            "title": "Nicole Kidman",
+            "artist": "ADÉLA",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-nicole-kidman-lyrics-adela.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-nicole-kidman-lyrics-adela.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-nicole-kidman-von-adela-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-nicole-kidman-testo-adela-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-nicole-kidman-de-adela-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-nicole-kidman-de-adela-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-nicole-kidman-de-adela-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-nicole-kidman-песни-adela-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-nicole-kidman-歌詞-adela-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-nicole-kidman-lyrics-adela.html"
+        },
+        {
+            "rank": 46,
+            "title": "Nothing Can Come Between Us",
+            "artist": "Sade",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-nothing-can-come-between-us-lyrics-sade.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-nothing-can-come-between-us-lyrics-sade.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-nothing-can-come-between-us-von-sade-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-nothing-can-come-between-us-testo-sade-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-nothing-can-come-between-us-de-sade-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-nothing-can-come-between-us-de-sade-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-nothing-can-come-between-us-de-sade-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-nothing-can-come-between-us-песни-sade-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-nothing-can-come-between-us-歌詞-sade-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-nothing-can-come-between-us-lyrics-sade.html"
+        },
+        {
+            "rank": 47,
+            "title": "The Upside",
+            "artist": "Kid Rock",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-the-upside-lyrics-kid-rock.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-the-upside-lyrics-kid-rock.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-the-upside-von-kid-rock-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-the-upside-testo-kid-rock-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-the-upside-de-kid-rock-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-the-upside-de-kid-rock-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-the-upside-de-kid-rock-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-the-upside-песни-kid-rock-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-the-upside-歌詞-kid-rock-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-the-upside-lyrics-kid-rock.html"
+        },
+        {
+            "rank": 48,
+            "title": "True Story",
+            "artist": "El-P",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-true-story-lyrics-el-p.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-true-story-lyrics-el-p.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-true-story-von-el-p-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-true-story-testo-el-p-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-true-story-de-el-p-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-true-story-de-el-p-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-true-story-de-el-p-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-true-story-песни-el-p-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-true-story-歌詞-el-p-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-true-story-lyrics-el-p.html"
+        },
+        {
+            "rank": 49,
+            "title": "By My Side",
+            "artist": "INXS",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-by-my-side-lyrics-inxs.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-by-my-side-lyrics-inxs.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-by-my-side-von-inxs-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-by-my-side-testo-inxs-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-by-my-side-de-inxs-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-by-my-side-de-inxs-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-by-my-side-de-inxs-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-by-my-side-песни-inxs-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-by-my-side-歌詞-inxs-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-by-my-side-lyrics-inxs.html"
+        },
+        {
+            "rank": 50,
+            "title": "Do It For You",
+            "artist": "Kid Rock",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-do-it-for-you-lyrics-kid-rock.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-do-it-for-you-lyrics-kid-rock.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-do-it-for-you-von-kid-rock-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-do-it-for-you-testo-kid-rock-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-do-it-for-you-de-kid-rock-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-do-it-for-you-de-kid-rock-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-do-it-for-you-de-kid-rock-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-do-it-for-you-песни-kid-rock-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-do-it-for-you-歌詞-kid-rock-和訳.html"
+            },
+            "page_url": "https://lyricsfeast.com/song-do-it-for-you-lyrics-kid-rock.html"
+        }
+    ]
+}
