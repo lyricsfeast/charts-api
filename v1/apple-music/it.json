@@ -1,0 +1,1569 @@
+{
+    "title": "Apple Music most played: Italy",
+    "description": "Apple Music's most played songs in Italy on 2026-12-12, with each song's lyrics and translations on LyricsFeast.",
+    "updated": "2026-12-12T16:20:01Z",
+    "source": "Apple Music (chart positions and apple_music_url) and LyricsFeast (lyrics links)",
+    "attribution": "Please credit LyricsFeast (https://lyricsfeast.com/) with a link when you show this data.",
+    "docs": "https://lyricsfeast.com/charts-api.html",
+    "country": "it",
+    "chart_date": "2026-12-12",
+    "apple_notice": "Chart data from Apple Music. Link to Apple Music with apple_music_url when you show it.",
+    "songs": [
+        {
+            "rank": 1,
+            "title": "Victory Lap",
+            "artist": "Sfera Ebbasta",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-victory-lap-lyrics-sfera-ebbasta.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-victory-lap-lyrics-sfera-ebbasta.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-victory-lap-von-sfera-ebbasta-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-victory-lap-testo-sfera-ebbasta-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-victory-lap-de-sfera-ebbasta-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-victory-lap-de-sfera-ebbasta-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-victory-lap-de-sfera-ebbasta-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/de/album/victory-lap/6835544984?i=6835545188&uo=4"
+        },
+        {
+            "rank": 2,
+            "title": "Acqua Santa",
+            "artist": "Shiva",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-acqua-santa-lyrics-shiva.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-acqua-santa-lyrics-shiva.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-acqua-santa-von-shiva-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-acqua-santa-testo-shiva-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-acqua-santa-de-shiva-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-acqua-santa-de-shiva-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-acqua-santa-de-shiva-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/acqua-santa/6841934820?i=6841934829&uo=4"
+        },
+        {
+            "rank": 3,
+            "title": "800 cv",
+            "artist": "Sfera Ebbasta",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-800-cv-lyrics-sfera-ebbasta.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-800-cv-lyrics-sfera-ebbasta.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-800-cv-von-sfera-ebbasta-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-800-cv-testo-sfera-ebbasta-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-800-cv-de-sfera-ebbasta-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-800-cv-de-sfera-ebbasta-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-800-cv-de-sfera-ebbasta-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/de/album/800-cv/6835544984?i=6835545164&uo=4"
+        },
+        {
+            "rank": 4,
+            "title": "GENITORI",
+            "artist": "Night Skinny",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-genitori-lyrics-night-skinny.html",
+            "pages": {},
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/genitori/6843130214?i=6843130462&uo=4"
+        },
+        {
+            "rank": 5,
+            "title": "SILK ROAD",
+            "artist": "Night Skinny",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-silk-road-lyrics-night-skinny.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-silk-road-lyrics-night-skinny.html",
+                "it": "https://it.lyricsfeast.com/traduzione-silk-road-testo-night-skinny-tradotto-in-italiano.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/silk-road/6843130214?i=6843130445&uo=4"
+        },
+        {
+            "rank": 6,
+            "title": "Non guardarmi così",
+            "artist": "Sfera Ebbasta",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-non-guardarmi-cosi-lyrics-sfera-ebbasta.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-non-guardarmi-cosi-lyrics-sfera-ebbasta.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-non-guardarmi-cosi-von-sfera-ebbasta-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-non-guardarmi-cosi-testo-sfera-ebbasta-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-non-guardarmi-cosi-de-sfera-ebbasta-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-non-guardarmi-cosi-de-sfera-ebbasta-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-non-guardarmi-cosi-de-sfera-ebbasta-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/de/album/non-guardarmi-cos%C3%AC/6835544984?i=6835545167&uo=4"
+        },
+        {
+            "rank": 7,
+            "title": "BENNY BLANCO",
+            "artist": "Night Skinny",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-benny-blanco-lyrics-night-skinny.html",
+            "pages": {},
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/benny-blanco/6843130214?i=6843130659&uo=4"
+        },
+        {
+            "rank": 8,
+            "title": "RIONE",
+            "artist": "Night Skinny",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-rione-lyrics-night-skinny.html",
+            "pages": {},
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/rione/6843130214?i=6843130458&uo=4"
+        },
+        {
+            "rank": 9,
+            "title": "POCHI SECONDI",
+            "artist": "Night Skinny",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-pochi-secondi-lyrics-night-skinny.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-pochi-secondi-lyrics-night-skinny.html",
+                "it": "https://it.lyricsfeast.com/traduzione-pochi-secondi-testo-night-skinny-tradotto-in-italiano.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/pochi-secondi/6843130214?i=6843130645&uo=4"
+        },
+        {
+            "rank": 10,
+            "title": "GIOCO DELL'OCA",
+            "artist": "Night Skinny",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-gioco-dell-oca-lyrics-night-skinny.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-gioco-dell-oca-lyrics-night-skinny.html",
+                "it": "https://it.lyricsfeast.com/traduzione-gioco-dell-oca-testo-night-skinny-tradotto-in-italiano.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/gioco-delloca/6843130214?i=6843130648&uo=4"
+        },
+        {
+            "rank": 11,
+            "title": "Lontano",
+            "artist": "Sfera Ebbasta",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-lontano-lyrics-sfera-ebbasta.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-lontano-lyrics-sfera-ebbasta.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-lontano-von-sfera-ebbasta-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-lontano-testo-sfera-ebbasta-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-lontano-de-sfera-ebbasta-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-lontano-de-sfera-ebbasta-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-lontano-de-sfera-ebbasta-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/lontano/6813811429?i=6813811430&uo=4"
+        },
+        {
+            "rank": 12,
+            "title": "NEVER",
+            "artist": "Night Skinny",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-never-lyrics-night-skinny.html",
+            "pages": {},
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/never/6843130214?i=6843130650&uo=4"
+        },
+        {
+            "rank": 13,
+            "title": "Purosangue",
+            "artist": "Sfera Ebbasta",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-purosangue-lyrics-sfera-ebbasta.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-purosangue-lyrics-sfera-ebbasta.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-purosangue-von-sfera-ebbasta-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-purosangue-testo-sfera-ebbasta-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-purosangue-de-sfera-ebbasta-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-purosangue-de-sfera-ebbasta-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-purosangue-de-sfera-ebbasta-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/de/album/purosangue/6835544984?i=6835545002&uo=4"
+        },
+        {
+            "rank": 14,
+            "title": "CI SARÒ",
+            "artist": "Night Skinny",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-ci-saro-lyrics-night-skinny.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-ci-saro-lyrics-night-skinny.html",
+                "it": "https://it.lyricsfeast.com/traduzione-ci-saro-testo-night-skinny-tradotto-in-italiano.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/ci-sar%C3%B2/6843130214?i=6843130646&uo=4"
+        },
+        {
+            "rank": 15,
+            "title": "Account",
+            "artist": "Sfera Ebbasta",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-account-lyrics-sfera-ebbasta.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-account-lyrics-sfera-ebbasta.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-account-von-sfera-ebbasta-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-account-testo-sfera-ebbasta-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-account-de-sfera-ebbasta-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-account-de-sfera-ebbasta-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-account-de-sfera-ebbasta-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/de/album/account/6835544984?i=6835545172&uo=4"
+        },
+        {
+            "rank": 16,
+            "title": "ZANZA PETTINATO | SHABOO",
+            "artist": "Night Skinny",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-zanza-pettinato-shaboo-lyrics-night-skinny.html",
+            "pages": {},
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/zanza-pettinato-shaboo/6843130214?i=6843130661&uo=4"
+        },
+        {
+            "rank": 17,
+            "title": "Moonlight",
+            "artist": "Sfera Ebbasta",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-moonlight-lyrics-sfera-ebbasta.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-moonlight-lyrics-sfera-ebbasta.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-moonlight-von-sfera-ebbasta-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-moonlight-testo-sfera-ebbasta-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-moonlight-de-sfera-ebbasta-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-moonlight-de-sfera-ebbasta-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-moonlight-de-sfera-ebbasta-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/de/album/moonlight/6835544984?i=6835545174&uo=4"
+        },
+        {
+            "rank": 18,
+            "title": "UZI",
+            "artist": "Night Skinny",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-uzi-lyrics-night-skinny.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-uzi-lyrics-night-skinny.html",
+                "it": "https://it.lyricsfeast.com/traduzione-uzi-testo-night-skinny-tradotto-in-italiano.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/uzi/6843130214?i=6843130657&uo=4"
+        },
+        {
+            "rank": 19,
+            "title": "All I Want For Christmas Is You",
+            "artist": "Mariah Carey",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-all-i-want-for-christmas-is-you-lyrics-mariah-carey.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-all-i-want-for-christmas-is-you-lyrics-mariah-carey.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-all-i-want-for-christmas-is-you-von-mariah-carey-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-all-i-want-for-christmas-is-you-testo-mariah-carey-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-all-i-want-for-christmas-is-you-de-mariah-carey-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-all-i-want-for-christmas-is-you-de-mariah-carey-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-all-i-want-for-christmas-is-you-de-mariah-carey-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-all-i-want-for-christmas-is-you-песни-mariah-carey-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-all-i-want-for-christmas-is-you-歌詞-mariah-carey-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/all-i-want-for-christmas-is-you/585972750?i=585972803&uo=4"
+        },
+        {
+            "rank": 20,
+            "title": "K & W",
+            "artist": "Night Skinny",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-k-w-lyrics-night-skinny.html",
+            "pages": {},
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/k-w/6843130214?i=6843130653&uo=4"
+        },
+        {
+            "rank": 21,
+            "title": "BbY WOW",
+            "artist": "KAROL G",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-bby-wow-lyrics-karol-g.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-bby-wow-lyrics-karol-g.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-bby-wow-von-karol-g-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-bby-wow-testo-karol-g-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-bby-wow-de-karol-g-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-bby-wow-de-karol-g-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-bby-wow-de-karol-g-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-bby-wow-песни-karol-g-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-bby-wow-歌詞-karol-g-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/bby-wow/6796864741?i=6796864754&uo=4"
+        },
+        {
+            "rank": 22,
+            "title": "Flower In A Hurricane",
+            "artist": "Justice",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-flower-in-a-hurricane-lyrics-justice.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-flower-in-a-hurricane-lyrics-justice.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-flower-in-a-hurricane-von-justice-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-flower-in-a-hurricane-testo-justice-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-flower-in-a-hurricane-de-justice-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-flower-in-a-hurricane-de-justice-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-flower-in-a-hurricane-de-justice-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/flower-in-a-hurricane/6812476961?i=6812477273&uo=4"
+        },
+        {
+            "rank": 23,
+            "title": "Last Christmas (Single Version)",
+            "artist": "Wham!",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-last-christmas-single-version-lyrics-wham.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-last-christmas-single-version-lyrics-wham.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-last-christmas-single-version-von-wham-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-last-christmas-single-version-testo-wham-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-last-christmas-single-version-de-wham-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-last-christmas-single-version-de-wham-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-last-christmas-single-version-de-wham-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/last-christmas-single-version/202117886?i=202117984&uo=4"
+        },
+        {
+            "rank": 24,
+            "title": "Ti ricordi",
+            "artist": "Sfera Ebbasta",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-ti-ricordi-lyrics-sfera-ebbasta.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-ti-ricordi-lyrics-sfera-ebbasta.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-ti-ricordi-von-sfera-ebbasta-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-ti-ricordi-testo-sfera-ebbasta-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-ti-ricordi-de-sfera-ebbasta-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-ti-ricordi-de-sfera-ebbasta-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-ti-ricordi-de-sfera-ebbasta-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/de/album/ti-ricordi/6835544984?i=6835545180&uo=4"
+        },
+        {
+            "rank": 25,
+            "title": "Nella Borsa Di Anna",
+            "artist": "Pinguini Tattici Nucleari",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-nella-borsa-di-anna-lyrics-pinguini-tattici-nucleari.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-nella-borsa-di-anna-lyrics-pinguini-tattici-nucleari.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-nella-borsa-di-anna-von-pinguini-tattici-nucleari-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-nella-borsa-di-anna-testo-pinguini-tattici-nucleari-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-nella-borsa-di-anna-de-pinguini-tattici-nucleari-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-nella-borsa-di-anna-de-pinguini-tattici-nucleari-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-nella-borsa-di-anna-de-pinguini-tattici-nucleari-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/it/album/nella-borsa-di-anna/6821912847?i=6821912849&uo=4"
+        },
+        {
+            "rank": 26,
+            "title": "LUCKY BOY",
+            "artist": "Night Skinny",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-lucky-boy-lyrics-night-skinny.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-lucky-boy-lyrics-night-skinny.html",
+                "it": "https://it.lyricsfeast.com/traduzione-lucky-boy-testo-night-skinny-tradotto-in-italiano.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/lucky-boy/6843130214?i=6843130652&uo=4"
+        },
+        {
+            "rank": 27,
+            "title": "MEDICINA",
+            "artist": "Night Skinny",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-medicina-lyrics-night-skinny.html",
+            "pages": {},
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/medicina/6843130214?i=6843130658&uo=4"
+        },
+        {
+            "rank": 28,
+            "title": "POVERO CON GLI SBATTI | STANDING OVATION",
+            "artist": "Night Skinny",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-povero-con-gli-sbatti-standing-ovation-lyrics-night-skinny.html",
+            "pages": {},
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/povero-con-gli-sbatti-standing-ovation/6843130214?i=6843130665&uo=4"
+        },
+        {
+            "rank": 29,
+            "title": "PASSI",
+            "artist": "Night Skinny",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-passi-lyrics-night-skinny.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-passi-lyrics-night-skinny.html",
+                "it": "https://it.lyricsfeast.com/traduzione-passi-testo-night-skinny-tradotto-in-italiano.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/passi/6843130214?i=6843130662&uo=4"
+        },
+        {
+            "rank": 30,
+            "title": "Sentire La Musica",
+            "artist": "Kid Yugi",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-sentire-la-musica-lyrics-kid-yugi.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-sentire-la-musica-lyrics-kid-yugi.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-sentire-la-musica-von-kid-yugi-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-sentire-la-musica-testo-kid-yugi-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-sentire-la-musica-de-kid-yugi-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-sentire-la-musica-de-kid-yugi-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-sentire-la-musica-de-kid-yugi-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/sentire-la-musica/6826288271?i=6826288477&uo=4"
+        },
+        {
+            "rank": 31,
+            "title": "Eri solo da incontrare",
+            "artist": "Alfa",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-eri-solo-da-incontrare-lyrics-alfa.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-eri-solo-da-incontrare-lyrics-alfa.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-eri-solo-da-incontrare-von-alfa-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-eri-solo-da-incontrare-testo-alfa-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-eri-solo-da-incontrare-de-alfa-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-eri-solo-da-incontrare-de-alfa-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-eri-solo-da-incontrare-de-alfa-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/it/album/eri-solo-da-incontrare/6820638645?i=6820638803&uo=4"
+        },
+        {
+            "rank": 32,
+            "title": "PER NOI (feat. Achille Lauro)",
+            "artist": "Geolier",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-per-noi-feat-achille-lauro-lyrics-geolier.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-per-noi-feat-achille-lauro-lyrics-geolier.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-per-noi-feat-achille-lauro-von-geolier-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-per-noi-feat-achille-lauro-testo-geolier-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-per-noi-feat-achille-lauro-de-geolier-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-per-noi-feat-achille-lauro-de-geolier-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-per-noi-feat-achille-lauro-de-geolier-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/per-noi-feat-achille-lauro/6807790372?i=6807790374&uo=4"
+        },
+        {
+            "rank": 33,
+            "title": "Ti soffro",
+            "artist": "Sfera Ebbasta",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-ti-soffro-lyrics-sfera-ebbasta.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-ti-soffro-lyrics-sfera-ebbasta.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-ti-soffro-von-sfera-ebbasta-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-ti-soffro-testo-sfera-ebbasta-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-ti-soffro-de-sfera-ebbasta-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-ti-soffro-de-sfera-ebbasta-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-ti-soffro-de-sfera-ebbasta-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/de/album/ti-soffro/6835544984?i=6835545173&uo=4"
+        },
+        {
+            "rank": 34,
+            "title": "NON SEI PIÙ TU (feat. Lazza)",
+            "artist": "Geolier",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-non-sei-piu-tu-feat-lazza-lyrics-geolier.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-non-sei-piu-tu-feat-lazza-lyrics-geolier.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-non-sei-piu-tu-feat-lazza-von-geolier-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-non-sei-piu-tu-feat-lazza-testo-geolier-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-non-sei-piu-tu-feat-lazza-de-geolier-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-non-sei-piu-tu-feat-lazza-de-geolier-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-non-sei-piu-tu-feat-lazza-de-geolier-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/it/album/non-sei-pi%C3%B9-tu-feat-lazza/6820922785?i=6820922795&uo=4"
+        },
+        {
+            "rank": 35,
+            "title": "MILLION | VIA DELLA SETE",
+            "artist": "Night Skinny",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-million-via-della-sete-lyrics-night-skinny.html",
+            "pages": {},
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/million-via-della-sete/6843130214?i=6843130664&uo=4"
+        },
+        {
+            "rank": 36,
+            "title": "Bad Bad Bad",
+            "artist": "Shiva",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-bad-bad-bad-lyrics-shiva.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-bad-bad-bad-lyrics-shiva.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-bad-bad-bad-von-shiva-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-bad-bad-bad-testo-shiva-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-bad-bad-bad-de-shiva-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-bad-bad-bad-de-shiva-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-bad-bad-bad-de-shiva-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/bad-bad-bad/1891320348?i=1891320360&uo=4"
+        },
+        {
+            "rank": 37,
+            "title": "Comethe",
+            "artist": "Sfera Ebbasta",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-comethe-lyrics-sfera-ebbasta.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-comethe-lyrics-sfera-ebbasta.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-comethe-von-sfera-ebbasta-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-comethe-testo-sfera-ebbasta-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-comethe-de-sfera-ebbasta-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-comethe-de-sfera-ebbasta-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-comethe-de-sfera-ebbasta-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/de/album/comethe/6835544984?i=6835545184&uo=4"
+        },
+        {
+            "rank": 38,
+            "title": "BIN LADEN | KETAMA RIF",
+            "artist": "Night Skinny",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-bin-laden-ketama-rif-lyrics-night-skinny.html",
+            "pages": {},
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/bin-laden-ketama-rif/6843130214?i=6843130668&uo=4"
+        },
+        {
+            "rank": 39,
+            "title": "CANZONE D'AMORE",
+            "artist": "Geolier",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-canzone-d-amore-lyrics-geolier.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-canzone-d-amore-lyrics-geolier.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-canzone-d-amore-von-geolier-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-canzone-d-amore-testo-geolier-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-canzone-d-amore-de-geolier-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-canzone-d-amore-de-geolier-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-canzone-d-amore-de-geolier-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/it/album/canzone-damore/1861451633?i=1861451990&uo=4"
+        },
+        {
+            "rank": 40,
+            "title": "VIOLA",
+            "artist": "Night Skinny",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-viola-lyrics-night-skinny.html",
+            "pages": {},
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/viola/6843130214?i=6843130666&uo=4"
+        },
+        {
+            "rank": 41,
+            "title": "Ogni volta che sei qui",
+            "artist": "Gazzelle",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-ogni-volta-che-sei-qui-lyrics-gazzelle.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-ogni-volta-che-sei-qui-lyrics-gazzelle.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-ogni-volta-che-sei-qui-von-gazzelle-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-ogni-volta-che-sei-qui-testo-gazzelle-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-ogni-volta-che-sei-qui-de-gazzelle-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-ogni-volta-che-sei-qui-de-gazzelle-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-ogni-volta-che-sei-qui-de-gazzelle-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/it/album/ogni-volta-che-sei-qui/6830255078?i=6830255079&uo=4"
+        },
+        {
+            "rank": 42,
+            "title": "Sorry Scusa Lo Siento",
+            "artist": "Pinguini Tattici Nucleari",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-sorry-scusa-lo-siento-lyrics-pinguini-tattici-nucleari.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-sorry-scusa-lo-siento-lyrics-pinguini-tattici-nucleari.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-sorry-scusa-lo-siento-von-pinguini-tattici-nucleari-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-sorry-scusa-lo-siento-testo-pinguini-tattici-nucleari-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-sorry-scusa-lo-siento-de-pinguini-tattici-nucleari-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-sorry-scusa-lo-siento-de-pinguini-tattici-nucleari-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-sorry-scusa-lo-siento-de-pinguini-tattici-nucleari-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/it/album/sorry-scusa-lo-siento/6766522569?i=6766522572&uo=4"
+        },
+        {
+            "rank": 43,
+            "title": "2 GIORNI DI FILA (feat. Sfera Ebbasta, ANNA)",
+            "artist": "Geolier",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-2-giorni-di-fila-feat-sfera-ebbasta-anna-lyrics-geolier.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-2-giorni-di-fila-feat-sfera-ebbasta-anna-lyrics-geolier.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-2-giorni-di-fila-feat-sfera-ebbasta-anna-von-geolier-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-2-giorni-di-fila-feat-sfera-ebbasta-anna-testo-geolier-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-2-giorni-di-fila-feat-sfera-ebbasta-anna-de-geolier-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-2-giorni-di-fila-feat-sfera-ebbasta-anna-de-geolier-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-2-giorni-di-fila-feat-sfera-ebbasta-anna-de-geolier-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/it/album/2-giorni-di-fila-feat-sfera-ebbasta-anna/1861451633?i=1861451640&uo=4"
+        },
+        {
+            "rank": 44,
+            "title": "Obsessed",
+            "artist": "Shiva",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-obsessed-lyrics-shiva.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-obsessed-lyrics-shiva.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-obsessed-von-shiva-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-obsessed-testo-shiva-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-obsessed-de-shiva-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-obsessed-de-shiva-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-obsessed-de-shiva-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/obsessed/1891320348?i=1891320358&uo=4"
+        },
+        {
+            "rank": 45,
+            "title": "It's Beginning To Look A Lot Like Christmas",
+            "artist": "Michael Buble",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-it-s-beginning-to-look-a-lot-like-christmas-lyrics-michael-buble.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-it-s-beginning-to-look-a-lot-like-christmas-lyrics-michael-buble.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-it-s-beginning-to-look-a-lot-like-christmas-von-michael-buble-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-it-s-beginning-to-look-a-lot-like-christmas-testo-michael-buble-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-it-s-beginning-to-look-a-lot-like-christmas-de-michael-buble-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-it-s-beginning-to-look-a-lot-like-christmas-de-michael-buble-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-it-s-beginning-to-look-a-lot-like-christmas-de-michael-buble-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-it-s-beginning-to-look-a-lot-like-christmas-песни-michael-buble-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-it-s-beginning-to-look-a-lot-like-christmas-歌詞-michael-buble-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831&uo=4"
+        },
+        {
+            "rank": 46,
+            "title": "Corvetto",
+            "artist": "Pinguini Tattici Nucleari",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-corvetto-lyrics-pinguini-tattici-nucleari.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-corvetto-lyrics-pinguini-tattici-nucleari.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-corvetto-von-pinguini-tattici-nucleari-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-corvetto-testo-pinguini-tattici-nucleari-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-corvetto-de-pinguini-tattici-nucleari-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-corvetto-de-pinguini-tattici-nucleari-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-corvetto-de-pinguini-tattici-nucleari-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/it/album/corvetto/6829839283?i=6829839287&uo=4"
+        },
+        {
+            "rank": 47,
+            "title": "Movin' To The Sun",
+            "artist": "HUGEL",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-movin-to-the-sun-lyrics-hugel.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-movin-to-the-sun-lyrics-hugel.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-movin-to-the-sun-von-hugel-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-movin-to-the-sun-testo-hugel-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-movin-to-the-sun-de-hugel-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-movin-to-the-sun-de-hugel-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-movin-to-the-sun-de-hugel-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-movin-to-the-sun-песни-hugel-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-movin-to-the-sun-歌詞-hugel-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/movin-to-the-sun/6769069923?i=6769070199&uo=4"
+        },
+        {
+            "rank": 48,
+            "title": "Da Dio",
+            "artist": "Bresh",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-da-dio-lyrics-bresh.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-da-dio-lyrics-bresh.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-da-dio-von-bresh-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-da-dio-testo-bresh-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-da-dio-de-bresh-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-da-dio-de-bresh-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-da-dio-de-bresh-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/it/album/da-dio/6766894794?i=6766894796&uo=4"
+        },
+        {
+            "rank": 49,
+            "title": "RAGAZZI MADRE 4 EVA",
+            "artist": "Night Skinny",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-ragazzi-madre-4-eva-lyrics-night-skinny.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-ragazzi-madre-4-eva-lyrics-night-skinny.html",
+                "it": "https://it.lyricsfeast.com/traduzione-ragazzi-madre-4-eva-testo-night-skinny-tradotto-in-italiano.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/ragazzi-madre-4-eva/6843130214?i=6843130670&uo=4"
+        },
+        {
+            "rank": 50,
+            "title": "Spie",
+            "artist": "Shiva",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-spie-lyrics-shiva.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-spie-lyrics-shiva.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-spie-von-shiva-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-spie-testo-shiva-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-spie-de-shiva-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-spie-de-shiva-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-spie-de-shiva-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/spie/1891320348?i=1891320576&uo=4"
+        },
+        {
+            "rank": 51,
+            "title": "DON'T TELL NOBODY",
+            "artist": "ANNA",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-don-t-tell-nobody-lyrics-anna.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-don-t-tell-nobody-lyrics-anna.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-don-t-tell-nobody-von-anna-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-don-t-tell-nobody-testo-anna-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-don-t-tell-nobody-de-anna-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-don-t-tell-nobody-de-anna-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-don-t-tell-nobody-de-anna-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/dont-tell-nobody/6787217382?i=6787217385&uo=4"
+        },
+        {
+            "rank": 52,
+            "title": "NEON",
+            "artist": "Sfera Ebbasta",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-neon-lyrics-sfera-ebbasta.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-neon-lyrics-sfera-ebbasta.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-neon-von-sfera-ebbasta-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-neon-testo-sfera-ebbasta-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-neon-de-sfera-ebbasta-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-neon-de-sfera-ebbasta-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-neon-de-sfera-ebbasta-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/neon/1807093589?i=1807093602&uo=4"
+        },
+        {
+            "rank": 53,
+            "title": "Brivido (feat. Marracash)",
+            "artist": "Guè",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-brivido-feat-marracash-lyrics-gue.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-brivido-feat-marracash-lyrics-gue.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-brivido-feat-marracash-von-gue-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-brivido-feat-marracash-testo-gue-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-brivido-feat-marracash-de-gue-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-brivido-feat-marracash-de-gue-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-brivido-feat-marracash-de-gue-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/brivido-feat-marracash/1443282250?i=1443282981&uo=4"
+        },
+        {
+            "rank": 54,
+            "title": "LA GRACIOSA",
+            "artist": "Quevedo",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-la-graciosa-lyrics-quevedo.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-la-graciosa-lyrics-quevedo.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-la-graciosa-von-quevedo-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-la-graciosa-testo-quevedo-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-la-graciosa-de-quevedo-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-la-graciosa-de-quevedo-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-la-graciosa-de-quevedo-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/it/album/la-graciosa/1894271358?i=1894272112&uo=4"
+        },
+        {
+            "rank": 55,
+            "title": "Giornate perse",
+            "artist": "Marco Mengoni",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-giornate-perse-lyrics-marco-mengoni.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-giornate-perse-lyrics-marco-mengoni.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-giornate-perse-von-marco-mengoni-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-giornate-perse-testo-marco-mengoni-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-giornate-perse-de-marco-mengoni-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-giornate-perse-de-marco-mengoni-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-giornate-perse-de-marco-mengoni-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/it/album/giornate-perse/6818203897?i=6818204069&uo=4"
+        },
+        {
+            "rank": 56,
+            "title": "It's The Most Wonderful Time Of The Year",
+            "artist": "Andy Williams",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-it-s-the-most-wonderful-time-of-the-year-lyrics-andy-williams.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-it-s-the-most-wonderful-time-of-the-year-lyrics-andy-williams.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-it-s-the-most-wonderful-time-of-the-year-von-andy-williams-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-it-s-the-most-wonderful-time-of-the-year-testo-andy-williams-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-it-s-the-most-wonderful-time-of-the-year-de-andy-williams-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-it-s-the-most-wonderful-time-of-the-year-de-andy-williams-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-it-s-the-most-wonderful-time-of-the-year-de-andy-williams-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594&uo=4"
+        },
+        {
+            "rank": 57,
+            "title": "94",
+            "artist": "Pinguini Tattici Nucleari",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-94-lyrics-pinguini-tattici-nucleari.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-94-lyrics-pinguini-tattici-nucleari.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-94-von-pinguini-tattici-nucleari-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-94-testo-pinguini-tattici-nucleari-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-94-de-pinguini-tattici-nucleari-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-94-de-pinguini-tattici-nucleari-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-94-de-pinguini-tattici-nucleari-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/it/album/94/6829839283?i=6829839284&uo=4"
+        },
+        {
+            "rank": 58,
+            "title": "Housewife",
+            "artist": "Tate McRae",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-housewife-lyrics-tate-mcrae.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-housewife-lyrics-tate-mcrae.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-housewife-von-tate-mcrae-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-housewife-testo-tate-mcrae-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-housewife-de-tate-mcrae-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-housewife-de-tate-mcrae-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-housewife-de-tate-mcrae-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-housewife-песни-tate-mcrae-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-housewife-歌詞-tate-mcrae-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/housewife/6822497770?i=6822497774&uo=4"
+        },
+        {
+            "rank": 59,
+            "title": "SINTOMI",
+            "artist": "Madame",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-sintomi-lyrics-madame.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-sintomi-lyrics-madame.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-sintomi-von-madame-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-sintomi-testo-madame-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-sintomi-de-madame-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-sintomi-de-madame-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-sintomi-de-madame-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/sintomi/6840075311?i=6840075313&uo=4"
+        },
+        {
+            "rank": 60,
+            "title": "Lacrime ❢ (con Flaco G, Frah Quintale, Izi)",
+            "artist": "MACE",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-lacrime-con-flaco-g-frah-quintale-izi-lyrics-mace.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-lacrime-con-flaco-g-frah-quintale-izi-lyrics-mace.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-lacrime-con-flaco-g-frah-quintale-izi-von-mace-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-lacrime-con-flaco-g-frah-quintale-izi-testo-mace-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-lacrime-con-flaco-g-frah-quintale-izi-de-mace-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-lacrime-con-flaco-g-frah-quintale-izi-de-mace-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-lacrime-con-flaco-g-frah-quintale-izi-de-mace-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/it/album/lacrime-con-flaco-g-frah-quintale-izi/6836010676?i=6836011259&uo=4"
+        },
+        {
+            "rank": 61,
+            "title": "Vita da adulti",
+            "artist": "Angelina Mango",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-vita-da-adulti-lyrics-angelina-mango.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-vita-da-adulti-lyrics-angelina-mango.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-vita-da-adulti-von-angelina-mango-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-vita-da-adulti-testo-angelina-mango-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-vita-da-adulti-de-angelina-mango-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-vita-da-adulti-de-angelina-mango-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-vita-da-adulti-de-angelina-mango-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/it/album/vita-da-adulti/6819787275?i=6819787842&uo=4"
+        },
+        {
+            "rank": 62,
+            "title": "Fammi sapere",
+            "artist": "Marco Mengoni",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-fammi-sapere-lyrics-marco-mengoni.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-fammi-sapere-lyrics-marco-mengoni.html",
+                "it": "https://it.lyricsfeast.com/traduzione-fammi-sapere-testo-marco-mengoni-tradotto-in-italiano.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/it/album/fammi-sapere/6839285906?i=6839285913&uo=4"
+        },
+        {
+            "rank": 63,
+            "title": "VOGUE",
+            "artist": "Don Toliver",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-vogue-lyrics-don-toliver.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-vogue-lyrics-don-toliver.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-vogue-von-don-toliver-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-vogue-testo-don-toliver-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-vogue-de-don-toliver-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-vogue-de-don-toliver-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-vogue-de-don-toliver-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/vogue/6842594048?i=6842594052&uo=4"
+        },
+        {
+            "rank": 64,
+            "title": "Tzunami",
+            "artist": "Faneto",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-tzunami-lyrics-faneto.html",
+            "pages": {},
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/it/album/tzunami/6843058648?i=6843058654&uo=4"
+        },
+        {
+            "rank": 65,
+            "title": "EMANUELE E ANDREA (feat. Shiva)",
+            "artist": "Geolier",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-emanuele-e-andrea-feat-shiva-lyrics-geolier.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-emanuele-e-andrea-feat-shiva-lyrics-geolier.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-emanuele-e-andrea-feat-shiva-von-geolier-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-emanuele-e-andrea-feat-shiva-testo-geolier-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-emanuele-e-andrea-feat-shiva-de-geolier-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-emanuele-e-andrea-feat-shiva-de-geolier-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-emanuele-e-andrea-feat-shiva-de-geolier-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/emanuele-e-andrea-feat-shiva/6820922785?i=6820923138&uo=4"
+        },
+        {
+            "rank": 66,
+            "title": "Cose Nostalgiche",
+            "artist": "Sfera Ebbasta",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-cose-nostalgiche-lyrics-sfera-ebbasta.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-cose-nostalgiche-lyrics-sfera-ebbasta.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-cose-nostalgiche-von-sfera-ebbasta-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-cose-nostalgiche-testo-sfera-ebbasta-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-cose-nostalgiche-de-sfera-ebbasta-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-cose-nostalgiche-de-sfera-ebbasta-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-cose-nostalgiche-de-sfera-ebbasta-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/de/album/cose-nostalgiche/6835544984?i=6835545283&uo=4"
+        },
+        {
+            "rank": 67,
+            "title": "Feliz Navidad",
+            "artist": "José Feliciano",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-feliz-navidad-lyrics-josé-feliciano.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-feliz-navidad-lyrics-josé-feliciano.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-feliz-navidad-von-josé-feliciano-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-feliz-navidad-testo-josé-feliciano-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-feliz-navidad-de-josé-feliciano-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-feliz-navidad-de-josé-feliciano-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-feliz-navidad-de-josé-feliciano-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/feliz-navidad/255615877?i=255615879&uo=4"
+        },
+        {
+            "rank": 68,
+            "title": "Visiera A Becco",
+            "artist": "Sfera Ebbasta",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-visiera-a-becco-lyrics-sfera-ebbasta.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-visiera-a-becco-lyrics-sfera-ebbasta.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-visiera-a-becco-von-sfera-ebbasta-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-visiera-a-becco-testo-sfera-ebbasta-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-visiera-a-becco-de-sfera-ebbasta-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-visiera-a-becco-de-sfera-ebbasta-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-visiera-a-becco-de-sfera-ebbasta-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/it/album/visiera-a-becco/1440864547?i=1440865073&uo=4"
+        },
+        {
+            "rank": 69,
+            "title": "OSSESSIONE",
+            "artist": "Samurai Jay",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-ossessione-lyrics-samurai-jay.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-ossessione-lyrics-samurai-jay.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-ossessione-von-samurai-jay-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-ossessione-testo-samurai-jay-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-ossessione-de-samurai-jay-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-ossessione-de-samurai-jay-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-ossessione-de-samurai-jay-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/it/album/ossessione/1878078754?i=1878078755&uo=4"
+        },
+        {
+            "rank": 70,
+            "title": "DAVVERODAVVERO",
+            "artist": "Artie 5ive",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-davverodavvero-lyrics-artie-5ive.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-davverodavvero-lyrics-artie-5ive.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-davverodavvero-von-artie-5ive-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-davverodavvero-testo-artie-5ive-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-davverodavvero-de-artie-5ive-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-davverodavvero-de-artie-5ive-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-davverodavvero-de-artie-5ive-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/davverodavvero/1801486311?i=1801486338&uo=4"
+        },
+        {
+            "rank": 71,
+            "title": "LA TESTA GIRA",
+            "artist": "Fred De Palma",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-la-testa-gira-lyrics-fred-de-palma.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-la-testa-gira-lyrics-fred-de-palma.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-la-testa-gira-von-fred-de-palma-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-la-testa-gira-testo-fred-de-palma-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-la-testa-gira-de-fred-de-palma-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-la-testa-gira-de-fred-de-palma-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-la-testa-gira-de-fred-de-palma-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/it/album/la-testa-gira/1887266899?i=1887266912&uo=4"
+        },
+        {
+            "rank": 72,
+            "title": "Vorrei (feat. Lazza)",
+            "artist": "Shiva",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-vorrei-feat-lazza-lyrics-shiva.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-vorrei-feat-lazza-lyrics-shiva.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-vorrei-feat-lazza-von-shiva-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-vorrei-feat-lazza-testo-shiva-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-vorrei-feat-lazza-de-shiva-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-vorrei-feat-lazza-de-shiva-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-vorrei-feat-lazza-de-shiva-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/it/album/vorrei-feat-lazza/1654187943?i=1654187947&uo=4"
+        },
+        {
+            "rank": 73,
+            "title": "Snowman",
+            "artist": "Sia",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-snowman-lyrics-sia.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-snowman-lyrics-sia.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-snowman-von-sia-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-snowman-testo-sia-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-snowman-de-sia-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-snowman-de-sia-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-snowman-de-sia-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-snowman-песни-sia-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-snowman-歌詞-sia-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/snowman/1440098012?i=1440098017&uo=4"
+        },
+        {
+            "rank": 74,
+            "title": "Amica (con Madame)",
+            "artist": "Annalisa",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-amica-con-madame-lyrics-annalisa.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-amica-con-madame-lyrics-annalisa.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-amica-con-madame-von-annalisa-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-amica-con-madame-testo-annalisa-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-amica-con-madame-de-annalisa-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-amica-con-madame-de-annalisa-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-amica-con-madame-de-annalisa-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/it/album/amica-con-madame/6805617280?i=6805617284&uo=4"
+        },
+        {
+            "rank": 75,
+            "title": "Wonderwall (Remastered)",
+            "artist": "Oasis",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-wonderwall-remastered-lyrics-oasis.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-wonderwall-remastered-lyrics-oasis.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-wonderwall-remastered-von-oasis-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-wonderwall-remastered-testo-oasis-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-wonderwall-remastered-de-oasis-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-wonderwall-remastered-de-oasis-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-wonderwall-remastered-de-oasis-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/wonderwall-remastered/1525933483?i=1525933490&uo=4"
+        },
+        {
+            "rank": 76,
+            "title": "Let It Snow! Let It Snow! Let It Snow!",
+            "artist": "Dean Martin",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-let-it-snow-let-it-snow-let-it-snow-lyrics-dean-martin.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-let-it-snow-let-it-snow-let-it-snow-lyrics-dean-martin.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-let-it-snow-let-it-snow-let-it-snow-von-dean-martin-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-let-it-snow-let-it-snow-let-it-snow-testo-dean-martin-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-let-it-snow-let-it-snow-let-it-snow-de-dean-martin-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-let-it-snow-let-it-snow-let-it-snow-de-dean-martin-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-let-it-snow-let-it-snow-let-it-snow-de-dean-martin-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243&uo=4"
+        },
+        {
+            "rank": 78,
+            "title": "L'Amore Non Mi Basta",
+            "artist": "Emma",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-l-amore-non-mi-basta-lyrics-emma.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-l-amore-non-mi-basta-lyrics-emma.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-l-amore-non-mi-basta-von-emma-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-l-amore-non-mi-basta-testo-emma-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-l-amore-non-mi-basta-de-emma-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-l-amore-non-mi-basta-de-emma-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-l-amore-non-mi-basta-de-emma-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-l-amore-non-mi-basta-песни-emma-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-l-amore-non-mi-basta-歌詞-emma-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/it/album/lamore-non-mi-basta/1440862210?i=1440862324&uo=4"
+        },
+        {
+            "rank": 79,
+            "title": "Underneath The Tree",
+            "artist": "Kelly Clarkson",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-underneath-the-tree-lyrics-kelly-clarkson.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-underneath-the-tree-lyrics-kelly-clarkson.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-underneath-the-tree-von-kelly-clarkson-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-underneath-the-tree-testo-kelly-clarkson-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-underneath-the-tree-de-kelly-clarkson-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-underneath-the-tree-de-kelly-clarkson-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-underneath-the-tree-de-kelly-clarkson-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-underneath-the-tree-песни-kelly-clarkson-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-underneath-the-tree-歌詞-kelly-clarkson-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/underneath-the-tree/1537216364?i=1537216368&uo=4"
+        },
+        {
+            "rank": 80,
+            "title": "Shai",
+            "artist": "Faneto",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-shai-lyrics-faneto.html",
+            "pages": {},
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/shai/6843058648?i=6843058655&uo=4"
+        },
+        {
+            "rank": 81,
+            "title": "Un Altro Show (feat. Geolier)",
+            "artist": "Shiva",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-un-altro-show-feat-geolier-lyrics-shiva.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-un-altro-show-feat-geolier-lyrics-shiva.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-un-altro-show-feat-geolier-von-shiva-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-un-altro-show-feat-geolier-testo-shiva-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-un-altro-show-feat-geolier-de-shiva-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-un-altro-show-feat-geolier-de-shiva-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-un-altro-show-feat-geolier-de-shiva-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/it/album/un-altro-show-feat-geolier/1654187943?i=1654188262&uo=4"
+        },
+        {
+            "rank": 82,
+            "title": "Ora che non ho più te",
+            "artist": "Cesare Cremonini",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-ora-che-non-ho-piu-te-lyrics-cesare-cremonini.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-ora-che-non-ho-piu-te-lyrics-cesare-cremonini.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-ora-che-non-ho-piu-te-von-cesare-cremonini-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-ora-che-non-ho-piu-te-testo-cesare-cremonini-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-ora-che-non-ho-piu-te-de-cesare-cremonini-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-ora-che-non-ho-piu-te-de-cesare-cremonini-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-ora-che-non-ho-piu-te-de-cesare-cremonini-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/it/album/ora-che-non-ho-pi%C3%B9-te/1765021040?i=1765021052&uo=4"
+        },
+        {
+            "rank": 83,
+            "title": "Beauty and a Beat (feat. Nicki Minaj)",
+            "artist": "Justin Bieber",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-beauty-and-a-beat-feat-nicki-minaj-lyrics-justin-bieber.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-beauty-and-a-beat-feat-nicki-minaj-lyrics-justin-bieber.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-beauty-and-a-beat-feat-nicki-minaj-von-justin-bieber-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-beauty-and-a-beat-feat-nicki-minaj-testo-justin-bieber-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-beauty-and-a-beat-feat-nicki-minaj-de-justin-bieber-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-beauty-and-a-beat-feat-nicki-minaj-de-justin-bieber-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-beauty-and-a-beat-feat-nicki-minaj-de-justin-bieber-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/beauty-and-a-beat-feat-nicki-minaj/1440650852?i=1440650961&uo=4"
+        },
+        {
+            "rank": 84,
+            "title": "ROMANTICA",
+            "artist": "Ultimo",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-romantica-lyrics-ultimo.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-romantica-lyrics-ultimo.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-romantica-von-ultimo-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-romantica-testo-ultimo-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-romantica-de-ultimo-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-romantica-de-ultimo-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-romantica-de-ultimo-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/it/album/romantica/6769832205?i=6769832207&uo=4"
+        },
+        {
+            "rank": 85,
+            "title": "Santa Tell Me",
+            "artist": "Ariana Grande",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-santa-tell-me-lyrics-ariana-grande.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-santa-tell-me-lyrics-ariana-grande.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-santa-tell-me-von-ariana-grande-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-santa-tell-me-testo-ariana-grande-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-santa-tell-me-de-ariana-grande-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-santa-tell-me-de-ariana-grande-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-santa-tell-me-de-ariana-grande-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-santa-tell-me-песни-ariana-grande-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-santa-tell-me-歌詞-ariana-grande-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/santa-tell-me/1444319981?i=1444319982&uo=4"
+        },
+        {
+            "rank": 86,
+            "title": "Suolo Francese",
+            "artist": "Faneto",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-suolo-francese-lyrics-faneto.html",
+            "pages": {},
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/suolo-francese/6835327725?i=6835327726&uo=4"
+        },
+        {
+            "rank": 87,
+            "title": "Balorda nostalgia",
+            "artist": "Olly",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-balorda-nostalgia-lyrics-olly.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-balorda-nostalgia-lyrics-olly.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-balorda-nostalgia-von-olly-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-balorda-nostalgia-testo-olly-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-balorda-nostalgia-de-olly-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-balorda-nostalgia-de-olly-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-balorda-nostalgia-de-olly-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/it/album/balorda-nostalgia/1794347275?i=1794347276&uo=4"
+        },
+        {
+            "rank": 88,
+            "title": "CASINI",
+            "artist": "Marracash",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-casini-lyrics-marracash.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-casini-lyrics-marracash.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-casini-von-marracash-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-casini-testo-marracash-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-casini-de-marracash-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-casini-de-marracash-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-casini-de-marracash-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/casini/6809006637?i=6809006648&uo=4"
+        },
+        {
+            "rank": 89,
+            "title": "UHLALA",
+            "artist": "Sfera Ebbasta",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-uhlala-lyrics-sfera-ebbasta.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-uhlala-lyrics-sfera-ebbasta.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-uhlala-von-sfera-ebbasta-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-uhlala-testo-sfera-ebbasta-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-uhlala-de-sfera-ebbasta-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-uhlala-de-sfera-ebbasta-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-uhlala-de-sfera-ebbasta-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/uhlala/1588744198?i=1588744445&uo=4"
+        },
+        {
+            "rank": 90,
+            "title": "ME LO MERITO",
+            "artist": "Don Pero",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-me-lo-merito-lyrics-don-pero.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-me-lo-merito-lyrics-don-pero.html",
+                "it": "https://it.lyricsfeast.com/traduzione-me-lo-merito-testo-don-pero-tradotto-in-italiano.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/it/album/me-lo-merito/6839169116?i=6839169117&uo=4"
+        },
+        {
+            "rank": 91,
+            "title": "Vivian",
+            "artist": "Alex Fontana",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-vivian-lyrics-alex-fontana.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-vivian-lyrics-alex-fontana.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-vivian-von-alex-fontana-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-vivian-testo-alex-fontana-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-vivian-de-alex-fontana-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-vivian-de-alex-fontana-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-vivian-de-alex-fontana-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/it/album/vivian/6835700824?i=6835700827&uo=4"
+        },
+        {
+            "rank": 92,
+            "title": "BAILE INoLVIDABLE",
+            "artist": "Bad Bunny",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-baile-inolvidable-lyrics-bad-bunny.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-baile-inolvidable-lyrics-bad-bunny.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-baile-inolvidable-von-bad-bunny-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-baile-inolvidable-testo-bad-bunny-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-baile-inolvidable-de-bad-bunny-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-baile-inolvidable-de-bad-bunny-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-baile-inolvidable-de-bad-bunny-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/baile-inolvidable/1787022393?i=1787022842&uo=4"
+        },
+        {
+            "rank": 93,
+            "title": "Gotham (feat. Kid Yugi)",
+            "artist": "Shiva",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-gotham-feat-kid-yugi-lyrics-shiva.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-gotham-feat-kid-yugi-lyrics-shiva.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-gotham-feat-kid-yugi-von-shiva-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-gotham-feat-kid-yugi-testo-shiva-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-gotham-feat-kid-yugi-de-shiva-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-gotham-feat-kid-yugi-de-shiva-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-gotham-feat-kid-yugi-de-shiva-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/it/album/gotham-feat-kid-yugi/1765543345?i=1765543358&uo=4"
+        },
+        {
+            "rank": 94,
+            "title": "Fallire Però Insieme",
+            "artist": "Pinguini Tattici Nucleari",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-fallire-pero-insieme-lyrics-pinguini-tattici-nucleari.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-fallire-pero-insieme-lyrics-pinguini-tattici-nucleari.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-fallire-pero-insieme-von-pinguini-tattici-nucleari-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-fallire-pero-insieme-testo-pinguini-tattici-nucleari-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-fallire-pero-insieme-de-pinguini-tattici-nucleari-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-fallire-pero-insieme-de-pinguini-tattici-nucleari-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-fallire-pero-insieme-de-pinguini-tattici-nucleari-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/it/album/fallire-per%C3%B2-insieme/6829839283?i=6829839285&uo=4"
+        },
+        {
+            "rank": 95,
+            "title": "Castelli di Sabbia",
+            "artist": "Faneto",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-castelli-di-sabbia-lyrics-faneto.html",
+            "pages": {},
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/castelli-di-sabbia/6843058648?i=6843058659&uo=4"
+        },
+        {
+            "rank": 96,
+            "title": "WHITE GIRL WASTED",
+            "artist": "ANNA",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-white-girl-wasted-lyrics-anna.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-white-girl-wasted-lyrics-anna.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-white-girl-wasted-von-anna-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-white-girl-wasted-testo-anna-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-white-girl-wasted-de-anna-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-white-girl-wasted-de-anna-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-white-girl-wasted-de-anna-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/white-girl-wasted/6780847521?i=6780847784&uo=4"
+        },
+        {
+            "rank": 97,
+            "title": "AUTORITÀ",
+            "artist": "Geolier",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-autorita-lyrics-geolier.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-autorita-lyrics-geolier.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-autorita-von-geolier-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-autorita-testo-geolier-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-autorita-de-geolier-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-autorita-de-geolier-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-autorita-de-geolier-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/autorit%C3%A0/6774189281?i=6774189282&uo=4"
+        },
+        {
+            "rank": 98,
+            "title": "Paranoia ༦ (con 22simba, nayt, prima stanza a destra)",
+            "artist": "MACE",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-paranoia-con-22simba-nayt-prima-stanza-a-destra-lyrics-mace.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-paranoia-con-22simba-nayt-prima-stanza-a-destra-lyrics-mace.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-paranoia-con-22simba-nayt-prima-stanza-a-destra-von-mace-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-paranoia-con-22simba-nayt-prima-stanza-a-destra-testo-mace-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-paranoia-con-22simba-nayt-prima-stanza-a-destra-de-mace-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-paranoia-con-22simba-nayt-prima-stanza-a-destra-de-mace-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-paranoia-con-22simba-nayt-prima-stanza-a-destra-de-mace-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/it/album/paranoia-%E0%BC%A6-con-22simba-nayt-prima-stanza-a-destra/6836010676?i=6836011969&uo=4"
+        },
+        {
+            "rank": 99,
+            "title": "Bugie",
+            "artist": "Shiva",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-bugie-lyrics-shiva.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-bugie-lyrics-shiva.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-bugie-von-shiva-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-bugie-testo-shiva-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-bugie-de-shiva-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-bugie-de-shiva-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-bugie-de-shiva-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/bugie/6803971068?i=6803971415&uo=4"
+        },
+        {
+            "rank": 100,
+            "title": "CENERE",
+            "artist": "Lazza",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-cenere-lyrics-lazza.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-cenere-lyrics-lazza.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-cenere-von-lazza-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-cenere-testo-lazza-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-cenere-de-lazza-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-cenere-de-lazza-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-cenere-de-lazza-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/it/album/cenere/1668997865?i=1668997871&uo=4"
+        }
+    ]
+}

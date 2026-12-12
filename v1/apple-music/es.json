@@ -1,0 +1,1669 @@
+{
+    "title": "Apple Music most played: Spain",
+    "description": "Apple Music's most played songs in Spain on 2026-12-12, with each song's lyrics and translations on LyricsFeast.",
+    "updated": "2026-12-12T16:20:01Z",
+    "source": "Apple Music (chart positions and apple_music_url) and LyricsFeast (lyrics links)",
+    "attribution": "Please credit LyricsFeast (https://lyricsfeast.com/) with a link when you show this data.",
+    "docs": "https://lyricsfeast.com/charts-api.html",
+    "country": "es",
+    "chart_date": "2026-12-12",
+    "apple_notice": "Chart data from Apple Music. Link to Apple Music with apple_music_url when you show it.",
+    "songs": [
+        {
+            "rank": 1,
+            "title": "RETRICA",
+            "artist": "Lucho RK",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-retrica-lyrics-lucho-rk.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-retrica-lyrics-lucho-rk.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-retrica-von-lucho-rk-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-retrica-testo-lucho-rk-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-retrica-de-lucho-rk-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-retrica-de-lucho-rk-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-retrica-de-lucho-rk-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/retrica/6817338538?i=6817338561&uo=4"
+        },
+        {
+            "rank": 2,
+            "title": "Otro Hotel",
+            "artist": "mvrk",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-otro-hotel-lyrics-mvrk.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-otro-hotel-lyrics-mvrk.html",
+                "es": "https://es.lyricsfeast.com/letra-otro-hotel-de-mvrk-en-espanol.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/otro-hotel/6841396578?i=6841396592&uo=4"
+        },
+        {
+            "rank": 3,
+            "title": "BbY WOW",
+            "artist": "KAROL G",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-bby-wow-lyrics-karol-g.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-bby-wow-lyrics-karol-g.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-bby-wow-von-karol-g-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-bby-wow-testo-karol-g-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-bby-wow-de-karol-g-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-bby-wow-de-karol-g-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-bby-wow-de-karol-g-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-bby-wow-песни-karol-g-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-bby-wow-歌詞-karol-g-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/bby-wow/6796864741?i=6796864754&uo=4"
+        },
+        {
+            "rank": 4,
+            "title": "YES",
+            "artist": "mvrk",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-yes-lyrics-mvrk.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-yes-lyrics-mvrk.html",
+                "es": "https://es.lyricsfeast.com/letra-yes-de-mvrk-en-espanol.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/yes/6841396578?i=6841396596&uo=4"
+        },
+        {
+            "rank": 5,
+            "title": "Sexo Nama (feat. De La Rose)",
+            "artist": "Anuel AA",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-sexo-nama-feat-de-la-rose-lyrics-anuel-aa.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-sexo-nama-feat-de-la-rose-lyrics-anuel-aa.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-sexo-nama-feat-de-la-rose-von-anuel-aa-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-sexo-nama-feat-de-la-rose-testo-anuel-aa-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-sexo-nama-feat-de-la-rose-de-anuel-aa-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-sexo-nama-feat-de-la-rose-de-anuel-aa-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-sexo-nama-feat-de-la-rose-de-anuel-aa-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/sexo-nama-feat-de-la-rose/6839341139?i=6839341154&uo=4"
+        },
+        {
+            "rank": 6,
+            "title": "LA GRACIOSA",
+            "artist": "Quevedo",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-la-graciosa-lyrics-quevedo.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-la-graciosa-lyrics-quevedo.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-la-graciosa-von-quevedo-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-la-graciosa-testo-quevedo-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-la-graciosa-de-quevedo-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-la-graciosa-de-quevedo-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-la-graciosa-de-quevedo-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/it/album/la-graciosa/1894271358?i=1894272112&uo=4"
+        },
+        {
+            "rank": 7,
+            "title": "SOY MEJOR 2.0",
+            "artist": "Kristina",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-soy-mejor-2-0-lyrics-kristina.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-soy-mejor-2-0-lyrics-kristina.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-soy-mejor-2-0-von-kristina-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-soy-mejor-2-0-testo-kristina-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-soy-mejor-2-0-de-kristina-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-soy-mejor-2-0-de-kristina-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-soy-mejor-2-0-de-kristina-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/soy-mejor-2-0/6832586454?i=6832586470&uo=4"
+        },
+        {
+            "rank": 8,
+            "title": "RIGHT NOW",
+            "artist": "Lucho RK",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-right-now-lyrics-lucho-rk.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-right-now-lyrics-lucho-rk.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-right-now-von-lucho-rk-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-right-now-testo-lucho-rk-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-right-now-de-lucho-rk-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-right-now-de-lucho-rk-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-right-now-de-lucho-rk-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/right-now/6817338538?i=6817338657&uo=4"
+        },
+        {
+            "rank": 9,
+            "title": "Te Imagino",
+            "artist": "Myke Towers",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-te-imagino-lyrics-myke-towers.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-te-imagino-lyrics-myke-towers.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-te-imagino-von-myke-towers-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-te-imagino-testo-myke-towers-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-te-imagino-de-myke-towers-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-te-imagino-de-myke-towers-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-te-imagino-de-myke-towers-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/es/album/te-imagino/6823686091?i=6823686094&uo=4"
+        },
+        {
+            "rank": 10,
+            "title": "Instagram (feat. Blessd & Wisin)",
+            "artist": "Anuel AA",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-instagram-feat-blessd-wisin-lyrics-anuel-aa.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-instagram-feat-blessd-wisin-lyrics-anuel-aa.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-instagram-feat-blessd-wisin-von-anuel-aa-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-instagram-feat-blessd-wisin-testo-anuel-aa-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-instagram-feat-blessd-wisin-de-anuel-aa-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-instagram-feat-blessd-wisin-de-anuel-aa-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-instagram-feat-blessd-wisin-de-anuel-aa-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/instagram-feat-blessd-wisin/6839341139?i=6839341512&uo=4"
+        },
+        {
+            "rank": 11,
+            "title": "Neblina (feat. Ovy On the Drums)",
+            "artist": "Anuel AA",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-neblina-feat-ovy-on-the-drums-lyrics-anuel-aa.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-neblina-feat-ovy-on-the-drums-lyrics-anuel-aa.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-neblina-feat-ovy-on-the-drums-von-anuel-aa-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-neblina-feat-ovy-on-the-drums-testo-anuel-aa-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-neblina-feat-ovy-on-the-drums-de-anuel-aa-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-neblina-feat-ovy-on-the-drums-de-anuel-aa-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-neblina-feat-ovy-on-the-drums-de-anuel-aa-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/neblina-feat-ovy-on-the-drums/6839341139?i=6839341146&uo=4"
+        },
+        {
+            "rank": 12,
+            "title": "SUMISA",
+            "artist": "Lucho RK",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-sumisa-lyrics-lucho-rk.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-sumisa-lyrics-lucho-rk.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-sumisa-von-lucho-rk-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-sumisa-testo-lucho-rk-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-sumisa-de-lucho-rk-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-sumisa-de-lucho-rk-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-sumisa-de-lucho-rk-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-sumisa-песни-lucho-rk-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-sumisa-歌詞-lucho-rk-和訳.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/es/album/sumisa/6817338538?i=6817338555&uo=4"
+        },
+        {
+            "rank": 13,
+            "title": "CONTIGO",
+            "artist": "Lucho RK",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-contigo-lyrics-lucho-rk.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-contigo-lyrics-lucho-rk.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-contigo-von-lucho-rk-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-contigo-testo-lucho-rk-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-contigo-de-lucho-rk-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-contigo-de-lucho-rk-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-contigo-de-lucho-rk-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/contigo/6817338538?i=6817338546&uo=4"
+        },
+        {
+            "rank": 14,
+            "title": "Yonaguni",
+            "artist": "Bad Bunny",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-yonaguni-lyrics-bad-bunny.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-yonaguni-lyrics-bad-bunny.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-yonaguni-von-bad-bunny-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-yonaguni-testo-bad-bunny-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-yonaguni-de-bad-bunny-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-yonaguni-de-bad-bunny-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-yonaguni-de-bad-bunny-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-yonaguni-песни-bad-bunny-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-yonaguni-歌詞-bad-bunny-和訳.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/yonaguni/1570323047?i=1570323056&uo=4"
+        },
+        {
+            "rank": 15,
+            "title": "LA NOCHE DE ANOCHE",
+            "artist": "Bad Bunny",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-la-noche-de-anoche-lyrics-bad-bunny.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-la-noche-de-anoche-lyrics-bad-bunny.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-la-noche-de-anoche-von-bad-bunny-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-la-noche-de-anoche-testo-bad-bunny-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-la-noche-de-anoche-de-bad-bunny-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-la-noche-de-anoche-de-bad-bunny-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-la-noche-de-anoche-de-bad-bunny-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/la-noche-de-anoche/1542102907?i=1542103215&uo=4"
+        },
+        {
+            "rank": 16,
+            "title": "SUPERESTRELLA",
+            "artist": "Aitana",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-superestrella-lyrics-aitana.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-superestrella-lyrics-aitana.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-superestrella-von-aitana-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-superestrella-testo-aitana-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-superestrella-de-aitana-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-superestrella-de-aitana-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-superestrella-de-aitana-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/es/album/superestrella/1814146266?i=1814146675&uo=4"
+        },
+        {
+            "rank": 17,
+            "title": "CONQUISTADOR",
+            "artist": "Gonzy",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-conquistador-lyrics-gonzy.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-conquistador-lyrics-gonzy.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-conquistador-von-gonzy-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-conquistador-testo-gonzy-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-conquistador-de-gonzy-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-conquistador-de-gonzy-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-conquistador-de-gonzy-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/es/album/conquistador/6829065554?i=6829065561&uo=4"
+        },
+        {
+            "rank": 18,
+            "title": "Los Diablos",
+            "artist": "Anuel AA",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-los-diablos-lyrics-anuel-aa.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-los-diablos-lyrics-anuel-aa.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-los-diablos-von-anuel-aa-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-los-diablos-testo-anuel-aa-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-los-diablos-de-anuel-aa-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-los-diablos-de-anuel-aa-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-los-diablos-de-anuel-aa-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/los-diablos/6839341139?i=6839341144&uo=4"
+        },
+        {
+            "rank": 19,
+            "title": "Vuelve",
+            "artist": "Anuel AA",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-vuelve-lyrics-anuel-aa.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-vuelve-lyrics-anuel-aa.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-vuelve-von-anuel-aa-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-vuelve-testo-anuel-aa-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-vuelve-de-anuel-aa-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-vuelve-de-anuel-aa-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-vuelve-de-anuel-aa-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/es/album/vuelve/6818353344?i=6818353346&uo=4"
+        },
+        {
+            "rank": 20,
+            "title": "AIRE",
+            "artist": "Lucho RK",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-aire-lyrics-lucho-rk.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-aire-lyrics-lucho-rk.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-aire-von-lucho-rk-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-aire-testo-lucho-rk-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-aire-de-lucho-rk-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-aire-de-lucho-rk-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-aire-de-lucho-rk-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/aire/6784833436?i=6784833437&uo=4"
+        },
+        {
+            "rank": 21,
+            "title": "AL GOLPITO",
+            "artist": "Quevedo",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-al-golpito-lyrics-quevedo.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-al-golpito-lyrics-quevedo.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-al-golpito-von-quevedo-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-al-golpito-testo-quevedo-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-al-golpito-de-quevedo-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-al-golpito-de-quevedo-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-al-golpito-de-quevedo-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/it/album/al-golpito/1894271358?i=1894271858&uo=4"
+        },
+        {
+            "rank": 22,
+            "title": "Se Toco El T#tito Con Mi Gl*ck",
+            "artist": "Anuel AA",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-se-toco-el-t-tito-con-mi-gl-ck-lyrics-anuel-aa.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-se-toco-el-t-tito-con-mi-gl-ck-lyrics-anuel-aa.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-se-toco-el-t-tito-con-mi-gl-ck-von-anuel-aa-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-se-toco-el-t-tito-con-mi-gl-ck-testo-anuel-aa-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-se-toco-el-t-tito-con-mi-gl-ck-de-anuel-aa-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-se-toco-el-t-tito-con-mi-gl-ck-de-anuel-aa-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-se-toco-el-t-tito-con-mi-gl-ck-de-anuel-aa-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/se-toco-el-t-tito-con-mi-gl-ck/6839341139?i=6839341152&uo=4"
+        },
+        {
+            "rank": 23,
+            "title": "SORDO DE UN PIE (interludio)",
+            "artist": "Lucho RK",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-sordo-de-un-pie-interludio-lyrics-lucho-rk.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-sordo-de-un-pie-interludio-lyrics-lucho-rk.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-sordo-de-un-pie-interludio-von-lucho-rk-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-sordo-de-un-pie-interludio-testo-lucho-rk-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-sordo-de-un-pie-interludio-de-lucho-rk-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-sordo-de-un-pie-interludio-de-lucho-rk-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-sordo-de-un-pie-interludio-de-lucho-rk-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/sordo-de-un-pie-interludio/6817338538?i=6817338666&uo=4"
+        },
+        {
+            "rank": 24,
+            "title": "KOKO",
+            "artist": "Omar Courtz",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-koko-lyrics-omar-courtz.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-koko-lyrics-omar-courtz.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-koko-von-omar-courtz-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-koko-testo-omar-courtz-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-koko-de-omar-courtz-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-koko-de-omar-courtz-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-koko-de-omar-courtz-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/koko/1877481995?i=1877482633&uo=4"
+        },
+        {
+            "rank": 25,
+            "title": "carita linda ;)",
+            "artist": "Alleh",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-carita-linda-lyrics-alleh.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-carita-linda-lyrics-alleh.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-carita-linda-von-alleh-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-carita-linda-testo-alleh-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-carita-linda-de-alleh-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-carita-linda-de-alleh-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-carita-linda-de-alleh-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/carita-linda/6830289713?i=6830289782&uo=4"
+        },
+        {
+            "rank": 26,
+            "title": "La Falda",
+            "artist": "Judeline",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-la-falda-lyrics-judeline.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-la-falda-lyrics-judeline.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-la-falda-von-judeline-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-la-falda-testo-judeline-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-la-falda-de-judeline-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-la-falda-de-judeline-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-la-falda-de-judeline-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/la-falda/6819177800?i=6819178076&uo=4"
+        },
+        {
+            "rank": 27,
+            "title": "Jukiar",
+            "artist": "Clarent",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-jukiar-lyrics-clarent.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-jukiar-lyrics-clarent.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-jukiar-von-clarent-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-jukiar-testo-clarent-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-jukiar-de-clarent-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-jukiar-de-clarent-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-jukiar-de-clarent-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/jukiar/6816297798?i=6816298049&uo=4"
+        },
+        {
+            "rank": 28,
+            "title": "Amanece",
+            "artist": "Anuel AA",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-amanece-lyrics-anuel-aa.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-amanece-lyrics-anuel-aa.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-amanece-von-anuel-aa-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-amanece-testo-anuel-aa-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-amanece-de-anuel-aa-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-amanece-de-anuel-aa-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-amanece-de-anuel-aa-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/es/album/amanece/1445474496?i=1445474682&uo=4"
+        },
+        {
+            "rank": 29,
+            "title": "pa ti toa <3",
+            "artist": "Ana Mena",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-pa-ti-toa-3-lyrics-ana-mena.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-pa-ti-toa-3-lyrics-ana-mena.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-pa-ti-toa-3-von-ana-mena-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-pa-ti-toa-3-testo-ana-mena-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-pa-ti-toa-3-de-ana-mena-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-pa-ti-toa-3-de-ana-mena-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-pa-ti-toa-3-de-ana-mena-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/pa-ti-toa-3/6774634328?i=6774634329&uo=4"
+        },
+        {
+            "rank": 30,
+            "title": "Las mas bonitas son p#tas",
+            "artist": "Anuel AA",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-las-mas-bonitas-son-p-tas-lyrics-anuel-aa.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-las-mas-bonitas-son-p-tas-lyrics-anuel-aa.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-las-mas-bonitas-son-p-tas-von-anuel-aa-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-las-mas-bonitas-son-p-tas-testo-anuel-aa-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-las-mas-bonitas-son-p-tas-de-anuel-aa-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-las-mas-bonitas-son-p-tas-de-anuel-aa-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-las-mas-bonitas-son-p-tas-de-anuel-aa-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/es/album/las-mas-bonitas-son-p-tas/6784402197?i=6784402416&uo=4"
+        },
+        {
+            "rank": 31,
+            "title": "Ojitos Lindos",
+            "artist": "Bad Bunny",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-ojitos-lindos-lyrics-bad-bunny.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-ojitos-lindos-lyrics-bad-bunny.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-ojitos-lindos-von-bad-bunny-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-ojitos-lindos-testo-bad-bunny-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-ojitos-lindos-de-bad-bunny-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-ojitos-lindos-de-bad-bunny-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-ojitos-lindos-de-bad-bunny-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/ojitos-lindos/1622045624?i=1622045962&uo=4"
+        },
+        {
+            "rank": 32,
+            "title": "Dardos",
+            "artist": "Romeo Santos",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-dardos-lyrics-romeo-santos.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-dardos-lyrics-romeo-santos.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-dardos-von-romeo-santos-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-dardos-testo-romeo-santos-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-dardos-de-romeo-santos-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-dardos-de-romeo-santos-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-dardos-de-romeo-santos-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/dardos/1848960616?i=1848960624&uo=4"
+        },
+        {
+            "rank": 33,
+            "title": "Malas Ideas",
+            "artist": "Ozuna",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-malas-ideas-lyrics-ozuna.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-malas-ideas-lyrics-ozuna.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-malas-ideas-von-ozuna-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-malas-ideas-testo-ozuna-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-malas-ideas-de-ozuna-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-malas-ideas-de-ozuna-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-malas-ideas-de-ozuna-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/es/album/malas-ideas/6837454999?i=6837455160&uo=4"
+        },
+        {
+            "rank": 34,
+            "title": "DOGGY",
+            "artist": "La Pantera",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-doggy-lyrics-la-pantera.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-doggy-lyrics-la-pantera.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-doggy-von-la-pantera-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-doggy-testo-la-pantera-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-doggy-de-la-pantera-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-doggy-de-la-pantera-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-doggy-de-la-pantera-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/es/album/doggy/6823633149?i=6823633156&uo=4"
+        },
+        {
+            "rank": 35,
+            "title": "LNMLDM",
+            "artist": "Hades66",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-lnmldm-lyrics-hades66.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-lnmldm-lyrics-hades66.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-lnmldm-von-hades66-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-lnmldm-testo-hades66-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-lnmldm-de-hades66-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-lnmldm-de-hades66-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-lnmldm-de-hades66-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/es/album/lnmldm/6838821615?i=6838821622&uo=4"
+        },
+        {
+            "rank": 36,
+            "title": "Vete",
+            "artist": "Bad Bunny",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-vete-lyrics-bad-bunny.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-vete-lyrics-bad-bunny.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-vete-von-bad-bunny-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-vete-testo-bad-bunny-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-vete-de-bad-bunny-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-vete-de-bad-bunny-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-vete-de-bad-bunny-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/es/album/vete/1500776322?i=1500776923&uo=4"
+        },
+        {
+            "rank": 37,
+            "title": "Odio Cuando Te Vas",
+            "artist": "Anuel AA",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-odio-cuando-te-vas-lyrics-anuel-aa.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-odio-cuando-te-vas-lyrics-anuel-aa.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-odio-cuando-te-vas-von-anuel-aa-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-odio-cuando-te-vas-testo-anuel-aa-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-odio-cuando-te-vas-de-anuel-aa-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-odio-cuando-te-vas-de-anuel-aa-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-odio-cuando-te-vas-de-anuel-aa-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/odio-cuando-te-vas/6839341139?i=6839341502&uo=4"
+        },
+        {
+            "rank": 38,
+            "title": "All I Want For Christmas Is You",
+            "artist": "Mariah Carey",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-all-i-want-for-christmas-is-you-lyrics-mariah-carey.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-all-i-want-for-christmas-is-you-lyrics-mariah-carey.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-all-i-want-for-christmas-is-you-von-mariah-carey-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-all-i-want-for-christmas-is-you-testo-mariah-carey-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-all-i-want-for-christmas-is-you-de-mariah-carey-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-all-i-want-for-christmas-is-you-de-mariah-carey-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-all-i-want-for-christmas-is-you-de-mariah-carey-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-all-i-want-for-christmas-is-you-песни-mariah-carey-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-all-i-want-for-christmas-is-you-歌詞-mariah-carey-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/all-i-want-for-christmas-is-you/585972750?i=585972803&uo=4"
+        },
+        {
+            "rank": 39,
+            "title": "Dile a El",
+            "artist": "Rauw Alejandro",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-dile-a-el-lyrics-rauw-alejandro.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-dile-a-el-lyrics-rauw-alejandro.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-dile-a-el-von-rauw-alejandro-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-dile-a-el-testo-rauw-alejandro-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-dile-a-el-de-rauw-alejandro-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-dile-a-el-de-rauw-alejandro-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-dile-a-el-de-rauw-alejandro-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/es/album/dile-a-el/1536861742?i=1536861744&uo=4"
+        },
+        {
+            "rank": 40,
+            "title": "BAILE INoLVIDABLE",
+            "artist": "Bad Bunny",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-baile-inolvidable-lyrics-bad-bunny.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-baile-inolvidable-lyrics-bad-bunny.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-baile-inolvidable-von-bad-bunny-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-baile-inolvidable-testo-bad-bunny-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-baile-inolvidable-de-bad-bunny-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-baile-inolvidable-de-bad-bunny-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-baile-inolvidable-de-bad-bunny-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/baile-inolvidable/1787022393?i=1787022842&uo=4"
+        },
+        {
+            "rank": 41,
+            "title": "Flower In A Hurricane",
+            "artist": "Justice",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-flower-in-a-hurricane-lyrics-justice.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-flower-in-a-hurricane-lyrics-justice.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-flower-in-a-hurricane-von-justice-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-flower-in-a-hurricane-testo-justice-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-flower-in-a-hurricane-de-justice-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-flower-in-a-hurricane-de-justice-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-flower-in-a-hurricane-de-justice-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/flower-in-a-hurricane/6812476961?i=6812477273&uo=4"
+        },
+        {
+            "rank": 42,
+            "title": "Tal Vez Un Ignorante Fui (feat. ROA)",
+            "artist": "Anuel AA",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-tal-vez-un-ignorante-fui-feat-roa-lyrics-anuel-aa.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-tal-vez-un-ignorante-fui-feat-roa-lyrics-anuel-aa.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-tal-vez-un-ignorante-fui-feat-roa-von-anuel-aa-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-tal-vez-un-ignorante-fui-feat-roa-testo-anuel-aa-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-tal-vez-un-ignorante-fui-feat-roa-de-anuel-aa-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-tal-vez-un-ignorante-fui-feat-roa-de-anuel-aa-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-tal-vez-un-ignorante-fui-feat-roa-de-anuel-aa-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/tal-vez-un-ignorante-fui-feat-roa/6839341139?i=6839341515&uo=4"
+        },
+        {
+            "rank": 43,
+            "title": "La Perla",
+            "artist": "ROSALÍA",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-la-perla-lyrics-rosalia.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-la-perla-lyrics-rosalia.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-la-perla-von-rosalia-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-la-perla-testo-rosalia-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-la-perla-de-rosalia-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-la-perla-de-rosalia-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-la-perla-de-rosalia-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/es/album/la-perla/1848167516?i=1848167530&uo=4"
+        },
+        {
+            "rank": 44,
+            "title": "Drogas y Depresion",
+            "artist": "Anuel AA",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-drogas-y-depresion-lyrics-anuel-aa.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-drogas-y-depresion-lyrics-anuel-aa.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-drogas-y-depresion-von-anuel-aa-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-drogas-y-depresion-testo-anuel-aa-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-drogas-y-depresion-de-anuel-aa-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-drogas-y-depresion-de-anuel-aa-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-drogas-y-depresion-de-anuel-aa-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/drogas-y-depresion/6839341139?i=6839341495&uo=4"
+        },
+        {
+            "rank": 45,
+            "title": "Si Antes Te Hubiera Conocido",
+            "artist": "KAROL G",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-si-antes-te-hubiera-conocido-lyrics-karol-g.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-si-antes-te-hubiera-conocido-lyrics-karol-g.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-si-antes-te-hubiera-conocido-von-karol-g-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-si-antes-te-hubiera-conocido-testo-karol-g-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-si-antes-te-hubiera-conocido-de-karol-g-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-si-antes-te-hubiera-conocido-de-karol-g-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-si-antes-te-hubiera-conocido-de-karol-g-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/si-antes-te-hubiera-conocido/1752031533?i=1752031539&uo=4"
+        },
+        {
+            "rank": 46,
+            "title": "AGUA",
+            "artist": "Maluma",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-agua-lyrics-maluma.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-agua-lyrics-maluma.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-agua-von-maluma-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-agua-testo-maluma-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-agua-de-maluma-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-agua-de-maluma-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-agua-de-maluma-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/agua/6810372456?i=6810372461&uo=4"
+        },
+        {
+            "rank": 47,
+            "title": "Supersubmarina",
+            "artist": "Vetusta Morla",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-supersubmarina-lyrics-vetusta-morla.html",
+            "pages": {},
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/supersubmarina/6836433499?i=6836433515&uo=4"
+        },
+        {
+            "rank": 49,
+            "title": "Happy Monday (W Sound 10)",
+            "artist": "W Sound",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-happy-monday-w-sound-10-lyrics-w-sound.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-happy-monday-w-sound-10-lyrics-w-sound.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-happy-monday-w-sound-10-von-w-sound-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-happy-monday-w-sound-10-testo-w-sound-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-happy-monday-w-sound-10-de-w-sound-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-happy-monday-w-sound-10-de-w-sound-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-happy-monday-w-sound-10-de-w-sound-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/happy-monday-w-sound-10/6824664210?i=6824664211&uo=4"
+        },
+        {
+            "rank": 50,
+            "title": "DILUVIO",
+            "artist": "Rauw Alejandro",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-diluvio-lyrics-rauw-alejandro.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-diluvio-lyrics-rauw-alejandro.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-diluvio-von-rauw-alejandro-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-diluvio-testo-rauw-alejandro-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-diluvio-de-rauw-alejandro-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-diluvio-de-rauw-alejandro-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-diluvio-de-rauw-alejandro-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/es/album/diluvio/1695650934?i=1695651429&uo=4"
+        },
+        {
+            "rank": 51,
+            "title": "Tremendo Desastre",
+            "artist": "Myke Towers",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-tremendo-desastre-lyrics-myke-towers.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-tremendo-desastre-lyrics-myke-towers.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-tremendo-desastre-von-myke-towers-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-tremendo-desastre-testo-myke-towers-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-tremendo-desastre-de-myke-towers-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-tremendo-desastre-de-myke-towers-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-tremendo-desastre-de-myke-towers-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/tremendo-desastre/6834112503?i=6834112504&uo=4"
+        },
+        {
+            "rank": 52,
+            "title": "Bichote",
+            "artist": "Anuel AA",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-bichote-lyrics-anuel-aa.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-bichote-lyrics-anuel-aa.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-bichote-von-anuel-aa-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-bichote-testo-anuel-aa-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-bichote-de-anuel-aa-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-bichote-de-anuel-aa-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-bichote-de-anuel-aa-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/bichote/6839341139?i=6839341145&uo=4"
+        },
+        {
+            "rank": 53,
+            "title": "De Lejitos (Remix)",
+            "artist": "Jay Wheeler",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-de-lejitos-remix-lyrics-jay-wheeler.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-de-lejitos-remix-lyrics-jay-wheeler.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-de-lejitos-remix-von-jay-wheeler-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-de-lejitos-remix-testo-jay-wheeler-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-de-lejitos-remix-de-jay-wheeler-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-de-lejitos-remix-de-jay-wheeler-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-de-lejitos-remix-de-jay-wheeler-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/es/album/de-lejitos-remix/6770654729?i=6770655342&uo=4"
+        },
+        {
+            "rank": 54,
+            "title": "Se Preparó",
+            "artist": "Ozuna",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-se-preparo-lyrics-ozuna.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-se-preparo-lyrics-ozuna.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-se-preparo-von-ozuna-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-se-preparo-testo-ozuna-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-se-preparo-de-ozuna-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-se-preparo-de-ozuna-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-se-preparo-de-ozuna-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/se-prepar%C3%B3/1269285897?i=1269286798&uo=4"
+        },
+        {
+            "rank": 55,
+            "title": "Bonito, Bonito",
+            "artist": "Thiago Navarro Music",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-bonito-bonito-lyrics-thiago-navarro-music.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-bonito-bonito-lyrics-thiago-navarro-music.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-bonito-bonito-von-thiago-navarro-music-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-bonito-bonito-testo-thiago-navarro-music-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-bonito-bonito-de-thiago-navarro-music-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-bonito-bonito-de-thiago-navarro-music-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-bonito-bonito-de-thiago-navarro-music-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/bonito-bonito/6810810194?i=6810810195&uo=4"
+        },
+        {
+            "rank": 56,
+            "title": "Marc Anthony",
+            "artist": "Anuel AA",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-marc-anthony-lyrics-anuel-aa.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-marc-anthony-lyrics-anuel-aa.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-marc-anthony-von-anuel-aa-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-marc-anthony-testo-anuel-aa-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-marc-anthony-de-anuel-aa-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-marc-anthony-de-anuel-aa-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-marc-anthony-de-anuel-aa-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/marc-anthony/6839341139?i=6839341819&uo=4"
+        },
+        {
+            "rank": 57,
+            "title": "Dichavate",
+            "artist": "Ya Ice Dilan",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-dichavate-lyrics-ya-ice-dilan.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-dichavate-lyrics-ya-ice-dilan.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-dichavate-von-ya-ice-dilan-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-dichavate-testo-ya-ice-dilan-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-dichavate-de-ya-ice-dilan-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-dichavate-de-ya-ice-dilan-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-dichavate-de-ya-ice-dilan-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/dichavate/1865959222?i=1865959223&uo=4"
+        },
+        {
+            "rank": 58,
+            "title": "Me Porto Bonito",
+            "artist": "Bad Bunny",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-me-porto-bonito-lyrics-bad-bunny.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-me-porto-bonito-lyrics-bad-bunny.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-me-porto-bonito-von-bad-bunny-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-me-porto-bonito-testo-bad-bunny-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-me-porto-bonito-de-bad-bunny-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-me-porto-bonito-de-bad-bunny-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-me-porto-bonito-de-bad-bunny-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/me-porto-bonito/1622045624?i=1622045634&uo=4"
+        },
+        {
+            "rank": 59,
+            "title": "LATINA FOREVA",
+            "artist": "KAROL G",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-latina-foreva-lyrics-karol-g.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-latina-foreva-lyrics-karol-g.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-latina-foreva-von-karol-g-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-latina-foreva-testo-karol-g-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-latina-foreva-de-karol-g-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-latina-foreva-de-karol-g-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-latina-foreva-de-karol-g-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/es/album/latina-foreva/1819544141?i=1819544623&uo=4"
+        },
+        {
+            "rank": 60,
+            "title": "DÁKITI",
+            "artist": "Bad Bunny",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-dakiti-lyrics-bad-bunny.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-dakiti-lyrics-bad-bunny.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-dakiti-von-bad-bunny-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-dakiti-testo-bad-bunny-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-dakiti-de-bad-bunny-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-dakiti-de-bad-bunny-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-dakiti-de-bad-bunny-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/es/album/d%C3%A1kiti/1542102907?i=1542103620&uo=4"
+        },
+        {
+            "rank": 61,
+            "title": "Housewife",
+            "artist": "Tate McRae",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-housewife-lyrics-tate-mcrae.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-housewife-lyrics-tate-mcrae.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-housewife-von-tate-mcrae-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-housewife-testo-tate-mcrae-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-housewife-de-tate-mcrae-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-housewife-de-tate-mcrae-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-housewife-de-tate-mcrae-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-housewife-песни-tate-mcrae-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-housewife-歌詞-tate-mcrae-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/housewife/6822497770?i=6822497774&uo=4"
+        },
+        {
+            "rank": 62,
+            "title": "Callaita",
+            "artist": "Bad Bunny",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-callaita-lyrics-bad-bunny.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-callaita-lyrics-bad-bunny.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-callaita-von-bad-bunny-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-callaita-testo-bad-bunny-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-callaita-de-bad-bunny-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-callaita-de-bad-bunny-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-callaita-de-bad-bunny-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/es/album/calla%C3%ADta/1465503234?i=1465503235&uo=4"
+        },
+        {
+            "rank": 63,
+            "title": "MUY RÁPIDO",
+            "artist": "Alleh",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-muy-rapido-lyrics-alleh.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-muy-rapido-lyrics-alleh.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-muy-rapido-von-alleh-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-muy-rapido-testo-alleh-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-muy-rapido-de-alleh-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-muy-rapido-de-alleh-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-muy-rapido-de-alleh-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/muy-r%C3%A1pido/6830438487?i=6830438658&uo=4"
+        },
+        {
+            "rank": 64,
+            "title": "Viento de Cara",
+            "artist": "Love of Lesbian",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-viento-de-cara-lyrics-love-of-lesbian.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-viento-de-cara-lyrics-love-of-lesbian.html",
+                "es": "https://es.lyricsfeast.com/letra-viento-de-cara-de-love-of-lesbian-en-espanol.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/viento-de-cara/6836433499?i=6836433501&uo=4"
+        },
+        {
+            "rank": 65,
+            "title": "Relación Rota",
+            "artist": "Myke Towers",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-relacion-rota-lyrics-myke-towers.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-relacion-rota-lyrics-myke-towers.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-relacion-rota-von-myke-towers-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-relacion-rota-testo-myke-towers-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-relacion-rota-de-myke-towers-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-relacion-rota-de-myke-towers-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-relacion-rota-de-myke-towers-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/es/album/relaci%C3%B3n-rota/1495894612?i=1495895113&uo=4"
+        },
+        {
+            "rank": 66,
+            "title": "Dame Hombro",
+            "artist": "Bulin 47",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-dame-hombro-lyrics-bulin-47.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-dame-hombro-lyrics-bulin-47.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-dame-hombro-von-bulin-47-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-dame-hombro-testo-bulin-47-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-dame-hombro-de-bulin-47-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-dame-hombro-de-bulin-47-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-dame-hombro-de-bulin-47-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/dame-hombro/6820600197?i=6820600198&uo=4"
+        },
+        {
+            "rank": 67,
+            "title": "AMARGURA",
+            "artist": "KAROL G",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-amargura-lyrics-karol-g.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-amargura-lyrics-karol-g.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-amargura-von-karol-g-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-amargura-testo-karol-g-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-amargura-de-karol-g-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-amargura-de-karol-g-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-amargura-de-karol-g-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/es/album/amargura/1670245862?i=1670246089&uo=4"
+        },
+        {
+            "rank": 68,
+            "title": "RESACA EMOCIONAL",
+            "artist": "Lucho RK",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-resaca-emocional-lyrics-lucho-rk.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-resaca-emocional-lyrics-lucho-rk.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-resaca-emocional-von-lucho-rk-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-resaca-emocional-testo-lucho-rk-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-resaca-emocional-de-lucho-rk-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-resaca-emocional-de-lucho-rk-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-resaca-emocional-de-lucho-rk-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/resaca-emocional/6817338538?i=6817338668&uo=4"
+        },
+        {
+            "rank": 69,
+            "title": "Last Christmas (Single Version)",
+            "artist": "Wham!",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-last-christmas-single-version-lyrics-wham.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-last-christmas-single-version-lyrics-wham.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-last-christmas-single-version-von-wham-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-last-christmas-single-version-testo-wham-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-last-christmas-single-version-de-wham-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-last-christmas-single-version-de-wham-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-last-christmas-single-version-de-wham-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/last-christmas-single-version/202117886?i=202117984&uo=4"
+        },
+        {
+            "rank": 70,
+            "title": "Qué Pasaría...",
+            "artist": "Rauw Alejandro",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-que-pasaria-lyrics-rauw-alejandro.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-que-pasaria-lyrics-rauw-alejandro.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-que-pasaria-von-rauw-alejandro-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-que-pasaria-testo-rauw-alejandro-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-que-pasaria-de-rauw-alejandro-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-que-pasaria-de-rauw-alejandro-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-que-pasaria-de-rauw-alejandro-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/es/album/qu%C3%A9-pasar%C3%ADa/1775462846?i=1775462855&uo=4"
+        },
+        {
+            "rank": 71,
+            "title": "EL BACHATÓN DE LA L",
+            "artist": "Lola Indigo",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-el-bachaton-de-la-l-lyrics-lola-indigo.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-el-bachaton-de-la-l-lyrics-lola-indigo.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-el-bachaton-de-la-l-von-lola-indigo-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-el-bachaton-de-la-l-testo-lola-indigo-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-el-bachaton-de-la-l-de-lola-indigo-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-el-bachaton-de-la-l-de-lola-indigo-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-el-bachaton-de-la-l-de-lola-indigo-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/el-bachat%C3%B3n-de-la-l/6767574557?i=6767574559&uo=4"
+        },
+        {
+            "rank": 72,
+            "title": "Luces Tenues",
+            "artist": "Anuel AA",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-luces-tenues-lyrics-anuel-aa.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-luces-tenues-lyrics-anuel-aa.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-luces-tenues-von-anuel-aa-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-luces-tenues-testo-anuel-aa-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-luces-tenues-de-anuel-aa-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-luces-tenues-de-anuel-aa-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-luces-tenues-de-anuel-aa-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/es/album/luces-tenues/1720988532?i=1720988719&uo=4"
+        },
+        {
+            "rank": 73,
+            "title": "BABIECA!",
+            "artist": "Guitarricadelafuente",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-babieca-lyrics-guitarricadelafuente.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-babieca-lyrics-guitarricadelafuente.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-babieca-von-guitarricadelafuente-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-babieca-testo-guitarricadelafuente-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-babieca-de-guitarricadelafuente-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-babieca-de-guitarricadelafuente-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-babieca-de-guitarricadelafuente-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/babieca/1804329771?i=1804329951&uo=4"
+        },
+        {
+            "rank": 74,
+            "title": "VAMO A VEL",
+            "artist": "ROA",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-vamo-a-vel-lyrics-roa.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-vamo-a-vel-lyrics-roa.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-vamo-a-vel-von-roa-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-vamo-a-vel-testo-roa-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-vamo-a-vel-de-roa-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-vamo-a-vel-de-roa-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-vamo-a-vel-de-roa-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/es/album/vamo-a-vel/6808400636?i=6808400640&uo=4"
+        },
+        {
+            "rank": 75,
+            "title": "DtMF",
+            "artist": "Bad Bunny",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-dtmf-lyrics-bad-bunny.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-dtmf-lyrics-bad-bunny.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-dtmf-von-bad-bunny-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-dtmf-testo-bad-bunny-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-dtmf-de-bad-bunny-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-dtmf-de-bad-bunny-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-dtmf-de-bad-bunny-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/dtmf/1787022393?i=1787023936&uo=4"
+        },
+        {
+            "rank": 76,
+            "title": "TÓCATE SOLA",
+            "artist": "Lucho RK",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-tocate-sola-lyrics-lucho-rk.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-tocate-sola-lyrics-lucho-rk.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-tocate-sola-von-lucho-rk-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-tocate-sola-testo-lucho-rk-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-tocate-sola-de-lucho-rk-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-tocate-sola-de-lucho-rk-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-tocate-sola-de-lucho-rk-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/t%C3%B3cate-sola/1854447776?i=1854448076&uo=4"
+        },
+        {
+            "rank": 77,
+            "title": "Algo Que Sirva Como Luz",
+            "artist": "Viva Suecia",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-algo-que-sirva-como-luz-lyrics-viva-suecia.html",
+            "pages": {},
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/algo-que-sirva-como-luz/6836433499?i=6836433507&uo=4"
+        },
+        {
+            "rank": 78,
+            "title": "TQG",
+            "artist": "KAROL G",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-tqg-lyrics-karol-g.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-tqg-lyrics-karol-g.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-tqg-von-karol-g-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-tqg-testo-karol-g-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-tqg-de-karol-g-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-tqg-de-karol-g-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-tqg-de-karol-g-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/es/album/tqg/1670245862?i=1670245868&uo=4"
+        },
+        {
+            "rank": 79,
+            "title": "NI BORRACHO",
+            "artist": "Quevedo",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-ni-borracho-lyrics-quevedo.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-ni-borracho-lyrics-quevedo.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-ni-borracho-von-quevedo-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-ni-borracho-testo-quevedo-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-ni-borracho-de-quevedo-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-ni-borracho-de-quevedo-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-ni-borracho-de-quevedo-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/ni-borracho/1875358089?i=1875358228&uo=4"
+        },
+        {
+            "rank": 80,
+            "title": "Perdió La Fe",
+            "artist": "Anuel AA",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-perdio-la-fe-lyrics-anuel-aa.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-perdio-la-fe-lyrics-anuel-aa.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-perdio-la-fe-von-anuel-aa-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-perdio-la-fe-testo-anuel-aa-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-perdio-la-fe-de-anuel-aa-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-perdio-la-fe-de-anuel-aa-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-perdio-la-fe-de-anuel-aa-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/perdi%C3%B3-la-fe/6839341139?i=6839341508&uo=4"
+        },
+        {
+            "rank": 81,
+            "title": "Dile",
+            "artist": "Anuel AA",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-dile-lyrics-anuel-aa.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-dile-lyrics-anuel-aa.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-dile-von-anuel-aa-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-dile-testo-anuel-aa-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-dile-de-anuel-aa-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-dile-de-anuel-aa-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-dile-de-anuel-aa-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/dile/6839341139?i=6839341504&uo=4"
+        },
+        {
+            "rank": 82,
+            "title": "Y Que?",
+            "artist": "Anuel AA",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-y-que-lyrics-anuel-aa.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-y-que-lyrics-anuel-aa.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-y-que-von-anuel-aa-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-y-que-testo-anuel-aa-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-y-que-de-anuel-aa-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-y-que-de-anuel-aa-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-y-que-de-anuel-aa-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/y-que/6839341139?i=6839341506&uo=4"
+        },
+        {
+            "rank": 83,
+            "title": "capaz (merengueton)",
+            "artist": "Alleh",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-capaz-merengueton-lyrics-alleh.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-capaz-merengueton-lyrics-alleh.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-capaz-merengueton-von-alleh-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-capaz-merengueton-testo-alleh-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-capaz-merengueton-de-alleh-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-capaz-merengueton-de-alleh-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-capaz-merengueton-de-alleh-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/capaz-merengueton/1852254936?i=1852255256&uo=4"
+        },
+        {
+            "rank": 84,
+            "title": "LUNA",
+            "artist": "Feid",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-luna-lyrics-feid.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-luna-lyrics-feid.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-luna-von-feid-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-luna-testo-feid-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-luna-de-feid-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-luna-de-feid-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-luna-de-feid-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/luna/1719169996?i=1719170507&uo=4"
+        },
+        {
+            "rank": 85,
+            "title": "Niebla",
+            "artist": "Dani Fernández",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-niebla-lyrics-dani-fernandez.html",
+            "pages": {},
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/niebla/6836433499?i=6836433502&uo=4"
+        },
+        {
+            "rank": 86,
+            "title": "uno+1",
+            "artist": "Alleh",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-uno-1-lyrics-alleh.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-uno-1-lyrics-alleh.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-uno-1-von-alleh-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-uno-1-testo-alleh-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-uno-1-de-alleh-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-uno-1-de-alleh-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-uno-1-de-alleh-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/uno-1/6830438487?i=6830438668&uo=4"
+        },
+        {
+            "rank": 87,
+            "title": "CONEXIÓN PSÍQUICA",
+            "artist": "Aitana",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-conexion-psiquica-lyrics-aitana.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-conexion-psiquica-lyrics-aitana.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-conexion-psiquica-von-aitana-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-conexion-psiquica-testo-aitana-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-conexion-psiquica-de-aitana-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-conexion-psiquica-de-aitana-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-conexion-psiquica-de-aitana-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/conexi%C3%B3n-ps%C3%ADquica/1814146266?i=1814146674&uo=4"
+        },
+        {
+            "rank": 88,
+            "title": "Monalisa",
+            "artist": "Alleh",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-monalisa-lyrics-alleh.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-monalisa-lyrics-alleh.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-monalisa-von-alleh-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-monalisa-testo-alleh-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-monalisa-de-alleh-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-monalisa-de-alleh-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-monalisa-de-alleh-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/monalisa/6830438487?i=6830438669&uo=4"
+        },
+        {
+            "rank": 89,
+            "title": "LA CANCIÓN",
+            "artist": "J Balvin",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-la-cancion-lyrics-j-balvin.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-la-cancion-lyrics-j-balvin.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-la-cancion-von-j-balvin-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-la-cancion-testo-j-balvin-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-la-cancion-de-j-balvin-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-la-cancion-de-j-balvin-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-la-cancion-de-j-balvin-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/la-canci%C3%B3n/1470146332?i=1470146813&uo=4"
+        },
+        {
+            "rank": 90,
+            "title": "Dai Dai",
+            "artist": "Shakira",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-dai-dai-lyrics-shakira.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-dai-dai-lyrics-shakira.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-dai-dai-von-shakira-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-dai-dai-testo-shakira-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-dai-dai-de-shakira-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-dai-dai-de-shakira-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-dai-dai-de-shakira-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/dai-dai/6768469975?i=6768469976&uo=4"
+        },
+        {
+            "rank": 91,
+            "title": "SINTIGO",
+            "artist": "Lucho RK",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-sintigo-lyrics-lucho-rk.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-sintigo-lyrics-lucho-rk.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-sintigo-von-lucho-rk-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-sintigo-testo-lucho-rk-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-sintigo-de-lucho-rk-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-sintigo-de-lucho-rk-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-sintigo-de-lucho-rk-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/sintigo/6817338538?i=6817338681&uo=4"
+        },
+        {
+            "rank": 92,
+            "title": "TUCHAT",
+            "artist": "Quevedo",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-tuchat-lyrics-quevedo.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-tuchat-lyrics-quevedo.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-tuchat-von-quevedo-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-tuchat-testo-quevedo-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-tuchat-de-quevedo-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-tuchat-de-quevedo-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-tuchat-de-quevedo-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/tuchat/1823284971?i=1823284972&uo=4"
+        },
+        {
+            "rank": 93,
+            "title": "Otra Noche en Miami",
+            "artist": "Bad Bunny",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-otra-noche-en-miami-lyrics-bad-bunny.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-otra-noche-en-miami-lyrics-bad-bunny.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-otra-noche-en-miami-von-bad-bunny-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-otra-noche-en-miami-testo-bad-bunny-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-otra-noche-en-miami-de-bad-bunny-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-otra-noche-en-miami-de-bad-bunny-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-otra-noche-en-miami-de-bad-bunny-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/es/album/otra-noche-en-miami/1447554595?i=1447554973&uo=4"
+        },
+        {
+            "rank": 94,
+            "title": "saber de ti",
+            "artist": "Hey Kid",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-saber-de-ti-lyrics-hey-kid.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-saber-de-ti-lyrics-hey-kid.html",
+                "es": "https://es.lyricsfeast.com/letra-saber-de-ti-de-hey-kid-en-espanol.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/saber-de-ti/1779756604?i=1779757104&uo=4"
+        },
+        {
+            "rank": 95,
+            "title": "SENTADILLA",
+            "artist": "Lucho RK",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-sentadilla-lyrics-lucho-rk.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-sentadilla-lyrics-lucho-rk.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-sentadilla-von-lucho-rk-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-sentadilla-testo-lucho-rk-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-sentadilla-de-lucho-rk-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-sentadilla-de-lucho-rk-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-sentadilla-de-lucho-rk-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/sentadilla/6817338538?i=6817338670&uo=4"
+        },
+        {
+            "rank": 96,
+            "title": "Ahí",
+            "artist": "KAROL G",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-ahi-lyrics-karol-g.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-ahi-lyrics-karol-g.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-ahi-von-karol-g-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-ahi-testo-karol-g-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-ahi-de-karol-g-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-ahi-de-karol-g-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-ahi-de-karol-g-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/ah%C3%AD/6796864741?i=6796864746&uo=4"
+        },
+        {
+            "rank": 97,
+            "title": "Donde Hubo Fuego Cenizas Quedan",
+            "artist": "Anuel AA",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-donde-hubo-fuego-cenizas-quedan-lyrics-anuel-aa.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-donde-hubo-fuego-cenizas-quedan-lyrics-anuel-aa.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-donde-hubo-fuego-cenizas-quedan-von-anuel-aa-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-donde-hubo-fuego-cenizas-quedan-testo-anuel-aa-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-donde-hubo-fuego-cenizas-quedan-de-anuel-aa-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-donde-hubo-fuego-cenizas-quedan-de-anuel-aa-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-donde-hubo-fuego-cenizas-quedan-de-anuel-aa-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/es/album/donde-hubo-fuego-cenizas-quedan/6800930374?i=6800930383&uo=4"
+        },
+        {
+            "rank": 98,
+            "title": "TRAMBOLIKEO",
+            "artist": "Sharapova",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-trambolikeo-lyrics-sharapova.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-trambolikeo-lyrics-sharapova.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-trambolikeo-von-sharapova-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-trambolikeo-testo-sharapova-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-trambolikeo-de-sharapova-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-trambolikeo-de-sharapova-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-trambolikeo-de-sharapova-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/es/album/trambolikeo/6841558677?i=6841558885&uo=4"
+        },
+        {
+            "rank": 99,
+            "title": "TOCO TOCA",
+            "artist": "Lucho RK",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-toco-toca-lyrics-lucho-rk.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-toco-toca-lyrics-lucho-rk.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-toco-toca-von-lucho-rk-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-toco-toca-testo-lucho-rk-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-toco-toca-de-lucho-rk-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-toco-toca-de-lucho-rk-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-toco-toca-de-lucho-rk-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/es/album/toco-toca/6817338538?i=6817338565&uo=4"
+        },
+        {
+            "rank": 100,
+            "title": "Peli De Terror",
+            "artist": "Køddy G",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-peli-de-terror-lyrics-koddy-g.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-peli-de-terror-lyrics-koddy-g.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-peli-de-terror-von-koddy-g-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-peli-de-terror-testo-koddy-g-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-peli-de-terror-de-koddy-g-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-peli-de-terror-de-koddy-g-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-peli-de-terror-de-koddy-g-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/es/album/peli-de-terror/6817112748?i=6817112749&uo=4"
+        }
+    ]
+}

@@ -1,0 +1,1520 @@
+{
+    "title": "Apple Music most played: France",
+    "description": "Apple Music's most played songs in France on 2026-12-12, with each song's lyrics and translations on LyricsFeast.",
+    "updated": "2026-12-12T16:20:01Z",
+    "source": "Apple Music (chart positions and apple_music_url) and LyricsFeast (lyrics links)",
+    "attribution": "Please credit LyricsFeast (https://lyricsfeast.com/) with a link when you show this data.",
+    "docs": "https://lyricsfeast.com/charts-api.html",
+    "country": "fr",
+    "chart_date": "2026-12-12",
+    "apple_notice": "Chart data from Apple Music. Link to Apple Music with apple_music_url when you show it.",
+    "songs": [
+        {
+            "rank": 1,
+            "title": "Dedans",
+            "artist": "L2B",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-dedans-lyrics-l2b.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-dedans-lyrics-l2b.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-dedans-von-l2b-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-dedans-testo-l2b-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-dedans-de-l2b-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-dedans-de-l2b-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-dedans-de-l2b-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/dedans/6829004154?i=6829004300&uo=4"
+        },
+        {
+            "rank": 2,
+            "title": "Gandhi",
+            "artist": "Mous-K",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-gandhi-lyrics-mous-k.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-gandhi-lyrics-mous-k.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-gandhi-von-mous-k-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-gandhi-testo-mous-k-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-gandhi-de-mous-k-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-gandhi-de-mous-k-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-gandhi-de-mous-k-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/gandhi/6830218956?i=6830218966&uo=4"
+        },
+        {
+            "rank": 3,
+            "title": "Flower In A Hurricane",
+            "artist": "Justice",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-flower-in-a-hurricane-lyrics-justice.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-flower-in-a-hurricane-lyrics-justice.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-flower-in-a-hurricane-von-justice-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-flower-in-a-hurricane-testo-justice-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-flower-in-a-hurricane-de-justice-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-flower-in-a-hurricane-de-justice-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-flower-in-a-hurricane-de-justice-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/flower-in-a-hurricane/6812476961?i=6812477273&uo=4"
+        },
+        {
+            "rank": 4,
+            "title": "Jet Lag",
+            "artist": "Tiakola",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-jet-lag-lyrics-tiakola.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-jet-lag-lyrics-tiakola.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-jet-lag-von-tiakola-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-jet-lag-testo-tiakola-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-jet-lag-de-tiakola-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-jet-lag-de-tiakola-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-jet-lag-de-tiakola-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/jet-lag/6809754889?i=6809755256&uo=4"
+        },
+        {
+            "rank": 5,
+            "title": "BANTU MENTALITÉ",
+            "artist": "SDM",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-bantu-mentalite-lyrics-sdm.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-bantu-mentalite-lyrics-sdm.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-bantu-mentalite-von-sdm-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-bantu-mentalite-testo-sdm-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-bantu-mentalite-de-sdm-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-bantu-mentalite-de-sdm-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-bantu-mentalite-de-sdm-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/bantu-mentalit%C3%A9/6816215989?i=6816216698&uo=4"
+        },
+        {
+            "rank": 6,
+            "title": "ÇA CHAUFFE",
+            "artist": "SDM",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-ca-chauffe-lyrics-sdm.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-ca-chauffe-lyrics-sdm.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-ca-chauffe-von-sdm-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-ca-chauffe-testo-sdm-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-ca-chauffe-de-sdm-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-ca-chauffe-de-sdm-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-ca-chauffe-de-sdm-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/%C3%A7a-chauffe/6816215989?i=6816216709&uo=4"
+        },
+        {
+            "rank": 7,
+            "title": "Tchiki",
+            "artist": "Aya Nakamura",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-tchiki-lyrics-aya-nakamura.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-tchiki-lyrics-aya-nakamura.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-tchiki-von-aya-nakamura-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-tchiki-testo-aya-nakamura-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-tchiki-de-aya-nakamura-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-tchiki-de-aya-nakamura-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-tchiki-de-aya-nakamura-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/fr/album/tchiki/6774090882?i=6774091989&uo=4"
+        },
+        {
+            "rank": 8,
+            "title": "Mélo Décalé",
+            "artist": "Tiakola",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-melo-decale-lyrics-tiakola.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-melo-decale-lyrics-tiakola.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-melo-decale-von-tiakola-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-melo-decale-testo-tiakola-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-melo-decale-de-tiakola-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-melo-decale-de-tiakola-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-melo-decale-de-tiakola-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/m%C3%A9lo-d%C3%A9cal%C3%A9/6775967737?i=6775967738&uo=4"
+        },
+        {
+            "rank": 9,
+            "title": "12",
+            "artist": "Mauvais Djo",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-12-lyrics-mauvais-djo.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-12-lyrics-mauvais-djo.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-12-von-mauvais-djo-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-12-testo-mauvais-djo-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-12-de-mauvais-djo-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-12-de-mauvais-djo-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-12-de-mauvais-djo-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/fr/album/12/6803864921?i=6803864930&uo=4"
+        },
+        {
+            "rank": 10,
+            "title": "Fille à Papa",
+            "artist": "Vacra",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-fille-a-papa-lyrics-vacra.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-fille-a-papa-lyrics-vacra.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-fille-a-papa-von-vacra-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-fille-a-papa-testo-vacra-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-fille-a-papa-de-vacra-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-fille-a-papa-de-vacra-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-fille-a-papa-de-vacra-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/fille-a-papa/6809781922?i=6809781929&uo=4"
+        },
+        {
+            "rank": 11,
+            "title": "Criminel",
+            "artist": "Mous-K",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-criminel-lyrics-mous-k.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-criminel-lyrics-mous-k.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-criminel-von-mous-k-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-criminel-testo-mous-k-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-criminel-de-mous-k-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-criminel-de-mous-k-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-criminel-de-mous-k-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/criminel/6830218956?i=6830219235&uo=4"
+        },
+        {
+            "rank": 12,
+            "title": "Romanée-Conti",
+            "artist": "SCH",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-romanee-conti-lyrics-sch.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-romanee-conti-lyrics-sch.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-romanee-conti-de-sch-traduction-francais.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/roman%C3%A9e-conti/6842375647?i=6842375648&uo=4"
+        },
+        {
+            "rank": 13,
+            "title": "Maniac",
+            "artist": "Bouss",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-maniac-lyrics-bouss.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-maniac-lyrics-bouss.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-maniac-von-bouss-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-maniac-testo-bouss-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-maniac-de-bouss-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-maniac-de-bouss-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-maniac-de-bouss-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/fr/album/maniac/6841193527?i=6841193536&uo=4"
+        },
+        {
+            "rank": 14,
+            "title": "Naomi Campbell",
+            "artist": "Bouss",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-naomi-campbell-lyrics-bouss.html",
+            "pages": {},
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/fr/album/naomi-campbell/6841193527?i=6841193829&uo=4"
+        },
+        {
+            "rank": 15,
+            "title": "4",
+            "artist": "Mauvais Djo",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-4-lyrics-mauvais-djo.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-4-lyrics-mauvais-djo.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-4-von-mauvais-djo-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-4-testo-mauvais-djo-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-4-de-mauvais-djo-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-4-de-mauvais-djo-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-4-de-mauvais-djo-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/fr/album/4/6813131391?i=6813131762&uo=4"
+        },
+        {
+            "rank": 16,
+            "title": "Sur paname",
+            "artist": "Art de rue",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-sur-paname-lyrics-art-de-rue.html",
+            "pages": {},
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/sur-paname/1565400560?i=1565402015&uo=4"
+        },
+        {
+            "rank": 17,
+            "title": "melodrama",
+            "artist": "disiz",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-melodrama-lyrics-disiz.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-melodrama-lyrics-disiz.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-melodrama-von-disiz-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-melodrama-testo-disiz-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-melodrama-de-disiz-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-melodrama-de-disiz-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-melodrama-de-disiz-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/fr/album/melodrama/1840188173?i=1840188177&uo=4"
+        },
+        {
+            "rank": 18,
+            "title": "Tout en Gucci",
+            "artist": "Ninho",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-tout-en-gucci-lyrics-ninho.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-tout-en-gucci-lyrics-ninho.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-tout-en-gucci-von-ninho-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-tout-en-gucci-testo-ninho-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-tout-en-gucci-de-ninho-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-tout-en-gucci-de-ninho-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-tout-en-gucci-de-ninho-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/tout-en-gucci/1536443638?i=1536443643&uo=4"
+        },
+        {
+            "rank": 19,
+            "title": "J'assume",
+            "artist": "RnBoi",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-j-assume-lyrics-rnboi.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-j-assume-lyrics-rnboi.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-j-assume-von-rnboi-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-j-assume-testo-rnboi-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-j-assume-de-rnboi-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-j-assume-de-rnboi-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-j-assume-de-rnboi-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-j-assume-песни-rnboi-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-j-assume-歌詞-rnboi-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/fr/album/jassume/6816893836?i=6816893848&uo=4"
+        },
+        {
+            "rank": 20,
+            "title": "Tout est bon",
+            "artist": "Bouss",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-tout-est-bon-lyrics-bouss.html",
+            "pages": {},
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/fr/album/tout-est-bon/6841193527?i=6841193537&uo=4"
+        },
+        {
+            "rank": 21,
+            "title": "Mosseba",
+            "artist": "Bouss",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-mosseba-lyrics-bouss.html",
+            "pages": {},
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/fr/album/mosseba/6841193527?i=6841193914&uo=4"
+        },
+        {
+            "rank": 22,
+            "title": "Bodycount",
+            "artist": "Le Crime",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-bodycount-lyrics-le-crime.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-bodycount-lyrics-le-crime.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-bodycount-von-le-crime-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-bodycount-testo-le-crime-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-bodycount-de-le-crime-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-bodycount-de-le-crime-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-bodycount-de-le-crime-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/bodycount/6773818926?i=6773819547&uo=4"
+        },
+        {
+            "rank": 23,
+            "title": "Tout déballé",
+            "artist": "Bouss",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-tout-deballe-lyrics-bouss.html",
+            "pages": {},
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/fr/album/tout-d%C3%A9ball%C3%A9/6841193527?i=6841193915&uo=4"
+        },
+        {
+            "rank": 24,
+            "title": "Parfum quartier",
+            "artist": "Jul",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-parfum-quartier-lyrics-jul.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-parfum-quartier-lyrics-jul.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-parfum-quartier-von-jul-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-parfum-quartier-testo-jul-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-parfum-quartier-de-jul-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-parfum-quartier-de-jul-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-parfum-quartier-de-jul-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/parfum-quartier/1666896346?i=1666897006&uo=4"
+        },
+        {
+            "rank": 25,
+            "title": "Roulette Russe",
+            "artist": "Lagui",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-roulette-russe-lyrics-lagui.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-roulette-russe-lyrics-lagui.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-roulette-russe-von-lagui-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-roulette-russe-testo-lagui-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-roulette-russe-de-lagui-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-roulette-russe-de-lagui-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-roulette-russe-de-lagui-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/roulette-russe/6836810678?i=6836810683&uo=4"
+        },
+        {
+            "rank": 26,
+            "title": "Jefe",
+            "artist": "Ninho",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-jefe-lyrics-ninho.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-jefe-lyrics-ninho.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-jefe-von-ninho-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-jefe-testo-ninho-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-jefe-de-ninho-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-jefe-de-ninho-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-jefe-de-ninho-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/jefe/1597121321?i=1597121344&uo=4"
+        },
+        {
+            "rank": 27,
+            "title": "Dis-moi que tu m'aimes",
+            "artist": "Ninho",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-dis-moi-que-tu-m-aimes-lyrics-ninho.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-dis-moi-que-tu-m-aimes-lyrics-ninho.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-dis-moi-que-tu-m-aimes-von-ninho-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-dis-moi-que-tu-m-aimes-testo-ninho-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-dis-moi-que-tu-m-aimes-de-ninho-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-dis-moi-que-tu-m-aimes-de-ninho-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-dis-moi-que-tu-m-aimes-de-ninho-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/dis-moi-que-tu-maimes/1157195356?i=1157195547&uo=4"
+        },
+        {
+            "rank": 28,
+            "title": "À l'aise (feat. L2B, MC YOSHI, Mauvais Djo & Kokosvoice)",
+            "artist": "TRIANGLE DES BERMUDES",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-a-l-aise-feat-l2b-mc-yoshi-mauvais-djo-kokosvoice-lyrics-triangle-des-bermudes.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-a-l-aise-feat-l2b-mc-yoshi-mauvais-djo-kokosvoice-lyrics-triangle-des-bermudes.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-a-l-aise-feat-l2b-mc-yoshi-mauvais-djo-kokosvoice-von-triangle-des-bermudes-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-a-l-aise-feat-l2b-mc-yoshi-mauvais-djo-kokosvoice-testo-triangle-des-bermudes-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-a-l-aise-feat-l2b-mc-yoshi-mauvais-djo-kokosvoice-de-triangle-des-bermudes-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-a-l-aise-feat-l2b-mc-yoshi-mauvais-djo-kokosvoice-de-triangle-des-bermudes-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-a-l-aise-feat-l2b-mc-yoshi-mauvais-djo-kokosvoice-de-triangle-des-bermudes-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-a-l-aise-feat-l2b-mc-yoshi-mauvais-djo-kokosvoice-песни-triangle-des-bermudes-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-a-l-aise-feat-l2b-mc-yoshi-mauvais-djo-kokosvoice-歌詞-triangle-des-bermudes-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/fr/album/%C3%A0-laise-feat-l2b-mc-yoshi-mauvais-djo-kokosvoice/1885120906?i=1885121091&uo=4"
+        },
+        {
+            "rank": 29,
+            "title": "VVS",
+            "artist": "Ninho",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-vvs-lyrics-ninho.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-vvs-lyrics-ninho.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-vvs-von-ninho-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-vvs-testo-ninho-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-vvs-de-ninho-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-vvs-de-ninho-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-vvs-de-ninho-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/vvs/1597121321?i=1597121648&uo=4"
+        },
+        {
+            "rank": 30,
+            "title": "CARTIER SANTOS",
+            "artist": "SDM",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-cartier-santos-lyrics-sdm.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-cartier-santos-lyrics-sdm.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-cartier-santos-von-sdm-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-cartier-santos-testo-sdm-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-cartier-santos-de-sdm-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-cartier-santos-de-sdm-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-cartier-santos-de-sdm-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/cartier-santos/1757802855?i=1757803302&uo=4"
+        },
+        {
+            "rank": 31,
+            "title": "Je pète les plombs",
+            "artist": "Jul",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-je-pete-les-plombs-lyrics-jul.html",
+            "pages": {},
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/de/album/je-p%C3%A8te-les-plombs/6838294898?i=6838295091&uo=4"
+        },
+        {
+            "rank": 32,
+            "title": "De l'autre côté (feat. Nekfeu)",
+            "artist": "Ninho",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-de-l-autre-cote-feat-nekfeu-lyrics-ninho.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-de-l-autre-cote-feat-nekfeu-lyrics-ninho.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-de-l-autre-cote-feat-nekfeu-von-ninho-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-de-l-autre-cote-feat-nekfeu-testo-ninho-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-de-l-autre-cote-feat-nekfeu-de-ninho-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-de-l-autre-cote-feat-nekfeu-de-ninho-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-de-l-autre-cote-feat-nekfeu-de-ninho-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/de-lautre-c%C3%B4t%C3%A9-feat-nekfeu/1302387092?i=1302388764&uo=4"
+        },
+        {
+            "rank": 33,
+            "title": "Kiffeuse",
+            "artist": "Leto",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-kiffeuse-lyrics-leto.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-kiffeuse-lyrics-leto.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-kiffeuse-von-leto-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-kiffeuse-testo-leto-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-kiffeuse-de-leto-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-kiffeuse-de-leto-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-kiffeuse-de-leto-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/kiffeuse/6826162177?i=6826164995&uo=4"
+        },
+        {
+            "rank": 34,
+            "title": "Paixão",
+            "artist": "Jul",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-paixao-lyrics-jul.html",
+            "pages": {},
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/de/album/paix%C3%A3o/6838294898?i=6838294908&uo=4"
+        },
+        {
+            "rank": 35,
+            "title": "Ma cause",
+            "artist": "Bouss",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-ma-cause-lyrics-bouss.html",
+            "pages": {},
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/fr/album/ma-cause/6841193527?i=6841193540&uo=4"
+        },
+        {
+            "rank": 36,
+            "title": "Sexy Nana",
+            "artist": "Aya Nakamura",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-sexy-nana-lyrics-aya-nakamura.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-sexy-nana-lyrics-aya-nakamura.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-sexy-nana-von-aya-nakamura-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-sexy-nana-testo-aya-nakamura-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-sexy-nana-de-aya-nakamura-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-sexy-nana-de-aya-nakamura-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-sexy-nana-de-aya-nakamura-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/fr/album/sexy-nana/6764794374?i=6764794375&uo=4"
+        },
+        {
+            "rank": 37,
+            "title": "Pas de rôle",
+            "artist": "Bouss",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-pas-de-role-lyrics-bouss.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-pas-de-role-lyrics-bouss.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-pas-de-role-von-bouss-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-pas-de-role-testo-bouss-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-pas-de-role-de-bouss-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-pas-de-role-de-bouss-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-pas-de-role-de-bouss-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/fr/album/pas-de-r%C3%B4le/6841193527?i=6841193535&uo=4"
+        },
+        {
+            "rank": 38,
+            "title": "J'peux pas reculer",
+            "artist": "Bouss",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-j-peux-pas-reculer-lyrics-bouss.html",
+            "pages": {},
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/fr/album/jpeux-pas-reculer/6841193527?i=6841193533&uo=4"
+        },
+        {
+            "rank": 39,
+            "title": "Hushpuppi",
+            "artist": "Mous-K",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-hushpuppi-lyrics-mous-k.html",
+            "pages": {},
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/hushpuppi/6830218956?i=6830219228&uo=4"
+        },
+        {
+            "rank": 40,
+            "title": "Tu connais",
+            "artist": "Werenoi",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-tu-connais-lyrics-werenoi.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-tu-connais-lyrics-werenoi.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-tu-connais-von-werenoi-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-tu-connais-testo-werenoi-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-tu-connais-de-werenoi-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-tu-connais-de-werenoi-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-tu-connais-de-werenoi-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/tu-connais/1707807239?i=1707807608&uo=4"
+        },
+        {
+            "rank": 41,
+            "title": "Nowhere 2",
+            "artist": "Bouss",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-nowhere-2-lyrics-bouss.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-nowhere-2-lyrics-bouss.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-nowhere-2-von-bouss-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-nowhere-2-testo-bouss-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-nowhere-2-de-bouss-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-nowhere-2-de-bouss-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-nowhere-2-de-bouss-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/nowhere-2/1872141234?i=1872141237&uo=4"
+        },
+        {
+            "rank": 42,
+            "title": "Scarface",
+            "artist": "Werenoi",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-scarface-lyrics-werenoi.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-scarface-lyrics-werenoi.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-scarface-von-werenoi-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-scarface-testo-werenoi-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-scarface-de-werenoi-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-scarface-de-werenoi-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-scarface-de-werenoi-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/scarface/1581451368?i=1581451369&uo=4"
+        },
+        {
+            "rank": 43,
+            "title": "Today",
+            "artist": "Guy2Bezbar",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-today-lyrics-guy2bezbar.html",
+            "pages": {},
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/today/6844085060?i=6844085064&uo=4"
+        },
+        {
+            "rank": 44,
+            "title": "Triste everyday",
+            "artist": "Jul",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-triste-everyday-lyrics-jul.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-triste-everyday-lyrics-jul.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-triste-everyday-von-jul-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-triste-everyday-testo-jul-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-triste-everyday-de-jul-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-triste-everyday-de-jul-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-triste-everyday-de-jul-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/triste-everyday/1854190327?i=1854190356&uo=4"
+        },
+        {
+            "rank": 45,
+            "title": "La pétasse",
+            "artist": "Aya Nakamura",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-la-petasse-lyrics-aya-nakamura.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-la-petasse-lyrics-aya-nakamura.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-la-petasse-von-aya-nakamura-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-la-petasse-testo-aya-nakamura-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-la-petasse-de-aya-nakamura-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-la-petasse-de-aya-nakamura-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-la-petasse-de-aya-nakamura-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/fr/album/la-p%C3%A9tasse/6773813244?i=6773813572&uo=4"
+        },
+        {
+            "rank": 46,
+            "title": "Ma préférée",
+            "artist": "Jul",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-ma-preferee-lyrics-jul.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-ma-preferee-lyrics-jul.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-ma-preferee-von-jul-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-ma-preferee-testo-jul-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-ma-preferee-de-jul-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-ma-preferee-de-jul-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-ma-preferee-de-jul-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/ma-pr%C3%A9f%C3%A9r%C3%A9e/6831623783?i=6831623788&uo=4"
+        },
+        {
+            "rank": 47,
+            "title": "Maladie",
+            "artist": "Mauvais Djo",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-maladie-lyrics-mauvais-djo.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-maladie-lyrics-mauvais-djo.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-maladie-von-mauvais-djo-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-maladie-testo-mauvais-djo-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-maladie-de-mauvais-djo-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-maladie-de-mauvais-djo-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-maladie-de-mauvais-djo-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/fr/album/maladie/6804638349?i=6804638350&uo=4"
+        },
+        {
+            "rank": 48,
+            "title": "Rien de nouveau",
+            "artist": "Bouss",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-rien-de-nouveau-lyrics-bouss.html",
+            "pages": {},
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/fr/album/rien-de-nouveau/6841193527?i=6841193919&uo=4"
+        },
+        {
+            "rank": 49,
+            "title": "Tout lewé",
+            "artist": "Bouss",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-tout-lewe-lyrics-bouss.html",
+            "pages": {},
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/fr/album/tout-lew%C3%A9/6841193527?i=6841193930&uo=4"
+        },
+        {
+            "rank": 50,
+            "title": "La Nocturne",
+            "artist": "Tiakola",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-la-nocturne-lyrics-tiakola.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-la-nocturne-lyrics-tiakola.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-la-nocturne-von-tiakola-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-la-nocturne-testo-tiakola-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-la-nocturne-de-tiakola-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-la-nocturne-de-tiakola-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-la-nocturne-de-tiakola-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/la-nocturne/6809754889?i=6809755258&uo=4"
+        },
+        {
+            "rank": 51,
+            "title": "Piranha",
+            "artist": "Bouss",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-piranha-lyrics-bouss.html",
+            "pages": {},
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/fr/album/piranha/6841193527?i=6841193543&uo=4"
+        },
+        {
+            "rank": 52,
+            "title": "Laboratoire",
+            "artist": "Werenoi",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-laboratoire-lyrics-werenoi.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-laboratoire-lyrics-werenoi.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-laboratoire-von-werenoi-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-laboratoire-testo-werenoi-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-laboratoire-de-werenoi-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-laboratoire-de-werenoi-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-laboratoire-de-werenoi-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/laboratoire/1768971301?i=1768971934&uo=4"
+        },
+        {
+            "rank": 53,
+            "title": "Balek (feat. Aya Nakamura, MC YOSHI, Mauvais Djo & Kokosvoice)",
+            "artist": "TRIANGLE DES BERMUDES",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-balek-feat-aya-nakamura-mc-yoshi-mauvais-djo-kokosvoice-lyrics-triangle-des-bermudes.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-balek-feat-aya-nakamura-mc-yoshi-mauvais-djo-kokosvoice-lyrics-triangle-des-bermudes.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-balek-feat-aya-nakamura-mc-yoshi-mauvais-djo-kokosvoice-von-triangle-des-bermudes-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-balek-feat-aya-nakamura-mc-yoshi-mauvais-djo-kokosvoice-testo-triangle-des-bermudes-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-balek-feat-aya-nakamura-mc-yoshi-mauvais-djo-kokosvoice-de-triangle-des-bermudes-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-balek-feat-aya-nakamura-mc-yoshi-mauvais-djo-kokosvoice-de-triangle-des-bermudes-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-balek-feat-aya-nakamura-mc-yoshi-mauvais-djo-kokosvoice-de-triangle-des-bermudes-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/fr/album/balek-feat-aya-nakamura-mc-yoshi-mauvais-djo-kokosvoice/1885120906?i=1885121096&uo=4"
+        },
+        {
+            "rank": 54,
+            "title": "BbY WOW",
+            "artist": "KAROL G",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-bby-wow-lyrics-karol-g.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-bby-wow-lyrics-karol-g.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-bby-wow-von-karol-g-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-bby-wow-testo-karol-g-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-bby-wow-de-karol-g-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-bby-wow-de-karol-g-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-bby-wow-de-karol-g-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-bby-wow-песни-karol-g-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-bby-wow-歌詞-karol-g-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/bby-wow/6796864741?i=6796864754&uo=4"
+        },
+        {
+            "rank": 55,
+            "title": "Différent",
+            "artist": "Bouss",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-different-lyrics-bouss.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-different-lyrics-bouss.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-different-von-bouss-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-different-testo-bouss-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-different-de-bouss-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-different-de-bouss-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-different-de-bouss-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/fr/album/diff%C3%A9rent/6821971774?i=6821971786&uo=4"
+        },
+        {
+            "rank": 56,
+            "title": "Sicario",
+            "artist": "Timal",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-sicario-lyrics-timal.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-sicario-lyrics-timal.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-sicario-von-timal-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-sicario-testo-timal-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-sicario-de-timal-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-sicario-de-timal-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-sicario-de-timal-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/sicario/6778036496?i=6778036498&uo=4"
+        },
+        {
+            "rank": 57,
+            "title": "Mood",
+            "artist": "Ninho",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-mood-lyrics-ninho.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-mood-lyrics-ninho.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-mood-von-ninho-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-mood-testo-ninho-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-mood-de-ninho-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-mood-de-ninho-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-mood-de-ninho-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/mood/1597121321?i=1597122248&uo=4"
+        },
+        {
+            "rank": 58,
+            "title": "Il pleut des balles (feat. SDM)",
+            "artist": "Jul",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-il-pleut-des-balles-feat-sdm-lyrics-jul.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-il-pleut-des-balles-feat-sdm-lyrics-jul.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-il-pleut-des-balles-feat-sdm-von-jul-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-il-pleut-des-balles-feat-sdm-testo-jul-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-il-pleut-des-balles-feat-sdm-de-jul-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-il-pleut-des-balles-feat-sdm-de-jul-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-il-pleut-des-balles-feat-sdm-de-jul-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/il-pleut-des-balles-feat-sdm/1749947769?i=1749948531&uo=4"
+        },
+        {
+            "rank": 59,
+            "title": "Pocahontas",
+            "artist": "PLK",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-pocahontas-lyrics-plk.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-pocahontas-lyrics-plk.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-pocahontas-von-plk-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-pocahontas-testo-plk-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-pocahontas-de-plk-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-pocahontas-de-plk-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-pocahontas-de-plk-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/pocahontas/1879523679?i=1879523794&uo=4"
+        },
+        {
+            "rank": 60,
+            "title": "Pineapple",
+            "artist": "Leto",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-pineapple-lyrics-leto.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-pineapple-lyrics-leto.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-pineapple-von-leto-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-pineapple-testo-leto-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-pineapple-de-leto-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-pineapple-de-leto-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-pineapple-de-leto-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/pineapple/1889302574?i=1889302578&uo=4"
+        },
+        {
+            "rank": 61,
+            "title": "CONAKRY TOKYO",
+            "artist": "Alpha Wann",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-conakry-tokyo-lyrics-alpha-wann.html",
+            "pages": {},
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/conakry-tokyo/6844202113?i=6844202114&uo=4"
+        },
+        {
+            "rank": 62,
+            "title": "KENSHIN",
+            "artist": "Alpha Wann",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-kenshin-lyrics-alpha-wann.html",
+            "pages": {},
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/kenshin/6844202113?i=6844202467&uo=4"
+        },
+        {
+            "rank": 63,
+            "title": "DU PAIN ET DES JEUX",
+            "artist": "Alpha Wann",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-du-pain-et-des-jeux-lyrics-alpha-wann.html",
+            "pages": {},
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/du-pain-et-des-jeux/6844202113?i=6844202461&uo=4"
+        },
+        {
+            "rank": 64,
+            "title": "Meuda",
+            "artist": "Tiakola",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-meuda-lyrics-tiakola.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-meuda-lyrics-tiakola.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-meuda-von-tiakola-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-meuda-testo-tiakola-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-meuda-de-tiakola-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-meuda-de-tiakola-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-meuda-de-tiakola-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/meuda/1621517604?i=1621517615&uo=4"
+        },
+        {
+            "rank": 65,
+            "title": "Psychologues",
+            "artist": "Bouss",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-psychologues-lyrics-bouss.html",
+            "pages": {},
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/fr/album/psychologues/6841193527?i=6841193821&uo=4"
+        },
+        {
+            "rank": 66,
+            "title": "Pilé",
+            "artist": "Mauvais Djo",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-pile-lyrics-mauvais-djo.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-pile-lyrics-mauvais-djo.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-pile-von-mauvais-djo-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-pile-testo-mauvais-djo-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-pile-de-mauvais-djo-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-pile-de-mauvais-djo-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-pile-de-mauvais-djo-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/fr/album/pil%C3%A9/6813131391?i=6813131671&uo=4"
+        },
+        {
+            "rank": 67,
+            "title": "CYBERTESLA",
+            "artist": "L2B",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-cybertesla-lyrics-l2b.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-cybertesla-lyrics-l2b.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-cybertesla-von-l2b-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-cybertesla-testo-l2b-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-cybertesla-de-l2b-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-cybertesla-de-l2b-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-cybertesla-de-l2b-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/cybertesla/6818551657?i=6818551658&uo=4"
+        },
+        {
+            "rank": 68,
+            "title": "Dégun",
+            "artist": "Lagui",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-degun-lyrics-lagui.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-degun-lyrics-lagui.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-degun-von-lagui-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-degun-testo-lagui-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-degun-de-lagui-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-degun-de-lagui-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-degun-de-lagui-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/d%C3%A9gun/6817004093?i=6817004248&uo=4"
+        },
+        {
+            "rank": 69,
+            "title": "J'fais plaisir à la zone (feat. SDM)",
+            "artist": "Jul",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-j-fais-plaisir-a-la-zone-feat-sdm-lyrics-jul.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-j-fais-plaisir-a-la-zone-feat-sdm-lyrics-jul.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-j-fais-plaisir-a-la-zone-feat-sdm-von-jul-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-j-fais-plaisir-a-la-zone-feat-sdm-testo-jul-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-j-fais-plaisir-a-la-zone-feat-sdm-de-jul-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-j-fais-plaisir-a-la-zone-feat-sdm-de-jul-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-j-fais-plaisir-a-la-zone-feat-sdm-de-jul-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/jfais-plaisir-%C3%A0-la-zone-feat-sdm/1719590930?i=1719591445&uo=4"
+        },
+        {
+            "rank": 70,
+            "title": "Wetin Day",
+            "artist": "Zed",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-wetin-day-lyrics-zed.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-wetin-day-lyrics-zed.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-wetin-day-von-zed-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-wetin-day-testo-zed-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-wetin-day-de-zed-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-wetin-day-de-zed-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-wetin-day-de-zed-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/wetin-day/6824888227?i=6824888246&uo=4"
+        },
+        {
+            "rank": 71,
+            "title": "All I Want For Christmas Is You",
+            "artist": "Mariah Carey",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-all-i-want-for-christmas-is-you-lyrics-mariah-carey.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-all-i-want-for-christmas-is-you-lyrics-mariah-carey.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-all-i-want-for-christmas-is-you-von-mariah-carey-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-all-i-want-for-christmas-is-you-testo-mariah-carey-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-all-i-want-for-christmas-is-you-de-mariah-carey-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-all-i-want-for-christmas-is-you-de-mariah-carey-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-all-i-want-for-christmas-is-you-de-mariah-carey-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-all-i-want-for-christmas-is-you-песни-mariah-carey-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-all-i-want-for-christmas-is-you-歌詞-mariah-carey-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/all-i-want-for-christmas-is-you/585972750?i=585972803&uo=4"
+        },
+        {
+            "rank": 72,
+            "title": "PLAN B",
+            "artist": "Alpha Wann",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-plan-b-lyrics-alpha-wann.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-plan-b-lyrics-alpha-wann.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-plan-b-de-alpha-wann-traduction-francais.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/plan-b/6836879650?i=6836879656&uo=4"
+        },
+        {
+            "rank": 73,
+            "title": "Xavi/Iniesta",
+            "artist": "Jul",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-xavi-iniesta-lyrics-jul.html",
+            "pages": {},
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/de/album/xavi-iniesta/6838294898?i=6838295095&uo=4"
+        },
+        {
+            "rank": 74,
+            "title": "Nouméa",
+            "artist": "Jok'air",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-noumea-lyrics-jok-air.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-noumea-lyrics-jok-air.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-noumea-von-jok-air-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-noumea-testo-jok-air-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-noumea-de-jok-air-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-noumea-de-jok-air-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-noumea-de-jok-air-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/fr/album/noum%C3%A9a/6805409584?i=6805409818&uo=4"
+        },
+        {
+            "rank": 75,
+            "title": "JUMANJI",
+            "artist": "Alpha Wann",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-jumanji-lyrics-alpha-wann.html",
+            "pages": {},
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/jumanji/6844202113?i=6844202775&uo=4"
+        },
+        {
+            "rank": 76,
+            "title": "Olivia Valere",
+            "artist": "Lagui",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-olivia-valere-lyrics-lagui.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-olivia-valere-lyrics-lagui.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-olivia-valere-von-lagui-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-olivia-valere-testo-lagui-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-olivia-valere-de-lagui-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-olivia-valere-de-lagui-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-olivia-valere-de-lagui-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/olivia-valere/6778819022?i=6778819038&uo=4"
+        },
+        {
+            "rank": 77,
+            "title": "La vie qu'on mène",
+            "artist": "Ninho",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-la-vie-qu-on-mene-lyrics-ninho.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-la-vie-qu-on-mene-lyrics-ninho.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-la-vie-qu-on-mene-von-ninho-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-la-vie-qu-on-mene-testo-ninho-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-la-vie-qu-on-mene-de-ninho-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-la-vie-qu-on-mene-de-ninho-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-la-vie-qu-on-mene-de-ninho-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/fr/album/la-vie-quon-m%C3%A8ne/1453399177?i=1453399179&uo=4"
+        },
+        {
+            "rank": 78,
+            "title": "DES PHOTOS DE TOI",
+            "artist": "SDM",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-des-photos-de-toi-lyrics-sdm.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-des-photos-de-toi-lyrics-sdm.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-des-photos-de-toi-von-sdm-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-des-photos-de-toi-testo-sdm-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-des-photos-de-toi-de-sdm-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-des-photos-de-toi-de-sdm-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-des-photos-de-toi-de-sdm-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/it/album/des-photos-de-toi/6816215989?i=6816217185&uo=4"
+        },
+        {
+            "rank": 79,
+            "title": "Hypnotisé",
+            "artist": "Bouss",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-hypnotise-lyrics-bouss.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-hypnotise-lyrics-bouss.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-hypnotise-von-bouss-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-hypnotise-testo-bouss-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-hypnotise-de-bouss-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-hypnotise-de-bouss-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-hypnotise-de-bouss-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/fr/album/hypnotis%C3%A9/6841193527?i=6841193849&uo=4"
+        },
+        {
+            "rank": 80,
+            "title": "Pétunias",
+            "artist": "Werenoi",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-petunias-lyrics-werenoi.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-petunias-lyrics-werenoi.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-petunias-von-werenoi-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-petunias-testo-werenoi-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-petunias-de-werenoi-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-petunias-de-werenoi-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-petunias-de-werenoi-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/p%C3%A9tunias/1771383375?i=1771385253&uo=4"
+        },
+        {
+            "rank": 81,
+            "title": "Cuenta (feat. Meryl & Shay)",
+            "artist": "Ronisia",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-cuenta-feat-meryl-shay-lyrics-ronisia.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-cuenta-feat-meryl-shay-lyrics-ronisia.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-cuenta-feat-meryl-shay-von-ronisia-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-cuenta-feat-meryl-shay-testo-ronisia-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-cuenta-feat-meryl-shay-de-ronisia-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-cuenta-feat-meryl-shay-de-ronisia-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-cuenta-feat-meryl-shay-de-ronisia-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/cuenta-feat-meryl-shay/6811941413?i=6811941414&uo=4"
+        },
+        {
+            "rank": 82,
+            "title": "Pas prêts",
+            "artist": "Bouss",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-pas-prets-lyrics-bouss.html",
+            "pages": {},
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/fr/album/pas-pr%C3%AAts/6841193527?i=6841193549&uo=4"
+        },
+        {
+            "rank": 83,
+            "title": "Un Poco",
+            "artist": "Ninho",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-un-poco-lyrics-ninho.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-un-poco-lyrics-ninho.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-un-poco-von-ninho-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-un-poco-testo-ninho-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-un-poco-de-ninho-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-un-poco-de-ninho-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-un-poco-de-ninho-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/un-poco/1363232719?i=1363233595&uo=4"
+        },
+        {
+            "rank": 84,
+            "title": "INTENSE",
+            "artist": "Laylow",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-intense-lyrics-laylow.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-intense-lyrics-laylow.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-intense-von-laylow-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-intense-testo-laylow-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-intense-de-laylow-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-intense-de-laylow-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-intense-de-laylow-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/intense/6842044292?i=6842044307&uo=4"
+        },
+        {
+            "rank": 85,
+            "title": "Hello",
+            "artist": "No Limit",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-hello-lyrics-no-limit.html",
+            "pages": {},
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/hello/6785524562?i=6785524729&uo=4"
+        },
+        {
+            "rank": 86,
+            "title": "OCÉAN DE PROBLÈMES",
+            "artist": "Ninho",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-ocean-de-problemes-lyrics-ninho.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-ocean-de-problemes-lyrics-ninho.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-ocean-de-problemes-von-ninho-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-ocean-de-problemes-testo-ninho-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-ocean-de-problemes-de-ninho-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-ocean-de-problemes-de-ninho-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-ocean-de-problemes-de-ninho-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/oc%C3%A9an-de-probl%C3%A8mes/6830737440?i=6830738481&uo=4"
+        },
+        {
+            "rank": 87,
+            "title": "Pire qu'avant",
+            "artist": "Bouss",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-pire-qu-avant-lyrics-bouss.html",
+            "pages": {},
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/fr/album/pire-quavant/6841193527?i=6841193923&uo=4"
+        },
+        {
+            "rank": 88,
+            "title": "cœur De Pirate",
+            "artist": "Tiakola",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-coeur-de-pirate-lyrics-tiakola.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-coeur-de-pirate-lyrics-tiakola.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-coeur-de-pirate-von-tiakola-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-coeur-de-pirate-testo-tiakola-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-coeur-de-pirate-de-tiakola-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-coeur-de-pirate-de-tiakola-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-coeur-de-pirate-de-tiakola-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/c%C5%93ur-de-pirate/6809754889?i=6809755020&uo=4"
+        },
+        {
+            "rank": 89,
+            "title": "Été avec toi",
+            "artist": "Adèle Castillon",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-ete-avec-toi-lyrics-adele-castillon.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-ete-avec-toi-lyrics-adele-castillon.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-ete-avec-toi-von-adele-castillon-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-ete-avec-toi-testo-adele-castillon-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-ete-avec-toi-de-adele-castillon-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-ete-avec-toi-de-adele-castillon-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-ete-avec-toi-de-adele-castillon-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/fr/album/%C3%A9t%C3%A9-avec-toi/6771462933?i=6771462936&uo=4"
+        },
+        {
+            "rank": 90,
+            "title": "Pic et pic, alcool et drame",
+            "artist": "Jul",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-pic-et-pic-alcool-et-drame-lyrics-jul.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-pic-et-pic-alcool-et-drame-lyrics-jul.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-pic-et-pic-alcool-et-drame-von-jul-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-pic-et-pic-alcool-et-drame-testo-jul-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-pic-et-pic-alcool-et-drame-de-jul-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-pic-et-pic-alcool-et-drame-de-jul-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-pic-et-pic-alcool-et-drame-de-jul-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/pic-et-pic-alcool-et-drame/1666553911?i=1666554868&uo=4"
+        },
+        {
+            "rank": 91,
+            "title": "BOUBOU ACNE",
+            "artist": "Alpha Wann",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-boubou-acne-lyrics-alpha-wann.html",
+            "pages": {},
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/boubou-acne/6844202113?i=6844202781&uo=4"
+        },
+        {
+            "rank": 92,
+            "title": "Plus de nouvelles",
+            "artist": "Bouss",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-plus-de-nouvelles-lyrics-bouss.html",
+            "pages": {},
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/fr/album/plus-de-nouvelles/6841193527?i=6841193917&uo=4"
+        },
+        {
+            "rank": 93,
+            "title": "#Malentouré",
+            "artist": "SDM",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-malentoure-lyrics-sdm.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-malentoure-lyrics-sdm.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-malentoure-von-sdm-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-malentoure-testo-sdm-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-malentoure-de-sdm-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-malentoure-de-sdm-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-malentoure-de-sdm-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/malentour%C3%A9/1605596195?i=1605596481&uo=4"
+        },
+        {
+            "rank": 94,
+            "title": "VIVE LA MONNAIE",
+            "artist": "GIMS",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-vive-la-monnaie-lyrics-gims.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-vive-la-monnaie-lyrics-gims.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-vive-la-monnaie-von-gims-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-vive-la-monnaie-testo-gims-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-vive-la-monnaie-de-gims-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-vive-la-monnaie-de-gims-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-vive-la-monnaie-de-gims-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/fr/album/vive-la-monnaie/6791127314?i=6791127322&uo=4"
+        },
+        {
+            "rank": 95,
+            "title": "Cortège",
+            "artist": "Jul",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-cortege-lyrics-jul.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-cortege-lyrics-jul.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-cortege-de-jul-traduction-francais.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/de/album/cort%C3%A8ge/6838294898?i=6838295102&uo=4"
+        },
+        {
+            "rank": 96,
+            "title": "Papel Music",
+            "artist": "Mous-K",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-papel-music-lyrics-mous-k.html",
+            "pages": {},
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/papel-music/6824469275?i=6824469850&uo=4"
+        },
+        {
+            "rank": 97,
+            "title": "NO SKIP FREESTYLE",
+            "artist": "Alpha Wann",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-no-skip-freestyle-lyrics-alpha-wann.html",
+            "pages": {},
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/no-skip-freestyle/6844202113?i=6844202785&uo=4"
+        },
+        {
+            "rank": 98,
+            "title": "J'fais mes affaires",
+            "artist": "Djadja & Dinaz",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-j-fais-mes-affaires-lyrics-djadja-dinaz.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-j-fais-mes-affaires-lyrics-djadja-dinaz.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-j-fais-mes-affaires-von-djadja-dinaz-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-j-fais-mes-affaires-testo-djadja-dinaz-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-j-fais-mes-affaires-de-djadja-dinaz-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-j-fais-mes-affaires-de-djadja-dinaz-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-j-fais-mes-affaires-de-djadja-dinaz-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/jfais-mes-affaires/1666673611?i=1666673877&uo=4"
+        },
+        {
+            "rank": 99,
+            "title": "J'oublie tout",
+            "artist": "Jul",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-j-oublie-tout-lyrics-jul.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-j-oublie-tout-lyrics-jul.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-j-oublie-tout-von-jul-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-j-oublie-tout-testo-jul-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-j-oublie-tout-de-jul-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-j-oublie-tout-de-jul-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-j-oublie-tout-de-jul-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/fr/album/joublie-tout/799176203?i=799176215&uo=4"
+        },
+        {
+            "rank": 100,
+            "title": "La faille",
+            "artist": "Jul",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-la-faille-lyrics-jul.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-la-faille-lyrics-jul.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-la-faille-von-jul-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-la-faille-testo-jul-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-la-faille-de-jul-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-la-faille-de-jul-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-la-faille-de-jul-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/fr/album/la-faille/1698139202?i=1698139210&uo=4"
+        }
+    ]
+}

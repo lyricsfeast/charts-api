@@ -1,0 +1,89 @@
+{
+    "name": "LyricsFeast Charts API",
+    "version": 1,
+    "updated": "2026-12-12T16:20:01Z",
+    "docs": "https://lyricsfeast.com/charts-api.html",
+    "attribution": "Free to use. Please credit LyricsFeast (https://lyricsfeast.com/) with a link.",
+    "files": [
+        {
+            "url": "https://lyricsfeast.github.io/charts-api/v1/trending.json",
+            "title": "Trending lyrics (7 days)",
+            "songs": 30
+        },
+        {
+            "url": "https://lyricsfeast.github.io/charts-api/v1/top-month/en.json",
+            "title": "Top lyrics this month, English site",
+            "songs": 50
+        },
+        {
+            "url": "https://lyricsfeast.github.io/charts-api/v1/top-month/es.json",
+            "title": "Top lyrics this month, Spanish site",
+            "songs": 50
+        },
+        {
+            "url": "https://lyricsfeast.github.io/charts-api/v1/top-month/de.json",
+            "title": "Top lyrics this month, German site",
+            "songs": 50
+        },
+        {
+            "url": "https://lyricsfeast.github.io/charts-api/v1/top-month/fr.json",
+            "title": "Top lyrics this month, French site",
+            "songs": 50
+        },
+        {
+            "url": "https://lyricsfeast.github.io/charts-api/v1/top-month/it.json",
+            "title": "Top lyrics this month, Italian site",
+            "songs": 50
+        },
+        {
+            "url": "https://lyricsfeast.github.io/charts-api/v1/top-month/pt.json",
+            "title": "Top lyrics this month, Portuguese site",
+            "songs": 50
+        },
+        {
+            "url": "https://lyricsfeast.github.io/charts-api/v1/top-month/ru.json",
+            "title": "Top lyrics this month, Russian site",
+            "songs": 50
+        },
+        {
+            "url": "https://lyricsfeast.github.io/charts-api/v1/top-month/jp.json",
+            "title": "Top lyrics this month, Japanese site",
+            "songs": 50
+        },
+        {
+            "url": "https://lyricsfeast.github.io/charts-api/v1/apple-music/us.json",
+            "title": "Apple Music most played, USA",
+            "songs": 100
+        },
+        {
+            "url": "https://lyricsfeast.github.io/charts-api/v1/apple-music/de.json",
+            "title": "Apple Music most played, Germany",
+            "songs": 96
+        },
+        {
+            "url": "https://lyricsfeast.github.io/charts-api/v1/apple-music/it.json",
+            "title": "Apple Music most played, Italy",
+            "songs": 99
+        },
+        {
+            "url": "https://lyricsfeast.github.io/charts-api/v1/apple-music/fr.json",
+            "title": "Apple Music most played, France",
+            "songs": 100
+        },
+        {
+            "url": "https://lyricsfeast.github.io/charts-api/v1/apple-music/es.json",
+            "title": "Apple Music most played, Spain",
+            "songs": 99
+        },
+        {
+            "url": "https://lyricsfeast.github.io/charts-api/v1/apple-music/mx.json",
+            "title": "Apple Music most played, Mexico",
+            "songs": 100
+        },
+        {
+            "url": "https://lyricsfeast.github.io/charts-api/v1/apple-music/br.json",
+            "title": "Apple Music most played, Brazil",
+            "songs": 95
+        }
+    ]
+}

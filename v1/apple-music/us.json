@@ -1,0 +1,1781 @@
+{
+    "title": "Apple Music most played: USA",
+    "description": "Apple Music's most played songs in USA on 2026-12-12, with each song's lyrics and translations on LyricsFeast.",
+    "updated": "2026-12-12T16:20:01Z",
+    "source": "Apple Music (chart positions and apple_music_url) and LyricsFeast (lyrics links)",
+    "attribution": "Please credit LyricsFeast (https://lyricsfeast.com/) with a link when you show this data.",
+    "docs": "https://lyricsfeast.com/charts-api.html",
+    "country": "us",
+    "chart_date": "2026-12-12",
+    "apple_notice": "Chart data from Apple Music. Link to Apple Music with apple_music_url when you show it.",
+    "songs": [
+        {
+            "rank": 1,
+            "title": "All I Want For Christmas Is You",
+            "artist": "Mariah Carey",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-all-i-want-for-christmas-is-you-lyrics-mariah-carey.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-all-i-want-for-christmas-is-you-lyrics-mariah-carey.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-all-i-want-for-christmas-is-you-von-mariah-carey-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-all-i-want-for-christmas-is-you-testo-mariah-carey-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-all-i-want-for-christmas-is-you-de-mariah-carey-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-all-i-want-for-christmas-is-you-de-mariah-carey-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-all-i-want-for-christmas-is-you-de-mariah-carey-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-all-i-want-for-christmas-is-you-песни-mariah-carey-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-all-i-want-for-christmas-is-you-歌詞-mariah-carey-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/all-i-want-for-christmas-is-you/585972750?i=585972803&uo=4"
+        },
+        {
+            "rank": 2,
+            "title": "Jingle Bell Rock",
+            "artist": "Bobby Helms",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-jingle-bell-rock-lyrics-bobby-helms.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-jingle-bell-rock-lyrics-bobby-helms.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-jingle-bell-rock-von-bobby-helms-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-jingle-bell-rock-testo-bobby-helms-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-jingle-bell-rock-de-bobby-helms-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-jingle-bell-rock-de-bobby-helms-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-jingle-bell-rock-de-bobby-helms-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/jingle-bell-rock/1358462130?i=1358462132&uo=4"
+        },
+        {
+            "rank": 3,
+            "title": "Underneath The Tree",
+            "artist": "Kelly Clarkson",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-underneath-the-tree-lyrics-kelly-clarkson.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-underneath-the-tree-lyrics-kelly-clarkson.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-underneath-the-tree-von-kelly-clarkson-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-underneath-the-tree-testo-kelly-clarkson-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-underneath-the-tree-de-kelly-clarkson-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-underneath-the-tree-de-kelly-clarkson-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-underneath-the-tree-de-kelly-clarkson-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-underneath-the-tree-песни-kelly-clarkson-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-underneath-the-tree-歌詞-kelly-clarkson-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/underneath-the-tree/1537216364?i=1537216368&uo=4"
+        },
+        {
+            "rank": 4,
+            "title": "VOGUE",
+            "artist": "Don Toliver",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-vogue-lyrics-don-toliver.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-vogue-lyrics-don-toliver.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-vogue-von-don-toliver-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-vogue-testo-don-toliver-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-vogue-de-don-toliver-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-vogue-de-don-toliver-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-vogue-de-don-toliver-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/vogue/6842594048?i=6842594052&uo=4"
+        },
+        {
+            "rank": 5,
+            "title": "Choosin' Texas",
+            "artist": "Ella Langley",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-choosin-texas-lyrics-ella-langley.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-choosin-texas-lyrics-ella-langley.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-choosin-texas-von-ella-langley-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-choosin-texas-testo-ella-langley-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-choosin-texas-de-ella-langley-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-choosin-texas-de-ella-langley-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-choosin-texas-de-ella-langley-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-choosin-texas-песни-ella-langley-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-choosin-texas-歌詞-ella-langley-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150&uo=4"
+        },
+        {
+            "rank": 6,
+            "title": "MSG",
+            "artist": "Don Toliver",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-msg-lyrics-don-toliver.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-msg-lyrics-don-toliver.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-msg-von-don-toliver-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-msg-testo-don-toliver-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-msg-de-don-toliver-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-msg-de-don-toliver-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-msg-de-don-toliver-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/msg/6842594048?i=6842594061&uo=4"
+        },
+        {
+            "rank": 7,
+            "title": "Sleigh Ride",
+            "artist": "The Ronettes",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-sleigh-ride-lyrics-the-ronettes.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-sleigh-ride-lyrics-the-ronettes.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-sleigh-ride-von-the-ronettes-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-sleigh-ride-testo-the-ronettes-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-sleigh-ride-de-the-ronettes-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-sleigh-ride-de-the-ronettes-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-sleigh-ride-de-the-ronettes-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-sleigh-ride-песни-the-ronettes-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-sleigh-ride-歌詞-the-ronettes-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/sleigh-ride/336036941?i=336037282&uo=4"
+        },
+        {
+            "rank": 8,
+            "title": "Rockin' Around the Christmas Tree (Single)",
+            "artist": "Brenda Lee",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-rockin-around-the-christmas-tree-single-lyrics-brenda-lee.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-rockin-around-the-christmas-tree-single-lyrics-brenda-lee.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-rockin-around-the-christmas-tree-single-von-brenda-lee-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-rockin-around-the-christmas-tree-single-testo-brenda-lee-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-rockin-around-the-christmas-tree-single-de-brenda-lee-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-rockin-around-the-christmas-tree-single-de-brenda-lee-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-rockin-around-the-christmas-tree-single-de-brenda-lee-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/rockin-around-the-christmas-tree-single/1444032014?i=1444032015&uo=4"
+        },
+        {
+            "rank": 9,
+            "title": "CENTERSTAGE",
+            "artist": "Don Toliver",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-centerstage-lyrics-don-toliver.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-centerstage-lyrics-don-toliver.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-centerstage-von-don-toliver-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-centerstage-testo-don-toliver-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-centerstage-de-don-toliver-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-centerstage-de-don-toliver-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-centerstage-de-don-toliver-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/centerstage/6842594048?i=6842594051&uo=4"
+        },
+        {
+            "rank": 10,
+            "title": "$100,000,000",
+            "artist": "Don Toliver",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-100-000-000-lyrics-don-toliver.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-100-000-000-lyrics-don-toliver.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-100-000-000-von-don-toliver-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-100-000-000-testo-don-toliver-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-100-000-000-de-don-toliver-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-100-000-000-de-don-toliver-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-100-000-000-de-don-toliver-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/%24100-000-000/6842594048?i=6842594054&uo=4"
+        },
+        {
+            "rank": 11,
+            "title": "Last Christmas (Single Version)",
+            "artist": "Wham!",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-last-christmas-single-version-lyrics-wham.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-last-christmas-single-version-lyrics-wham.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-last-christmas-single-version-von-wham-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-last-christmas-single-version-testo-wham-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-last-christmas-single-version-de-wham-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-last-christmas-single-version-de-wham-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-last-christmas-single-version-de-wham-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/last-christmas-single-version/202117886?i=202117984&uo=4"
+        },
+        {
+            "rank": 12,
+            "title": "Rudolph The Red-Nosed Reindeer",
+            "artist": "Gene Autry",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-rudolph-the-red-nosed-reindeer-lyrics-gene-autry.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-rudolph-the-red-nosed-reindeer-lyrics-gene-autry.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-rudolph-the-red-nosed-reindeer-von-gene-autry-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-rudolph-the-red-nosed-reindeer-testo-gene-autry-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-rudolph-the-red-nosed-reindeer-de-gene-autry-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-rudolph-the-red-nosed-reindeer-de-gene-autry-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-rudolph-the-red-nosed-reindeer-de-gene-autry-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/rudolph-the-red-nosed-reindeer/200299213?i=200299291&uo=4"
+        },
+        {
+            "rank": 13,
+            "title": "It's The Most Wonderful Time Of The Year",
+            "artist": "Andy Williams",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-it-s-the-most-wonderful-time-of-the-year-lyrics-andy-williams.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-it-s-the-most-wonderful-time-of-the-year-lyrics-andy-williams.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-it-s-the-most-wonderful-time-of-the-year-von-andy-williams-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-it-s-the-most-wonderful-time-of-the-year-testo-andy-williams-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-it-s-the-most-wonderful-time-of-the-year-de-andy-williams-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-it-s-the-most-wonderful-time-of-the-year-de-andy-williams-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-it-s-the-most-wonderful-time-of-the-year-de-andy-williams-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594&uo=4"
+        },
+        {
+            "rank": 14,
+            "title": "Let It Snow! Let It Snow! Let It Snow!",
+            "artist": "Dean Martin",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-let-it-snow-let-it-snow-let-it-snow-lyrics-dean-martin.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-let-it-snow-let-it-snow-let-it-snow-lyrics-dean-martin.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-let-it-snow-let-it-snow-let-it-snow-von-dean-martin-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-let-it-snow-let-it-snow-let-it-snow-testo-dean-martin-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-let-it-snow-let-it-snow-let-it-snow-de-dean-martin-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-let-it-snow-let-it-snow-let-it-snow-de-dean-martin-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-let-it-snow-let-it-snow-let-it-snow-de-dean-martin-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243&uo=4"
+        },
+        {
+            "rank": 15,
+            "title": "Party With The Boys",
+            "artist": "Don Toliver",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-party-with-the-boys-lyrics-don-toliver.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-party-with-the-boys-lyrics-don-toliver.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-party-with-the-boys-von-don-toliver-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-party-with-the-boys-testo-don-toliver-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-party-with-the-boys-de-don-toliver-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-party-with-the-boys-de-don-toliver-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-party-with-the-boys-de-don-toliver-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/party-with-the-boys/6842594048?i=6842594067&uo=4"
+        },
+        {
+            "rank": 16,
+            "title": "DONCHELLA",
+            "artist": "Don Toliver",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-donchella-lyrics-don-toliver.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-donchella-lyrics-don-toliver.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-donchella-von-don-toliver-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-donchella-testo-don-toliver-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-donchella-de-don-toliver-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-donchella-de-don-toliver-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-donchella-de-don-toliver-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/donchella/6842594048?i=6842594063&uo=4"
+        },
+        {
+            "rank": 17,
+            "title": "The Christmas Song (Merry Christmas To You)",
+            "artist": "Nat King Cole",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-the-christmas-song-merry-christmas-to-you-lyrics-nat-king-cole.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-the-christmas-song-merry-christmas-to-you-lyrics-nat-king-cole.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-the-christmas-song-merry-christmas-to-you-von-nat-king-cole-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-the-christmas-song-merry-christmas-to-you-testo-nat-king-cole-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-the-christmas-song-merry-christmas-to-you-de-nat-king-cole-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-the-christmas-song-merry-christmas-to-you-de-nat-king-cole-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-the-christmas-song-merry-christmas-to-you-de-nat-king-cole-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-the-christmas-song-merry-christmas-to-you-песни-nat-king-cole-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-the-christmas-song-merry-christmas-to-you-歌詞-nat-king-cole-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062&uo=4"
+        },
+        {
+            "rank": 18,
+            "title": "Santa Tell Me",
+            "artist": "Ariana Grande",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-santa-tell-me-lyrics-ariana-grande.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-santa-tell-me-lyrics-ariana-grande.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-santa-tell-me-von-ariana-grande-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-santa-tell-me-testo-ariana-grande-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-santa-tell-me-de-ariana-grande-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-santa-tell-me-de-ariana-grande-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-santa-tell-me-de-ariana-grande-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-santa-tell-me-песни-ariana-grande-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-santa-tell-me-歌詞-ariana-grande-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/santa-tell-me/1444319981?i=1444319982&uo=4"
+        },
+        {
+            "rank": 19,
+            "title": "Last Thing You Need",
+            "artist": "Morgan Wallen",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-last-thing-you-need-lyrics-morgan-wallen.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-last-thing-you-need-lyrics-morgan-wallen.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-last-thing-you-need-von-morgan-wallen-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-last-thing-you-need-testo-morgan-wallen-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-last-thing-you-need-de-morgan-wallen-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-last-thing-you-need-de-morgan-wallen-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-last-thing-you-need-de-morgan-wallen-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/last-thing-you-need/6812476961?i=6812477290&uo=4"
+        },
+        {
+            "rank": 20,
+            "title": "2 MUCH $",
+            "artist": "Don Toliver",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-2-much-lyrics-don-toliver.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-2-much-lyrics-don-toliver.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-2-much-von-don-toliver-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-2-much-testo-don-toliver-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-2-much-de-don-toliver-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-2-much-de-don-toliver-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-2-much-de-don-toliver-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/2-much-%24/6842594048?i=6842594070&uo=4"
+        },
+        {
+            "rank": 21,
+            "title": "Crème Brûlée",
+            "artist": "Don Toliver",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-creme-brulee-lyrics-don-toliver.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-creme-brulee-lyrics-don-toliver.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-creme-brulee-von-don-toliver-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-creme-brulee-testo-don-toliver-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-creme-brulee-de-don-toliver-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-creme-brulee-de-don-toliver-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-creme-brulee-de-don-toliver-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/cr%C3%A8me-br%C3%BBl%C3%A9e/6842594048?i=6842594065&uo=4"
+        },
+        {
+            "rank": 22,
+            "title": "Janice STFU",
+            "artist": "Drake",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-janice-stfu-lyrics-drake.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-janice-stfu-lyrics-drake.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-janice-stfu-von-drake-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-janice-stfu-testo-drake-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-janice-stfu-de-drake-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-janice-stfu-de-drake-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-janice-stfu-de-drake-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-janice-stfu-песни-drake-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-janice-stfu-歌詞-drake-和訳.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/janice-stfu/6769568449?i=6769568596&uo=4"
+        },
+        {
+            "rank": 23,
+            "title": "Are You In Love?",
+            "artist": "Don Toliver",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-are-you-in-love-lyrics-don-toliver.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-are-you-in-love-lyrics-don-toliver.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-are-you-in-love-von-don-toliver-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-are-you-in-love-testo-don-toliver-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-are-you-in-love-de-don-toliver-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-are-you-in-love-de-don-toliver-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-are-you-in-love-de-don-toliver-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/are-you-in-love/6842594048?i=6842594062&uo=4"
+        },
+        {
+            "rank": 24,
+            "title": "In A Minute",
+            "artist": "Lil Baby",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-in-a-minute-lyrics-lil-baby.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-in-a-minute-lyrics-lil-baby.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-in-a-minute-von-lil-baby-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-in-a-minute-testo-lil-baby-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-in-a-minute-de-lil-baby-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-in-a-minute-de-lil-baby-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-in-a-minute-de-lil-baby-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/in-a-minute/1648587138?i=1648587330&uo=4"
+        },
+        {
+            "rank": 25,
+            "title": "It's Beginning To Look A Lot Like Christmas",
+            "artist": "Michael Buble",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-it-s-beginning-to-look-a-lot-like-christmas-lyrics-michael-buble.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-it-s-beginning-to-look-a-lot-like-christmas-lyrics-michael-buble.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-it-s-beginning-to-look-a-lot-like-christmas-von-michael-buble-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-it-s-beginning-to-look-a-lot-like-christmas-testo-michael-buble-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-it-s-beginning-to-look-a-lot-like-christmas-de-michael-buble-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-it-s-beginning-to-look-a-lot-like-christmas-de-michael-buble-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-it-s-beginning-to-look-a-lot-like-christmas-de-michael-buble-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-it-s-beginning-to-look-a-lot-like-christmas-песни-michael-buble-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-it-s-beginning-to-look-a-lot-like-christmas-歌詞-michael-buble-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831&uo=4"
+        },
+        {
+            "rank": 26,
+            "title": "Like It's Christmas",
+            "artist": "Jonas Brothers",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-like-it-s-christmas-lyrics-jonas-brothers.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-like-it-s-christmas-lyrics-jonas-brothers.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-like-it-s-christmas-von-jonas-brothers-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-like-it-s-christmas-testo-jonas-brothers-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-like-it-s-christmas-de-jonas-brothers-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-like-it-s-christmas-de-jonas-brothers-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-like-it-s-christmas-de-jonas-brothers-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/like-its-christmas/1485796557?i=1485796558&uo=4"
+        },
+        {
+            "rank": 27,
+            "title": "Freestyle",
+            "artist": "Lil Baby",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-freestyle-lyrics-lil-baby.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-freestyle-lyrics-lil-baby.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-freestyle-von-lil-baby-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-freestyle-testo-lil-baby-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-freestyle-de-lil-baby-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-freestyle-de-lil-baby-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-freestyle-de-lil-baby-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/freestyle/1440928174?i=1440929293&uo=4"
+        },
+        {
+            "rank": 28,
+            "title": "BbY WOW",
+            "artist": "KAROL G",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-bby-wow-lyrics-karol-g.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-bby-wow-lyrics-karol-g.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-bby-wow-von-karol-g-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-bby-wow-testo-karol-g-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-bby-wow-de-karol-g-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-bby-wow-de-karol-g-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-bby-wow-de-karol-g-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-bby-wow-песни-karol-g-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-bby-wow-歌詞-karol-g-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/bby-wow/6796864741?i=6796864754&uo=4"
+        },
+        {
+            "rank": 29,
+            "title": "NEW LIFE",
+            "artist": "Don Toliver",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-new-life-lyrics-don-toliver.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-new-life-lyrics-don-toliver.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-new-life-von-don-toliver-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-new-life-testo-don-toliver-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-new-life-de-don-toliver-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-new-life-de-don-toliver-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-new-life-de-don-toliver-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/new-life/6842594048?i=6842594056&uo=4"
+        },
+        {
+            "rank": 30,
+            "title": "Been By Now",
+            "artist": "Morgan Wallen",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-been-by-now-lyrics-morgan-wallen.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-been-by-now-lyrics-morgan-wallen.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-been-by-now-von-morgan-wallen-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-been-by-now-testo-morgan-wallen-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-been-by-now-de-morgan-wallen-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-been-by-now-de-morgan-wallen-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-been-by-now-de-morgan-wallen-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-been-by-now-песни-morgan-wallen-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-been-by-now-歌詞-morgan-wallen-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/been-by-now/6792676858?i=6792676860&uo=4"
+        },
+        {
+            "rank": 31,
+            "title": "Mistletoe",
+            "artist": "Justin Bieber",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-mistletoe-lyrics-justin-bieber.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-mistletoe-lyrics-justin-bieber.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-mistletoe-von-justin-bieber-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-mistletoe-testo-justin-bieber-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-mistletoe-de-justin-bieber-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-mistletoe-de-justin-bieber-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-mistletoe-de-justin-bieber-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-mistletoe-песни-justin-bieber-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-mistletoe-歌詞-justin-bieber-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/mistletoe/1440640693?i=1440640717&uo=4"
+        },
+        {
+            "rank": 32,
+            "title": "SURREAL",
+            "artist": "Don Toliver",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-surreal-lyrics-don-toliver.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-surreal-lyrics-don-toliver.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-surreal-von-don-toliver-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-surreal-testo-don-toliver-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-surreal-de-don-toliver-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-surreal-de-don-toliver-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-surreal-de-don-toliver-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/surreal/6842594048?i=6842594072&uo=4"
+        },
+        {
+            "rank": 33,
+            "title": "Best I Ever Had",
+            "artist": "Drake",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-best-i-ever-had-lyrics-drake.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-best-i-ever-had-lyrics-drake.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-best-i-ever-had-von-drake-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-best-i-ever-had-testo-drake-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-best-i-ever-had-de-drake-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-best-i-ever-had-de-drake-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-best-i-ever-had-de-drake-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/best-i-ever-had/1452017773?i=1452017954&uo=4"
+        },
+        {
+            "rank": 34,
+            "title": "Christmas (Baby Please Come Home)",
+            "artist": "Darlene Love",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-christmas-baby-please-come-home-lyrics-darlene-love.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-christmas-baby-please-come-home-lyrics-darlene-love.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-christmas-baby-please-come-home-von-darlene-love-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-christmas-baby-please-come-home-testo-darlene-love-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-christmas-baby-please-come-home-de-darlene-love-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-christmas-baby-please-come-home-de-darlene-love-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-christmas-baby-please-come-home-de-darlene-love-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/christmas-baby-please-come-home/336036941?i=336037344&uo=4"
+        },
+        {
+            "rank": 35,
+            "title": "WAIT FOR U (feat. Drake & Tems)",
+            "artist": "Future",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-wait-for-u-feat-drake-tems-lyrics-future.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-wait-for-u-feat-drake-tems-lyrics-future.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-wait-for-u-feat-drake-tems-von-future-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-wait-for-u-feat-drake-tems-testo-future-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-wait-for-u-feat-drake-tems-de-future-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-wait-for-u-feat-drake-tems-de-future-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-wait-for-u-feat-drake-tems-de-future-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/wait-for-u-feat-drake-tems/1621119097?i=1621119447&uo=4"
+        },
+        {
+            "rank": 36,
+            "title": "LIKE ME (feat. 42 Dugg & Lil Baby)",
+            "artist": "Future",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-like-me-feat-42-dugg-lil-baby-lyrics-future.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-like-me-feat-42-dugg-lil-baby-lyrics-future.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-like-me-feat-42-dugg-lil-baby-von-future-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-like-me-feat-42-dugg-lil-baby-testo-future-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-like-me-feat-42-dugg-lil-baby-de-future-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-like-me-feat-42-dugg-lil-baby-de-future-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-like-me-feat-42-dugg-lil-baby-de-future-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-like-me-feat-42-dugg-lil-baby-песни-future-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-like-me-feat-42-dugg-lil-baby-歌詞-future-和訳.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/like-me-feat-42-dugg-lil-baby/1621803882?i=1621803969&uo=4"
+        },
+        {
+            "rank": 37,
+            "title": "Company Pt. 4",
+            "artist": "Don Toliver",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-company-pt-4-lyrics-don-toliver.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-company-pt-4-lyrics-don-toliver.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-company-pt-4-von-don-toliver-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-company-pt-4-testo-don-toliver-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-company-pt-4-de-don-toliver-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-company-pt-4-de-don-toliver-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-company-pt-4-de-don-toliver-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/company-pt-4/6842594048?i=6842594073&uo=4"
+        },
+        {
+            "rank": 38,
+            "title": "Housewife",
+            "artist": "Tate McRae",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-housewife-lyrics-tate-mcrae.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-housewife-lyrics-tate-mcrae.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-housewife-von-tate-mcrae-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-housewife-testo-tate-mcrae-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-housewife-de-tate-mcrae-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-housewife-de-tate-mcrae-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-housewife-de-tate-mcrae-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-housewife-песни-tate-mcrae-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-housewife-歌詞-tate-mcrae-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/housewife/6822497770?i=6822497774&uo=4"
+        },
+        {
+            "rank": 39,
+            "title": "Step Into Christmas",
+            "artist": "Elton John",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-step-into-christmas-lyrics-elton-john.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-step-into-christmas-lyrics-elton-john.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-step-into-christmas-von-elton-john-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-step-into-christmas-testo-elton-john-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-step-into-christmas-de-elton-john-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-step-into-christmas-de-elton-john-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-step-into-christmas-de-elton-john-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/step-into-christmas/1484997755?i=1484999360&uo=4"
+        },
+        {
+            "rank": 40,
+            "title": "War Hero",
+            "artist": "Don Toliver",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-war-hero-lyrics-don-toliver.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-war-hero-lyrics-don-toliver.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-war-hero-von-don-toliver-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-war-hero-testo-don-toliver-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-war-hero-de-don-toliver-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-war-hero-de-don-toliver-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-war-hero-de-don-toliver-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/war-hero/6842594048?i=6842594075&uo=4"
+        },
+        {
+            "rank": 41,
+            "title": "the cure",
+            "artist": "Olivia Rodrigo",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-the-cure-lyrics-olivia-rodrigo.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-the-cure-lyrics-olivia-rodrigo.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-the-cure-von-olivia-rodrigo-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-the-cure-testo-olivia-rodrigo-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-the-cure-de-olivia-rodrigo-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-the-cure-de-olivia-rodrigo-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-the-cure-de-olivia-rodrigo-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-the-cure-песни-olivia-rodrigo-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-the-cure-歌詞-olivia-rodrigo-和訳.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/de/album/the-cure/1889992111?i=1889992123&uo=4"
+        },
+        {
+            "rank": 42,
+            "title": "stupid song",
+            "artist": "Olivia Rodrigo",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-stupid-song-lyrics-olivia-rodrigo.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-stupid-song-lyrics-olivia-rodrigo.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-stupid-song-von-olivia-rodrigo-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-stupid-song-testo-olivia-rodrigo-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-stupid-song-de-olivia-rodrigo-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-stupid-song-de-olivia-rodrigo-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-stupid-song-de-olivia-rodrigo-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-stupid-song-песни-olivia-rodrigo-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-stupid-song-歌詞-olivia-rodrigo-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/stupid-song/1889992111?i=1889992115&uo=4"
+        },
+        {
+            "rank": 43,
+            "title": "A Holly Jolly Christmas (Single Version)",
+            "artist": "Burl Ives",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-a-holly-jolly-christmas-single-version-lyrics-burl-ives.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-a-holly-jolly-christmas-single-version-lyrics-burl-ives.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-a-holly-jolly-christmas-single-version-von-burl-ives-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-a-holly-jolly-christmas-single-version-testo-burl-ives-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-a-holly-jolly-christmas-single-version-de-burl-ives-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-a-holly-jolly-christmas-single-version-de-burl-ives-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-a-holly-jolly-christmas-single-version-de-burl-ives-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/a-holly-jolly-christmas-single-version/1444213347?i=1444213351&uo=4"
+        },
+        {
+            "rank": 44,
+            "title": "Wants and Needs (feat. Lil Baby)",
+            "artist": "Drake",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-wants-and-needs-feat-lil-baby-lyrics-drake.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-wants-and-needs-feat-lil-baby-lyrics-drake.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-wants-and-needs-feat-lil-baby-von-drake-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-wants-and-needs-feat-lil-baby-testo-drake-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-wants-and-needs-feat-lil-baby-de-drake-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-wants-and-needs-feat-lil-baby-de-drake-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-wants-and-needs-feat-lil-baby-de-drake-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/wants-and-needs-feat-lil-baby/1556669854?i=1556670532&uo=4"
+        },
+        {
+            "rank": 45,
+            "title": "Headache",
+            "artist": "Don Toliver",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-headache-lyrics-don-toliver.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-headache-lyrics-don-toliver.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-headache-von-don-toliver-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-headache-testo-don-toliver-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-headache-de-don-toliver-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-headache-de-don-toliver-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-headache-de-don-toliver-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/headache/6842594048?i=6842594064&uo=4"
+        },
+        {
+            "rank": 46,
+            "title": "Frozen",
+            "artist": "Lil Baby",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-frozen-lyrics-lil-baby.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-frozen-lyrics-lil-baby.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-frozen-von-lil-baby-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-frozen-testo-lil-baby-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-frozen-de-lil-baby-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-frozen-de-lil-baby-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-frozen-de-lil-baby-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/frozen/1621207919?i=1621207921&uo=4"
+        },
+        {
+            "rank": 47,
+            "title": "Flower In A Hurricane",
+            "artist": "Justice",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-flower-in-a-hurricane-lyrics-justice.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-flower-in-a-hurricane-lyrics-justice.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-flower-in-a-hurricane-von-justice-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-flower-in-a-hurricane-testo-justice-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-flower-in-a-hurricane-de-justice-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-flower-in-a-hurricane-de-justice-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-flower-in-a-hurricane-de-justice-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/flower-in-a-hurricane/6812476961?i=6812477273&uo=4"
+        },
+        {
+            "rank": 48,
+            "title": "Marvins Room",
+            "artist": "Drake",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-marvins-room-lyrics-drake.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-marvins-room-lyrics-drake.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-marvins-room-von-drake-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-marvins-room-testo-drake-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-marvins-room-de-drake-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-marvins-room-de-drake-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-marvins-room-de-drake-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-marvins-room-песни-drake-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-marvins-room-歌詞-drake-和訳.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/marvins-room/1440642493?i=1440642743&uo=4"
+        },
+        {
+            "rank": 49,
+            "title": "Last Christmas",
+            "artist": "George Michael",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-last-christmas-lyrics-george-michael.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-last-christmas-lyrics-george-michael.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-last-christmas-von-george-michael-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-last-christmas-testo-george-michael-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-last-christmas-de-george-michael-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-last-christmas-de-george-michael-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-last-christmas-de-george-michael-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/last-christmas/282658449?i=282658482&uo=4"
+        },
+        {
+            "rank": 50,
+            "title": "Dead Fresh",
+            "artist": "Lil Baby",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-dead-fresh-lyrics-lil-baby.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-dead-fresh-lyrics-lil-baby.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-dead-fresh-von-lil-baby-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-dead-fresh-testo-lil-baby-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-dead-fresh-de-lil-baby-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-dead-fresh-de-lil-baby-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-dead-fresh-de-lil-baby-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-dead-fresh-песни-lil-baby-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-dead-fresh-歌詞-lil-baby-和訳.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/dead-fresh/6790569132?i=6790569133&uo=4"
+        },
+        {
+            "rank": 51,
+            "title": "Feliz Navidad",
+            "artist": "José Feliciano",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-feliz-navidad-lyrics-josé-feliciano.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-feliz-navidad-lyrics-josé-feliciano.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-feliz-navidad-von-josé-feliciano-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-feliz-navidad-testo-josé-feliciano-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-feliz-navidad-de-josé-feliciano-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-feliz-navidad-de-josé-feliciano-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-feliz-navidad-de-josé-feliciano-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/feliz-navidad/255615877?i=255615879&uo=4"
+        },
+        {
+            "rank": 52,
+            "title": "Kacey Talk",
+            "artist": "YoungBoy Never Broke Again",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-kacey-talk-lyrics-youngboy-never-broke-again.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-kacey-talk-lyrics-youngboy-never-broke-again.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-kacey-talk-von-youngboy-never-broke-again-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-kacey-talk-testo-youngboy-never-broke-again-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-kacey-talk-de-youngboy-never-broke-again-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-kacey-talk-de-youngboy-never-broke-again-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-kacey-talk-de-youngboy-never-broke-again-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/kacey-talk/1530122403?i=1530123009&uo=4"
+        },
+        {
+            "rank": 53,
+            "title": "Be Her",
+            "artist": "Ella Langley",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-be-her-lyrics-ella-langley.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-be-her-lyrics-ella-langley.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-be-her-von-ella-langley-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-be-her-testo-ella-langley-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-be-her-de-ella-langley-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-be-her-de-ella-langley-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-be-her-de-ella-langley-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-be-her-песни-ella-langley-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-be-her-歌詞-ella-langley-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/be-her/1869436835?i=1869436845&uo=4"
+        },
+        {
+            "rank": 54,
+            "title": "I Can't Love You Anymore",
+            "artist": "Ella Langley",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-i-can-t-love-you-anymore-lyrics-ella-langley.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-i-can-t-love-you-anymore-lyrics-ella-langley.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-i-can-t-love-you-anymore-von-ella-langley-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-i-can-t-love-you-anymore-testo-ella-langley-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-i-can-t-love-you-anymore-de-ella-langley-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-i-can-t-love-you-anymore-de-ella-langley-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-i-can-t-love-you-anymore-de-ella-langley-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-i-can-t-love-you-anymore-песни-ella-langley-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-i-can-t-love-you-anymore-歌詞-ella-langley-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/i-cant-love-you-anymore/1895158676?i=6763091996&uo=4"
+        },
+        {
+            "rank": 55,
+            "title": "Here Comes Santa Claus (Down Santa Claus Lane)",
+            "artist": "Doris Day",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-here-comes-santa-claus-down-santa-claus-lane-lyrics-doris-day.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-here-comes-santa-claus-down-santa-claus-lane-lyrics-doris-day.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-here-comes-santa-claus-down-santa-claus-lane-von-doris-day-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-here-comes-santa-claus-down-santa-claus-lane-testo-doris-day-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-here-comes-santa-claus-down-santa-claus-lane-de-doris-day-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-here-comes-santa-claus-down-santa-claus-lane-de-doris-day-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-here-comes-santa-claus-down-santa-claus-lane-de-doris-day-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/here-comes-santa-claus-down-santa-claus-lane/186748057?i=186748283&uo=4"
+        },
+        {
+            "rank": 56,
+            "title": "March Madness",
+            "artist": "Future",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-march-madness-lyrics-future.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-march-madness-lyrics-future.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-march-madness-von-future-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-march-madness-testo-future-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-march-madness-de-future-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-march-madness-de-future-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-march-madness-de-future-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-march-madness-песни-future-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-march-madness-歌詞-future-和訳.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/march-madness/1506297314?i=1506297772&uo=4"
+        },
+        {
+            "rank": 57,
+            "title": "Cozy Little Christmas",
+            "artist": "Katy Perry",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-cozy-little-christmas-lyrics-katy-perry.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-cozy-little-christmas-lyrics-katy-perry.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-cozy-little-christmas-von-katy-perry-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-cozy-little-christmas-testo-katy-perry-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-cozy-little-christmas-de-katy-perry-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-cozy-little-christmas-de-katy-perry-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-cozy-little-christmas-de-katy-perry-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-cozy-little-christmas-песни-katy-perry-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-cozy-little-christmas-歌詞-katy-perry-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/cozy-little-christmas/1484609633?i=1484609636&uo=4"
+        },
+        {
+            "rank": 58,
+            "title": "Solar Eclipse",
+            "artist": "Drake",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-solar-eclipse-lyrics-drake.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-solar-eclipse-lyrics-drake.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-solar-eclipse-von-drake-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-solar-eclipse-testo-drake-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-solar-eclipse-de-drake-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-solar-eclipse-de-drake-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-solar-eclipse-de-drake-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/solar-eclipse/6818209777?i=6818209989&uo=4"
+        },
+        {
+            "rank": 59,
+            "title": "Run Rudolph Run",
+            "artist": "Chuck Berry",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-run-rudolph-run-lyrics-chuck-berry.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-run-rudolph-run-lyrics-chuck-berry.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-run-rudolph-run-von-chuck-berry-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-run-rudolph-run-testo-chuck-berry-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-run-rudolph-run-de-chuck-berry-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-run-rudolph-run-de-chuck-berry-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-run-rudolph-run-de-chuck-berry-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/run-rudolph-run/1443831031?i=1443832242&uo=4"
+        },
+        {
+            "rank": 60,
+            "title": "Let's Get Back",
+            "artist": "Don Toliver",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-let-s-get-back-lyrics-don-toliver.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-let-s-get-back-lyrics-don-toliver.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-let-s-get-back-von-don-toliver-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-let-s-get-back-testo-don-toliver-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-let-s-get-back-de-don-toliver-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-let-s-get-back-de-don-toliver-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-let-s-get-back-de-don-toliver-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/lets-get-back/6842594048?i=6842594074&uo=4"
+        },
+        {
+            "rank": 61,
+            "title": "Officially Christmas",
+            "artist": "Dan + Shay",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-officially-christmas-lyrics-dan-shay.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-officially-christmas-lyrics-dan-shay.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-officially-christmas-von-dan-shay-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-officially-christmas-testo-dan-shay-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-officially-christmas-de-dan-shay-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-officially-christmas-de-dan-shay-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-officially-christmas-de-dan-shay-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/officially-christmas/1591112849?i=1591113017&uo=4"
+        },
+        {
+            "rank": 62,
+            "title": "Leave This Moment",
+            "artist": "Don Toliver",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-leave-this-moment-lyrics-don-toliver.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-leave-this-moment-lyrics-don-toliver.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-leave-this-moment-von-don-toliver-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-leave-this-moment-testo-don-toliver-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-leave-this-moment-de-don-toliver-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-leave-this-moment-de-don-toliver-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-leave-this-moment-de-don-toliver-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/leave-this-moment/6842594048?i=6842594076&uo=4"
+        },
+        {
+            "rank": 63,
+            "title": "Sum 2 Prove",
+            "artist": "Lil Baby",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-sum-2-prove-lyrics-lil-baby.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-sum-2-prove-lyrics-lil-baby.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-sum-2-prove-von-lil-baby-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-sum-2-prove-testo-lil-baby-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-sum-2-prove-de-lil-baby-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-sum-2-prove-de-lil-baby-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-sum-2-prove-de-lil-baby-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/sum-2-prove/1534816297?i=1534816484&uo=4"
+        },
+        {
+            "rank": 64,
+            "title": "deja vu",
+            "artist": "Olivia Rodrigo",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-deja-vu-lyrics-olivia-rodrigo.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-deja-vu-lyrics-olivia-rodrigo.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-deja-vu-von-olivia-rodrigo-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-deja-vu-testo-olivia-rodrigo-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-deja-vu-de-olivia-rodrigo-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-deja-vu-de-olivia-rodrigo-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-deja-vu-de-olivia-rodrigo-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/deja-vu/1560735414?i=1560735548&uo=4"
+        },
+        {
+            "rank": 65,
+            "title": "Knife Talk (feat. 21 Savage & Project Pat)",
+            "artist": "Drake",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-knife-talk-feat-21-savage-project-pat-lyrics-drake.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-knife-talk-feat-21-savage-project-pat-lyrics-drake.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-knife-talk-feat-21-savage-project-pat-von-drake-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-knife-talk-feat-21-savage-project-pat-testo-drake-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-knife-talk-feat-21-savage-project-pat-de-drake-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-knife-talk-feat-21-savage-project-pat-de-drake-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-knife-talk-feat-21-savage-project-pat-de-drake-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/knife-talk-feat-21-savage-project-pat/1584281467?i=1584281787&uo=4"
+        },
+        {
+            "rank": 66,
+            "title": "I'm The Problem",
+            "artist": "Morgan Wallen",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-i-m-the-problem-lyrics-morgan-wallen.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-i-m-the-problem-lyrics-morgan-wallen.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-i-m-the-problem-von-morgan-wallen-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-i-m-the-problem-testo-morgan-wallen-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-i-m-the-problem-de-morgan-wallen-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-i-m-the-problem-de-morgan-wallen-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-i-m-the-problem-de-morgan-wallen-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-i-m-the-problem-песни-morgan-wallen-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-i-m-the-problem-歌詞-morgan-wallen-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/im-the-problem/1802103958?i=1802103970&uo=4"
+        },
+        {
+            "rank": 67,
+            "title": "Lies (feat. Lana Del Rey)",
+            "artist": "Zach Bryan",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-lies-feat-lana-del-rey-lyrics-zach-bryan.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-lies-feat-lana-del-rey-lyrics-zach-bryan.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-lies-feat-lana-del-rey-von-zach-bryan-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-lies-feat-lana-del-rey-testo-zach-bryan-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-lies-feat-lana-del-rey-de-zach-bryan-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-lies-feat-lana-del-rey-de-zach-bryan-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-lies-feat-lana-del-rey-de-zach-bryan-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-lies-feat-lana-del-rey-песни-zach-bryan-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-lies-feat-lana-del-rey-歌詞-zach-bryan-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/lies-feat-lana-del-rey/6822944288?i=6822944296&uo=4"
+        },
+        {
+            "rank": 68,
+            "title": "Please Come Home For Christmas",
+            "artist": "Eagles",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-please-come-home-for-christmas-lyrics-eagles.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-please-come-home-for-christmas-lyrics-eagles.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-please-come-home-for-christmas-von-eagles-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-please-come-home-for-christmas-testo-eagles-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-please-come-home-for-christmas-de-eagles-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-please-come-home-for-christmas-de-eagles-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-please-come-home-for-christmas-de-eagles-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/please-come-home-for-christmas/635815754?i=635815759&uo=4"
+        },
+        {
+            "rank": 69,
+            "title": "Stop The Wedding!",
+            "artist": "Ashe",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-stop-the-wedding-lyrics-ashe.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-stop-the-wedding-lyrics-ashe.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-stop-the-wedding-von-ashe-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-stop-the-wedding-testo-ashe-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-stop-the-wedding-de-ashe-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-stop-the-wedding-de-ashe-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-stop-the-wedding-de-ashe-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-stop-the-wedding-песни-ashe-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-stop-the-wedding-歌詞-ashe-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/stop-the-wedding/6795697684?i=6795697687&uo=4"
+        },
+        {
+            "rank": 70,
+            "title": "Right On",
+            "artist": "Lil Baby",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-right-on-lyrics-lil-baby.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-right-on-lyrics-lil-baby.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-right-on-von-lil-baby-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-right-on-testo-lil-baby-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-right-on-de-lil-baby-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-right-on-de-lil-baby-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-right-on-de-lil-baby-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/right-on/1618153462?i=1618153473&uo=4"
+        },
+        {
+            "rank": 71,
+            "title": "I'M DAT N***A",
+            "artist": "Future",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-i-m-dat-n-a-lyrics-future.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-i-m-dat-n-a-lyrics-future.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-i-m-dat-n-a-von-future-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-i-m-dat-n-a-testo-future-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-i-m-dat-n-a-de-future-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-i-m-dat-n-a-de-future-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-i-m-dat-n-a-de-future-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/im-dat-n-a/1621119097?i=1621119426&uo=4"
+        },
+        {
+            "rank": 72,
+            "title": "Santa Baby (Remastered 2001)",
+            "artist": "Eartha Kitt",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-santa-baby-remastered-2001-lyrics-eartha-kitt.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-santa-baby-remastered-2001-lyrics-eartha-kitt.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-santa-baby-remastered-2001-von-eartha-kitt-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-santa-baby-remastered-2001-testo-eartha-kitt-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-santa-baby-remastered-2001-de-eartha-kitt-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-santa-baby-remastered-2001-de-eartha-kitt-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-santa-baby-remastered-2001-de-eartha-kitt-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-santa-baby-remastered-2001-песни-eartha-kitt-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-santa-baby-remastered-2001-歌詞-eartha-kitt-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/santa-baby/1742830130?i=1742830149&uo=4"
+        },
+        {
+            "rank": 73,
+            "title": "Now Who",
+            "artist": "YoungBoy Never Broke Again",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-now-who-lyrics-youngboy-never-broke-again.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-now-who-lyrics-youngboy-never-broke-again.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-now-who-von-youngboy-never-broke-again-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-now-who-testo-youngboy-never-broke-again-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-now-who-de-youngboy-never-broke-again-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-now-who-de-youngboy-never-broke-again-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-now-who-de-youngboy-never-broke-again-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-now-who-песни-youngboy-never-broke-again-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-now-who-歌詞-youngboy-never-broke-again-和訳.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/now-who/1713814104?i=1713814120&uo=4"
+        },
+        {
+            "rank": 74,
+            "title": "Stick Talk",
+            "artist": "Future",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-stick-talk-lyrics-future.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-stick-talk-lyrics-future.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-stick-talk-von-future-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-stick-talk-testo-future-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-stick-talk-de-future-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-stick-talk-de-future-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-stick-talk-de-future-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-stick-talk-песни-future-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-stick-talk-歌詞-future-和訳.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/stick-talk/1017053934?i=1017055092&uo=4"
+        },
+        {
+            "rank": 75,
+            "title": "A Couple Minutes",
+            "artist": "Olivia Dean",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-a-couple-minutes-lyrics-olivia-dean.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-a-couple-minutes-lyrics-olivia-dean.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-a-couple-minutes-von-olivia-dean-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-a-couple-minutes-testo-olivia-dean-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-a-couple-minutes-de-olivia-dean-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-a-couple-minutes-de-olivia-dean-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-a-couple-minutes-de-olivia-dean-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/a-couple-minutes/1817609404?i=1817609514&uo=4"
+        },
+        {
+            "rank": 76,
+            "title": "Christmas Tree Farm",
+            "artist": "Taylor Swift",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-christmas-tree-farm-lyrics-taylor-swift.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-christmas-tree-farm-lyrics-taylor-swift.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-christmas-tree-farm-von-taylor-swift-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-christmas-tree-farm-testo-taylor-swift-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-christmas-tree-farm-de-taylor-swift-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-christmas-tree-farm-de-taylor-swift-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-christmas-tree-farm-de-taylor-swift-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/christmas-tree-farm/1490369893?i=1490369895&uo=4"
+        },
+        {
+            "rank": 77,
+            "title": "Wicked Games",
+            "artist": "The Weeknd",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-wicked-games-lyrics-the-weeknd.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-wicked-games-lyrics-the-weeknd.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-wicked-games-von-the-weeknd-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-wicked-games-testo-the-weeknd-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-wicked-games-de-the-weeknd-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-wicked-games-de-the-weeknd-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-wicked-games-de-the-weeknd-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/wicked-games/1714908584?i=1714908987&uo=4"
+        },
+        {
+            "rank": 78,
+            "title": "Santa, Can't You Hear Me",
+            "artist": "Kelly Clarkson",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-santa-can-t-you-hear-me-2-lyrics-kelly-clarkson.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-santa-can-t-you-hear-me-2-lyrics-kelly-clarkson.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-santa-can-t-you-hear-me-2-von-kelly-clarkson-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-santa-can-t-you-hear-me-2-testo-kelly-clarkson-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-santa-can-t-you-hear-me-2-de-kelly-clarkson-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-santa-can-t-you-hear-me-2-de-kelly-clarkson-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-santa-can-t-you-hear-me-2-de-kelly-clarkson-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/santa-cant-you-hear-me/1586039341?i=1586039529&uo=4"
+        },
+        {
+            "rank": 79,
+            "title": "Nicole Kidman",
+            "artist": "ADÉLA",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-nicole-kidman-lyrics-adela.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-nicole-kidman-lyrics-adela.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-nicole-kidman-von-adela-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-nicole-kidman-testo-adela-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-nicole-kidman-de-adela-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-nicole-kidman-de-adela-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-nicole-kidman-de-adela-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-nicole-kidman-песни-adela-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-nicole-kidman-歌詞-adela-和訳.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/de/album/nicole-kidman/6792883860?i=6792884088&uo=4"
+        },
+        {
+            "rank": 80,
+            "title": "Power Trip (feat. Miguel)",
+            "artist": "J. Cole",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-power-trip-feat-miguel-lyrics-j-cole-2.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-power-trip-feat-miguel-lyrics-j-cole-2.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-power-trip-feat-miguel-von-j-cole-2-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-power-trip-feat-miguel-testo-j-cole-2-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-power-trip-feat-miguel-de-j-cole-2-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-power-trip-feat-miguel-de-j-cole-2-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-power-trip-feat-miguel-de-j-cole-2-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/power-trip-feat-miguel/1529510479?i=1529510489&uo=4"
+        },
+        {
+            "rank": 81,
+            "title": "God's Plan",
+            "artist": "Drake",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-god-s-plan-lyrics-drake.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-god-s-plan-lyrics-drake.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-god-s-plan-von-drake-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-god-s-plan-testo-drake-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-god-s-plan-de-drake-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-god-s-plan-de-drake-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-god-s-plan-de-drake-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-god-s-plan-песни-drake-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-god-s-plan-歌詞-drake-和訳.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/gods-plan/1418213110?i=1418213269&uo=4"
+        },
+        {
+            "rank": 82,
+            "title": "Money In The Grave (feat. Rick Ross)",
+            "artist": "Drake",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-money-in-the-grave-feat-rick-ross-lyrics-drake.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-money-in-the-grave-feat-rick-ross-lyrics-drake.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-money-in-the-grave-feat-rick-ross-von-drake-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-money-in-the-grave-feat-rick-ross-testo-drake-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-money-in-the-grave-feat-rick-ross-de-drake-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-money-in-the-grave-feat-rick-ross-de-drake-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-money-in-the-grave-feat-rick-ross-de-drake-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/money-in-the-grave-feat-rick-ross/1468617896?i=1468618077&uo=4"
+        },
+        {
+            "rank": 83,
+            "title": "Snooze",
+            "artist": "SZA",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-snooze-lyrics-sza.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-snooze-lyrics-sza.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-snooze-von-sza-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-snooze-testo-sza-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-snooze-de-sza-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-snooze-de-sza-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-snooze-de-sza-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/snooze/1657869377?i=1657869492&uo=4"
+        },
+        {
+            "rank": 84,
+            "title": "Broken Window Serenade",
+            "artist": "Whiskey Myers",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-broken-window-serenade-lyrics-whiskey-myers.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-broken-window-serenade-lyrics-whiskey-myers.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-broken-window-serenade-von-whiskey-myers-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-broken-window-serenade-testo-whiskey-myers-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-broken-window-serenade-de-whiskey-myers-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-broken-window-serenade-de-whiskey-myers-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-broken-window-serenade-de-whiskey-myers-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-broken-window-serenade-песни-whiskey-myers-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-broken-window-serenade-歌詞-whiskey-myers-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/broken-window-serenade/1813021356?i=1813021660&uo=4"
+        },
+        {
+            "rank": 85,
+            "title": "Girls Need Love",
+            "artist": "Summer Walker",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-girls-need-love-lyrics-summer-walker.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-girls-need-love-lyrics-summer-walker.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-girls-need-love-von-summer-walker-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-girls-need-love-testo-summer-walker-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-girls-need-love-de-summer-walker-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-girls-need-love-de-summer-walker-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-girls-need-love-de-summer-walker-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/girls-need-love/1438765128?i=1438765134&uo=4"
+        },
+        {
+            "rank": 86,
+            "title": "Last Night",
+            "artist": "Morgan Wallen",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-last-night-lyrics-morgan-wallen.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-last-night-lyrics-morgan-wallen.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-last-night-von-morgan-wallen-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-last-night-testo-morgan-wallen-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-last-night-de-morgan-wallen-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-last-night-de-morgan-wallen-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-last-night-de-morgan-wallen-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/last-night/1818423949?i=1818424212&uo=4"
+        },
+        {
+            "rank": 87,
+            "title": "White Christmas",
+            "artist": "Bing Crosby",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-white-christmas-lyrics-bing-crosby.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-white-christmas-lyrics-bing-crosby.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-white-christmas-von-bing-crosby-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-white-christmas-testo-bing-crosby-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-white-christmas-de-bing-crosby-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-white-christmas-de-bing-crosby-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-white-christmas-de-bing-crosby-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/white-christmas/1425234668?i=1425235073&uo=4"
+        },
+        {
+            "rank": 88,
+            "title": "Santa Claus Is Coming To Town",
+            "artist": "Jackson 5",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-santa-claus-is-coming-to-town-lyrics-jackson-5.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-santa-claus-is-coming-to-town-lyrics-jackson-5.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-santa-claus-is-coming-to-town-von-jackson-5-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-santa-claus-is-coming-to-town-testo-jackson-5-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-santa-claus-is-coming-to-town-de-jackson-5-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-santa-claus-is-coming-to-town-de-jackson-5-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-santa-claus-is-coming-to-town-de-jackson-5-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/santa-claus-is-coming-to-town/1452949481?i=1452949489&uo=4"
+        },
+        {
+            "rank": 89,
+            "title": "Don't We",
+            "artist": "Morgan Wallen",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-don-t-we-lyrics-morgan-wallen.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-don-t-we-lyrics-morgan-wallen.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-don-t-we-von-morgan-wallen-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-don-t-we-testo-morgan-wallen-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-don-t-we-de-morgan-wallen-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-don-t-we-de-morgan-wallen-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-don-t-we-de-morgan-wallen-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-don-t-we-песни-morgan-wallen-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-don-t-we-歌詞-morgan-wallen-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/dont-we/1802103958?i=1802104400&uo=4"
+        },
+        {
+            "rank": 90,
+            "title": "This Christmas",
+            "artist": "Donny Hathaway",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-this-christmas-lyrics-donny-hathaway.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-this-christmas-lyrics-donny-hathaway.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-this-christmas-von-donny-hathaway-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-this-christmas-testo-donny-hathaway-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-this-christmas-de-donny-hathaway-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-this-christmas-de-donny-hathaway-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-this-christmas-de-donny-hathaway-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/this-christmas/281714087?i=281714391&uo=4"
+        },
+        {
+            "rank": 91,
+            "title": "Man I Need",
+            "artist": "Olivia Dean",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-man-i-need-lyrics-olivia-dean.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-man-i-need-lyrics-olivia-dean.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-man-i-need-von-olivia-dean-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-man-i-need-testo-olivia-dean-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-man-i-need-de-olivia-dean-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-man-i-need-de-olivia-dean-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-man-i-need-de-olivia-dean-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/man-i-need/1817609404?i=1817609509&uo=4"
+        },
+        {
+            "rank": 92,
+            "title": "No Flockin",
+            "artist": "Kodak Black",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-no-flockin-lyrics-kodak-black.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-no-flockin-lyrics-kodak-black.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-no-flockin-von-kodak-black-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-no-flockin-testo-kodak-black-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-no-flockin-de-kodak-black-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-no-flockin-de-kodak-black-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-no-flockin-de-kodak-black-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-no-flockin-песни-kodak-black-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-no-flockin-歌詞-kodak-black-和訳.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/no-flockin/1056383797?i=1056384020&uo=4"
+        },
+        {
+            "rank": 93,
+            "title": "Low Down",
+            "artist": "Lil Baby",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-low-down-lyrics-lil-baby.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-low-down-lyrics-lil-baby.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-low-down-von-lil-baby-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-low-down-testo-lil-baby-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-low-down-de-lil-baby-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-low-down-de-lil-baby-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-low-down-de-lil-baby-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-low-down-песни-lil-baby-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-low-down-歌詞-lil-baby-和訳.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/low-down/1534816297?i=1534816500&uo=4"
+        },
+        {
+            "rank": 94,
+            "title": "Snowman",
+            "artist": "Sia",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-snowman-lyrics-sia.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-snowman-lyrics-sia.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-snowman-von-sia-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-snowman-testo-sia-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-snowman-de-sia-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-snowman-de-sia-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-snowman-de-sia-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-snowman-песни-sia-текст-русский.html",
+                "jp": "https://jp.lyricsfeast.com/歌-snowman-歌詞-sia-和訳.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/snowman/1440098012?i=1440098017&uo=4"
+        },
+        {
+            "rank": 95,
+            "title": "Merry Christmas",
+            "artist": "Ed Sheeran",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-merry-christmas-lyrics-ed-sheeran.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-merry-christmas-lyrics-ed-sheeran.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-merry-christmas-von-ed-sheeran-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-merry-christmas-testo-ed-sheeran-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-merry-christmas-de-ed-sheeran-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-merry-christmas-de-ed-sheeran-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-merry-christmas-de-ed-sheeran-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/merry-christmas/1597450880?i=1597450885&uo=4"
+        },
+        {
+            "rank": 96,
+            "title": "Vette Motors",
+            "artist": "YoungBoy Never Broke Again",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-vette-motors-lyrics-youngboy-never-broke-again.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-vette-motors-lyrics-youngboy-never-broke-again.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-vette-motors-von-youngboy-never-broke-again-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-vette-motors-testo-youngboy-never-broke-again-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-vette-motors-de-youngboy-never-broke-again-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-vette-motors-de-youngboy-never-broke-again-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-vette-motors-de-youngboy-never-broke-again-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/vette-motors/1617170958?i=1617171238&uo=4"
+        },
+        {
+            "rank": 97,
+            "title": "You Make It Feel Like Christmas (feat. Blake Shelton)",
+            "artist": "Gwen Stefani",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-you-make-it-feel-like-christmas-feat-blake-shelton-lyrics-gwen-stefani.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-you-make-it-feel-like-christmas-feat-blake-shelton-lyrics-gwen-stefani.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-you-make-it-feel-like-christmas-feat-blake-shelton-von-gwen-stefani-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-you-make-it-feel-like-christmas-feat-blake-shelton-testo-gwen-stefani-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-you-make-it-feel-like-christmas-feat-blake-shelton-de-gwen-stefani-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-you-make-it-feel-like-christmas-feat-blake-shelton-de-gwen-stefani-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-you-make-it-feel-like-christmas-feat-blake-shelton-de-gwen-stefani-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/you-make-it-feel-like-christmas-feat-blake-shelton/1536494800?i=1536494812&uo=4"
+        },
+        {
+            "rank": 98,
+            "title": "How It Feels",
+            "artist": "Lil Baby",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-how-it-feels-lyrics-lil-baby.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-how-it-feels-lyrics-lil-baby.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-how-it-feels-von-lil-baby-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-how-it-feels-testo-lil-baby-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-how-it-feels-de-lil-baby-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-how-it-feels-de-lil-baby-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-how-it-feels-de-lil-baby-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/how-it-feels/1569712089?i=1569712108&uo=4"
+        },
+        {
+            "rank": 99,
+            "title": "E85",
+            "artist": "Don Toliver",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-e85-lyrics-don-toliver.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-e85-lyrics-don-toliver.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-e85-von-don-toliver-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-e85-testo-don-toliver-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-e85-de-don-toliver-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-e85-de-don-toliver-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-e85-de-don-toliver-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/e85/1871258329?i=1871258330&uo=4"
+        },
+        {
+            "rank": 100,
+            "title": "30 For 30 (with Kendrick Lamar)",
+            "artist": "SZA",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-30-for-30-with-kendrick-lamar-lyrics-sza.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-30-for-30-with-kendrick-lamar-lyrics-sza.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-30-for-30-with-kendrick-lamar-von-sza-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-30-for-30-with-kendrick-lamar-testo-sza-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-30-for-30-with-kendrick-lamar-de-sza-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-30-for-30-with-kendrick-lamar-de-sza-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-30-for-30-with-kendrick-lamar-de-sza-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/30-for-30-with-kendrick-lamar/1796270264?i=1796270267&uo=4"
+        }
+    ]
+}
