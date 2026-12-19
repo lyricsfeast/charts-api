@@ -1,0 +1,513 @@
+{
+    "title": "Trending lyrics",
+    "description": "The most read songs on LyricsFeast in the last 7 days, all languages.",
+    "updated": "2026-12-19T13:20:01Z",
+    "source": "LyricsFeast page views",
+    "attribution": "Please credit LyricsFeast (https://lyricsfeast.com/) with a link when you show this data.",
+    "docs": "https://lyricsfeast.com/charts-api.html",
+    "songs": [
+        {
+            "rank": 1,
+            "title": "Everything On Fire",
+            "artist": "Maia Toakley",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-everything-on-fire-lyrics-maia-toakley.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-everything-on-fire-lyrics-maia-toakley.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-everything-on-fire-von-maia-toakley-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-everything-on-fire-testo-maia-toakley-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-everything-on-fire-de-maia-toakley-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-everything-on-fire-de-maia-toakley-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-everything-on-fire-de-maia-toakley-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-everything-on-fire-песни-maia-toakley-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-everything-on-fire-piosenki-maia-toakley-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 2,
+            "title": "LA QUEMONA",
+            "artist": "Masterboy",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-la-quemona-lyrics-masterboy.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-la-quemona-lyrics-masterboy.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-la-quemona-von-masterboy-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-la-quemona-testo-masterboy-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-la-quemona-de-masterboy-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-la-quemona-de-masterboy-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-la-quemona-de-masterboy-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-la-quemona-песни-masterboy-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-la-quemona-piosenki-masterboy-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 3,
+            "title": "Cinderella",
+            "artist": "Mac Miller",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-cinderella-lyrics-mac-miller.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-cinderella-lyrics-mac-miller.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-cinderella-von-mac-miller-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-cinderella-testo-mac-miller-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-cinderella-de-mac-miller-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-cinderella-de-mac-miller-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-cinderella-de-mac-miller-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-cinderella-песни-mac-miller-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-cinderella-piosenki-mac-miller-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 4,
+            "title": "carita linda ;)",
+            "artist": "Alleh",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-carita-linda-lyrics-alleh.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-carita-linda-lyrics-alleh.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-carita-linda-von-alleh-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-carita-linda-testo-alleh-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-carita-linda-de-alleh-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-carita-linda-de-alleh-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-carita-linda-de-alleh-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-carita-linda-piosenki-alleh-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 5,
+            "title": "Or Nah (remix)",
+            "artist": "The Weeknd",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-or-nah-remix-lyrics-the-weeknd.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-or-nah-remix-lyrics-the-weeknd.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-or-nah-remix-von-the-weeknd-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-or-nah-remix-testo-the-weeknd-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-or-nah-remix-de-the-weeknd-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-or-nah-remix-de-the-weeknd-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-or-nah-remix-de-the-weeknd-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-or-nah-remix-песни-the-weeknd-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-or-nah-remix-piosenki-the-weeknd-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 6,
+            "title": "Deseandote",
+            "artist": "Frankie Ruiz",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-deseandote-lyrics-frankie-ruiz.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-deseandote-lyrics-frankie-ruiz.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-deseandote-von-frankie-ruiz-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-deseandote-testo-frankie-ruiz-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-deseandote-de-frankie-ruiz-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-deseandote-de-frankie-ruiz-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-deseandote-de-frankie-ruiz-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-deseandote-песни-frankie-ruiz-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-deseandote-piosenki-frankie-ruiz-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 7,
+            "title": "The Best Side Of Life",
+            "artist": "Sarah Connor",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-the-best-side-of-life-lyrics-sarah-connor.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-the-best-side-of-life-lyrics-sarah-connor.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-the-best-side-of-life-von-sarah-connor-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-the-best-side-of-life-testo-sarah-connor-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-the-best-side-of-life-de-sarah-connor-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-the-best-side-of-life-de-sarah-connor-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-the-best-side-of-life-de-sarah-connor-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-the-best-side-of-life-песни-sarah-connor-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-the-best-side-of-life-piosenki-sarah-connor-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 8,
+            "title": "Ghetto (Remix)",
+            "artist": "Akon",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-ghetto-remix-lyrics-akon.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-ghetto-remix-lyrics-akon.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-ghetto-remix-von-akon-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-ghetto-remix-testo-akon-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-ghetto-remix-de-akon-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-ghetto-remix-de-akon-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-ghetto-remix-de-akon-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-ghetto-remix-песни-akon-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-ghetto-remix-piosenki-akon-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 9,
+            "title": "You",
+            "artist": "Lloyd",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-you-lyrics-lloyd.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-you-lyrics-lloyd.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-you-von-lloyd-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-you-testo-lloyd-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-you-de-lloyd-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-you-de-lloyd-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-you-de-lloyd-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-you-песни-lloyd-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-you-piosenki-lloyd-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 10,
+            "title": "Oh! La, La L'amour!",
+            "artist": "Julio Iglesias",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-oh-la-la-l-amour-lyrics-julio-iglesias.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-oh-la-la-l-amour-lyrics-julio-iglesias.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-oh-la-la-l-amour-von-julio-iglesias-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-oh-la-la-l-amour-testo-julio-iglesias-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-oh-la-la-l-amour-de-julio-iglesias-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-oh-la-la-l-amour-de-julio-iglesias-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-oh-la-la-l-amour-de-julio-iglesias-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-oh-la-la-l-amour-песни-julio-iglesias-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-oh-la-la-l-amour-piosenki-julio-iglesias-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 11,
+            "title": "So This Is Christmas",
+            "artist": "John Lennon",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-so-this-is-christmas-lyrics-john-lennon.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-so-this-is-christmas-lyrics-john-lennon.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-so-this-is-christmas-von-john-lennon-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-so-this-is-christmas-testo-john-lennon-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-so-this-is-christmas-de-john-lennon-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-so-this-is-christmas-de-john-lennon-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-so-this-is-christmas-de-john-lennon-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-so-this-is-christmas-песни-john-lennon-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-so-this-is-christmas-piosenki-john-lennon-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 12,
+            "title": "Blood In Your Eyes (from GTAVI: The Album)",
+            "artist": "Tove Lo",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-blood-in-your-eyes-from-gtavi-the-album-lyrics-tove-lo.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-blood-in-your-eyes-from-gtavi-the-album-lyrics-tove-lo.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-blood-in-your-eyes-from-gtavi-the-album-von-tove-lo-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-blood-in-your-eyes-from-gtavi-the-album-testo-tove-lo-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-blood-in-your-eyes-from-gtavi-the-album-de-tove-lo-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-blood-in-your-eyes-from-gtavi-the-album-de-tove-lo-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-blood-in-your-eyes-from-gtavi-the-album-de-tove-lo-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-blood-in-your-eyes-from-gtavi-the-album-песни-tove-lo-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-blood-in-your-eyes-from-gtavi-the-album-piosenki-tove-lo-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 13,
+            "title": "Freek-A-Leek",
+            "artist": "JD",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-freek-a-leek-lyrics-jd.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-freek-a-leek-lyrics-jd.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-freek-a-leek-von-jd-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-freek-a-leek-testo-jd-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-freek-a-leek-de-jd-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-freek-a-leek-de-jd-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-freek-a-leek-de-jd-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-freek-a-leek-песни-jd-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-freek-a-leek-piosenki-jd-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 14,
+            "title": "All Caps",
+            "artist": "Madvillain",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-all-caps-lyrics-madvillain.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-all-caps-lyrics-madvillain.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-all-caps-von-madvillain-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-all-caps-testo-madvillain-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-all-caps-de-madvillain-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-all-caps-de-madvillain-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-all-caps-de-madvillain-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-all-caps-песни-madvillain-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-all-caps-piosenki-madvillain-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 15,
+            "title": "The Carpet Crawlers",
+            "artist": "Genesis",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-the-carpet-crawlers-lyrics-genesis.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-the-carpet-crawlers-lyrics-genesis.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-the-carpet-crawlers-von-genesis-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-the-carpet-crawlers-testo-genesis-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-the-carpet-crawlers-de-genesis-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-the-carpet-crawlers-de-genesis-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-the-carpet-crawlers-de-genesis-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-the-carpet-crawlers-песни-genesis-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-the-carpet-crawlers-piosenki-genesis-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 16,
+            "title": "Yakko's World",
+            "artist": "Animaniacs",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-yakko-s-world-lyrics-animaniacs.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-yakko-s-world-lyrics-animaniacs.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-yakko-s-world-von-animaniacs-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-yakko-s-world-testo-animaniacs-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-yakko-s-world-de-animaniacs-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-yakko-s-world-de-animaniacs-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-yakko-s-world-de-animaniacs-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-yakko-s-world-песни-animaniacs-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-yakko-s-world-piosenki-animaniacs-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 17,
+            "title": "The Hymn Of Acxiom",
+            "artist": "Vienna Teng",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-the-hymn-of-acxiom-lyrics-vienna-teng.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-the-hymn-of-acxiom-lyrics-vienna-teng.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-the-hymn-of-acxiom-von-vienna-teng-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-the-hymn-of-acxiom-testo-vienna-teng-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-the-hymn-of-acxiom-de-vienna-teng-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-the-hymn-of-acxiom-de-vienna-teng-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-the-hymn-of-acxiom-de-vienna-teng-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-the-hymn-of-acxiom-песни-vienna-teng-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-the-hymn-of-acxiom-piosenki-vienna-teng-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 18,
+            "title": "Carrasecare",
+            "artist": "Tazenda",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-carrasecare-lyrics-tazenda.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-carrasecare-lyrics-tazenda.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-carrasecare-von-tazenda-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-carrasecare-testo-tazenda-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-carrasecare-de-tazenda-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-carrasecare-de-tazenda-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-carrasecare-de-tazenda-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-carrasecare-песни-tazenda-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-carrasecare-piosenki-tazenda-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 19,
+            "title": "Ice Ice Baby",
+            "artist": "Vanilla Ice",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-ice-ice-baby-lyrics-vanilla-ice.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-ice-ice-baby-lyrics-vanilla-ice.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-ice-ice-baby-von-vanilla-ice-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-ice-ice-baby-testo-vanilla-ice-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-ice-ice-baby-de-vanilla-ice-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-ice-ice-baby-de-vanilla-ice-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-ice-ice-baby-de-vanilla-ice-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-ice-ice-baby-песни-vanilla-ice-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-ice-ice-baby-piosenki-vanilla-ice-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 20,
+            "title": "American Pie",
+            "artist": "Don McLean",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-american-pie-lyrics-don-mclean.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-american-pie-lyrics-don-mclean.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-american-pie-von-don-mclean-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-american-pie-testo-don-mclean-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-american-pie-de-don-mclean-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-american-pie-de-don-mclean-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-american-pie-de-don-mclean-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-american-pie-песни-don-mclean-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-american-pie-piosenki-don-mclean-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 21,
+            "title": "Turn Me On",
+            "artist": "Kevin Lyttle",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-turn-me-on-lyrics-kevin-lyttle.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-turn-me-on-lyrics-kevin-lyttle.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-turn-me-on-von-kevin-lyttle-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-turn-me-on-testo-kevin-lyttle-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-turn-me-on-de-kevin-lyttle-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-turn-me-on-de-kevin-lyttle-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-turn-me-on-de-kevin-lyttle-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-turn-me-on-песни-kevin-lyttle-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-turn-me-on-piosenki-kevin-lyttle-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 22,
+            "title": "Nuttin No Go So",
+            "artist": "Notch",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-nuttin-no-go-so-lyrics-notch.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-nuttin-no-go-so-lyrics-notch.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-nuttin-no-go-so-von-notch-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-nuttin-no-go-so-testo-notch-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-nuttin-no-go-so-de-notch-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-nuttin-no-go-so-de-notch-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-nuttin-no-go-so-de-notch-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-nuttin-no-go-so-песни-notch-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-nuttin-no-go-so-piosenki-notch-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 23,
+            "title": "Do For Love",
+            "artist": "2Pac",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-do-for-love-lyrics-2pac.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-do-for-love-lyrics-2pac.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-do-for-love-von-2pac-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-do-for-love-testo-2pac-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-do-for-love-de-2pac-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-do-for-love-de-2pac-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-do-for-love-de-2pac-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-do-for-love-песни-2pac-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-do-for-love-piosenki-2pac-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 24,
+            "title": "El Telefono",
+            "artist": "Wisin & Yandel",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-el-telefono-lyrics-wisin-yandel.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-el-telefono-lyrics-wisin-yandel.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-el-telefono-von-wisin-yandel-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-el-telefono-testo-wisin-yandel-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-el-telefono-de-wisin-yandel-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-el-telefono-de-wisin-yandel-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-el-telefono-de-wisin-yandel-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-el-telefono-песни-wisin-yandel-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-el-telefono-piosenki-wisin-yandel-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 25,
+            "title": "Déjà Vu",
+            "artist": "Eminem",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-déjà-vu-lyrics-eminem.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-déjà-vu-lyrics-eminem.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-déjà-vu-von-eminem-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-déjà-vu-testo-eminem-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-déjà-vu-de-eminem-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-déjà-vu-de-eminem-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-déjà-vu-de-eminem-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-déjà-vu-песни-eminem-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-déjà-vu-piosenki-eminem-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 26,
+            "title": "Hustlers Ambition",
+            "artist": "50 Cent",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-hustlers-ambition-lyrics-50-cent.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-hustlers-ambition-lyrics-50-cent.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-hustlers-ambition-von-50-cent-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-hustlers-ambition-testo-50-cent-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-hustlers-ambition-de-50-cent-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-hustlers-ambition-de-50-cent-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-hustlers-ambition-de-50-cent-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-hustlers-ambition-песни-50-cent-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-hustlers-ambition-piosenki-50-cent-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 27,
+            "title": "Missing (Todd Terry Remix)",
+            "artist": "Everything But The Girl",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-missing-todd-terry-remix-lyrics-everything-but-the-girl.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-missing-todd-terry-remix-lyrics-everything-but-the-girl.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-missing-todd-terry-remix-von-everything-but-the-girl-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-missing-todd-terry-remix-testo-everything-but-the-girl-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-missing-todd-terry-remix-de-everything-but-the-girl-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-missing-todd-terry-remix-de-everything-but-the-girl-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-missing-todd-terry-remix-de-everything-but-the-girl-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-missing-todd-terry-remix-песни-everything-but-the-girl-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-missing-todd-terry-remix-piosenki-everything-but-the-girl-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 28,
+            "title": "Storm In My Heart",
+            "artist": "Colin Hay",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-storm-in-my-heart-lyrics-colin-hay.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-storm-in-my-heart-lyrics-colin-hay.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-storm-in-my-heart-von-colin-hay-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-storm-in-my-heart-testo-colin-hay-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-storm-in-my-heart-de-colin-hay-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-storm-in-my-heart-de-colin-hay-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-storm-in-my-heart-de-colin-hay-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-storm-in-my-heart-песни-colin-hay-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-storm-in-my-heart-piosenki-colin-hay-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 29,
+            "title": "Music All Over Her Body",
+            "artist": "Finn Askew",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-music-all-over-her-body-lyrics-finn-askew.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-music-all-over-her-body-lyrics-finn-askew.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-music-all-over-her-body-piosenki-finn-askew-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 30,
+            "title": "Trust The Process",
+            "artist": "Threshold",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-trust-the-process-lyrics-threshold.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-trust-the-process-lyrics-threshold.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-trust-the-process-von-threshold-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-trust-the-process-testo-threshold-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-trust-the-process-de-threshold-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-trust-the-process-de-threshold-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-trust-the-process-de-threshold-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-trust-the-process-песни-threshold-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-trust-the-process-piosenki-threshold-tekst-po-polsku.html"
+            }
+        }
+    ]
+}
