@@ -1,0 +1,518 @@
+{
+    "title": "Trending lyrics",
+    "description": "The most read songs on LyricsFeast in the last 7 days, all languages.",
+    "updated": "2026-12-26T20:20:01Z",
+    "source": "LyricsFeast page views",
+    "attribution": "Please credit LyricsFeast (https://lyricsfeast.com/) with a link when you show this data.",
+    "docs": "https://lyricsfeast.com/charts-api.html",
+    "songs": [
+        {
+            "rank": 1,
+            "title": "Everything On Fire",
+            "artist": "Maia Toakley",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-everything-on-fire-lyrics-maia-toakley.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-everything-on-fire-lyrics-maia-toakley.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-everything-on-fire-von-maia-toakley-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-everything-on-fire-testo-maia-toakley-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-everything-on-fire-de-maia-toakley-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-everything-on-fire-de-maia-toakley-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-everything-on-fire-de-maia-toakley-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-everything-on-fire-песни-maia-toakley-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-everything-on-fire-piosenki-maia-toakley-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 2,
+            "title": "LA QUEMONA",
+            "artist": "Masterboy",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-la-quemona-lyrics-masterboy.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-la-quemona-lyrics-masterboy.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-la-quemona-von-masterboy-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-la-quemona-testo-masterboy-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-la-quemona-de-masterboy-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-la-quemona-de-masterboy-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-la-quemona-de-masterboy-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-la-quemona-песни-masterboy-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-la-quemona-piosenki-masterboy-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 3,
+            "title": "Cinderella",
+            "artist": "Mac Miller",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-cinderella-lyrics-mac-miller.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-cinderella-lyrics-mac-miller.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-cinderella-von-mac-miller-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-cinderella-testo-mac-miller-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-cinderella-de-mac-miller-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-cinderella-de-mac-miller-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-cinderella-de-mac-miller-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-cinderella-песни-mac-miller-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-cinderella-piosenki-mac-miller-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 4,
+            "title": "The Best Side Of Life",
+            "artist": "Sarah Connor",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-the-best-side-of-life-lyrics-sarah-connor.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-the-best-side-of-life-lyrics-sarah-connor.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-the-best-side-of-life-von-sarah-connor-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-the-best-side-of-life-testo-sarah-connor-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-the-best-side-of-life-de-sarah-connor-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-the-best-side-of-life-de-sarah-connor-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-the-best-side-of-life-de-sarah-connor-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-the-best-side-of-life-песни-sarah-connor-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-the-best-side-of-life-piosenki-sarah-connor-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 5,
+            "title": "So This Is Christmas",
+            "artist": "John Lennon",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-so-this-is-christmas-lyrics-john-lennon.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-so-this-is-christmas-lyrics-john-lennon.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-so-this-is-christmas-von-john-lennon-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-so-this-is-christmas-testo-john-lennon-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-so-this-is-christmas-de-john-lennon-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-so-this-is-christmas-de-john-lennon-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-so-this-is-christmas-de-john-lennon-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-so-this-is-christmas-песни-john-lennon-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-so-this-is-christmas-piosenki-john-lennon-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 6,
+            "title": "You",
+            "artist": "Lloyd",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-you-lyrics-lloyd.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-you-lyrics-lloyd.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-you-von-lloyd-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-you-testo-lloyd-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-you-de-lloyd-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-you-de-lloyd-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-you-de-lloyd-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-you-песни-lloyd-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-you-piosenki-lloyd-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 7,
+            "title": "carita linda ;)",
+            "artist": "Alleh",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-carita-linda-lyrics-alleh.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-carita-linda-lyrics-alleh.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-carita-linda-von-alleh-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-carita-linda-testo-alleh-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-carita-linda-de-alleh-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-carita-linda-de-alleh-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-carita-linda-de-alleh-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-carita-linda-piosenki-alleh-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 8,
+            "title": "Oh! La, La L'amour!",
+            "artist": "Julio Iglesias",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-oh-la-la-l-amour-lyrics-julio-iglesias.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-oh-la-la-l-amour-lyrics-julio-iglesias.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-oh-la-la-l-amour-von-julio-iglesias-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-oh-la-la-l-amour-testo-julio-iglesias-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-oh-la-la-l-amour-de-julio-iglesias-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-oh-la-la-l-amour-de-julio-iglesias-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-oh-la-la-l-amour-de-julio-iglesias-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-oh-la-la-l-amour-песни-julio-iglesias-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-oh-la-la-l-amour-piosenki-julio-iglesias-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 9,
+            "title": "Freek-A-Leek",
+            "artist": "JD",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-freek-a-leek-lyrics-jd.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-freek-a-leek-lyrics-jd.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-freek-a-leek-von-jd-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-freek-a-leek-testo-jd-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-freek-a-leek-de-jd-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-freek-a-leek-de-jd-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-freek-a-leek-de-jd-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-freek-a-leek-песни-jd-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-freek-a-leek-piosenki-jd-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 10,
+            "title": "Turn Me On",
+            "artist": "Kevin Lyttle",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-turn-me-on-lyrics-kevin-lyttle.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-turn-me-on-lyrics-kevin-lyttle.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-turn-me-on-von-kevin-lyttle-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-turn-me-on-testo-kevin-lyttle-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-turn-me-on-de-kevin-lyttle-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-turn-me-on-de-kevin-lyttle-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-turn-me-on-de-kevin-lyttle-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-turn-me-on-песни-kevin-lyttle-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-turn-me-on-piosenki-kevin-lyttle-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 11,
+            "title": "Freak-A-Leak",
+            "artist": "Petey Pablo",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-freak-a-leak-lyrics-petey-pablo.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-freak-a-leak-lyrics-petey-pablo.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-freak-a-leak-von-petey-pablo-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-freak-a-leak-testo-petey-pablo-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-freak-a-leak-de-petey-pablo-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-freak-a-leak-de-petey-pablo-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-freak-a-leak-de-petey-pablo-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-freak-a-leak-песни-petey-pablo-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-freak-a-leak-piosenki-petey-pablo-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 12,
+            "title": "Cavatina - L'ho Perduta",
+            "artist": "Wolfgang Amadeus Mozart",
+            "original_language": "it",
+            "lyrics_url": "https://lyricsfeast.com/song-cavatina-l-ho-perduta-lyrics-wolfgang-amadeus-mozart.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-cavatina-l-ho-perduta-lyrics-wolfgang-amadeus-mozart.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-cavatina-l-ho-perduta-von-wolfgang-amadeus-mozart-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-cavatina-l-ho-perduta-testo-wolfgang-amadeus-mozart-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-cavatina-l-ho-perduta-de-wolfgang-amadeus-mozart-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-cavatina-l-ho-perduta-de-wolfgang-amadeus-mozart-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-cavatina-l-ho-perduta-de-wolfgang-amadeus-mozart-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-cavatina-l-ho-perduta-песни-wolfgang-amadeus-mozart-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-cavatina-l-ho-perduta-piosenki-wolfgang-amadeus-mozart-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 13,
+            "title": "Soul Cake",
+            "artist": "Sting",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-soul-cake-lyrics-sting.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-soul-cake-lyrics-sting.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-soul-cake-von-sting-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-soul-cake-testo-sting-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-soul-cake-de-sting-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-soul-cake-de-sting-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-soul-cake-de-sting-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-soul-cake-песни-sting-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-soul-cake-piosenki-sting-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 14,
+            "title": "Rings Around The Moon",
+            "artist": "Bee Gees",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-rings-around-the-moon-lyrics-bee-gees.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-rings-around-the-moon-lyrics-bee-gees.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-rings-around-the-moon-von-bee-gees-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-rings-around-the-moon-testo-bee-gees-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-rings-around-the-moon-de-bee-gees-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-rings-around-the-moon-de-bee-gees-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-rings-around-the-moon-de-bee-gees-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-rings-around-the-moon-песни-bee-gees-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-rings-around-the-moon-piosenki-bee-gees-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 15,
+            "title": "Storm In My Heart",
+            "artist": "Colin Hay",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-storm-in-my-heart-lyrics-colin-hay.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-storm-in-my-heart-lyrics-colin-hay.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-storm-in-my-heart-von-colin-hay-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-storm-in-my-heart-testo-colin-hay-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-storm-in-my-heart-de-colin-hay-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-storm-in-my-heart-de-colin-hay-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-storm-in-my-heart-de-colin-hay-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-storm-in-my-heart-песни-colin-hay-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-storm-in-my-heart-piosenki-colin-hay-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 16,
+            "title": "Christmas Vacation",
+            "artist": "Mavis Staples",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-christmas-vacation-lyrics-mavis-staples.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-christmas-vacation-lyrics-mavis-staples.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-christmas-vacation-von-mavis-staples-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-christmas-vacation-testo-mavis-staples-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-christmas-vacation-de-mavis-staples-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-christmas-vacation-de-mavis-staples-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-christmas-vacation-de-mavis-staples-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-christmas-vacation-песни-mavis-staples-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-christmas-vacation-piosenki-mavis-staples-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 17,
+            "title": "Last Christmas",
+            "artist": "Wham!",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-last-christmas-lyrics-wham.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-last-christmas-lyrics-wham.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-last-christmas-von-wham-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-last-christmas-testo-wham-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-last-christmas-de-wham-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-last-christmas-de-wham-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-last-christmas-de-wham-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-last-christmas-песни-wham-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-last-christmas-piosenki-wham-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 18,
+            "title": "The Light Will Stay On",
+            "artist": "The Walkabouts",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-the-light-will-stay-on-lyrics-the-walkabouts.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-the-light-will-stay-on-lyrics-the-walkabouts.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-the-light-will-stay-on-von-the-walkabouts-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-the-light-will-stay-on-testo-the-walkabouts-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-the-light-will-stay-on-de-the-walkabouts-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-the-light-will-stay-on-de-the-walkabouts-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-the-light-will-stay-on-de-the-walkabouts-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-the-light-will-stay-on-песни-the-walkabouts-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-the-light-will-stay-on-piosenki-the-walkabouts-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 19,
+            "title": "Maché Bécif",
+            "artist": "Dub Incorporation",
+            "original_language": "fr",
+            "lyrics_url": "https://lyricsfeast.com/song-maché-bécif-lyrics-dub-incorporation.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-maché-bécif-lyrics-dub-incorporation.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-maché-bécif-von-dub-incorporation-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-maché-bécif-testo-dub-incorporation-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-maché-bécif-de-dub-incorporation-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-maché-bécif-de-dub-incorporation-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-maché-bécif-de-dub-incorporation-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-maché-bécif-песни-dub-incorporation-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-maché-bécif-piosenki-dub-incorporation-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 20,
+            "title": "Ave Maria",
+            "artist": "Charles Gounod",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-ave-maria-lyrics-charles-gounod.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-ave-maria-lyrics-charles-gounod.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-ave-maria-von-charles-gounod-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-ave-maria-testo-charles-gounod-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-ave-maria-de-charles-gounod-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-ave-maria-de-charles-gounod-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-ave-maria-de-charles-gounod-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-ave-maria-песни-charles-gounod-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-ave-maria-piosenki-charles-gounod-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 21,
+            "title": "Mistletoe And Holly",
+            "artist": "Frank Sinatra",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-mistletoe-and-holly-lyrics-frank-sinatra.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-mistletoe-and-holly-lyrics-frank-sinatra.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-mistletoe-and-holly-von-frank-sinatra-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-mistletoe-and-holly-testo-frank-sinatra-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-mistletoe-and-holly-de-frank-sinatra-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-mistletoe-and-holly-de-frank-sinatra-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-mistletoe-and-holly-de-frank-sinatra-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-mistletoe-and-holly-песни-frank-sinatra-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-mistletoe-and-holly-piosenki-frank-sinatra-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 22,
+            "title": "Hustlers Ambition",
+            "artist": "50 Cent",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-hustlers-ambition-lyrics-50-cent.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-hustlers-ambition-lyrics-50-cent.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-hustlers-ambition-von-50-cent-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-hustlers-ambition-testo-50-cent-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-hustlers-ambition-de-50-cent-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-hustlers-ambition-de-50-cent-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-hustlers-ambition-de-50-cent-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-hustlers-ambition-песни-50-cent-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-hustlers-ambition-piosenki-50-cent-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 23,
+            "title": "Gran Torino",
+            "artist": "Jamie Cullum",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-gran-torino-lyrics-jamie-cullum.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-gran-torino-lyrics-jamie-cullum.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-gran-torino-von-jamie-cullum-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-gran-torino-testo-jamie-cullum-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-gran-torino-de-jamie-cullum-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-gran-torino-de-jamie-cullum-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-gran-torino-de-jamie-cullum-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-gran-torino-песни-jamie-cullum-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-gran-torino-piosenki-jamie-cullum-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 24,
+            "title": "El Telefono",
+            "artist": "Wisin & Yandel",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-el-telefono-lyrics-wisin-yandel.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-el-telefono-lyrics-wisin-yandel.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-el-telefono-von-wisin-yandel-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-el-telefono-testo-wisin-yandel-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-el-telefono-de-wisin-yandel-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-el-telefono-de-wisin-yandel-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-el-telefono-de-wisin-yandel-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-el-telefono-песни-wisin-yandel-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-el-telefono-piosenki-wisin-yandel-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 25,
+            "title": "Merry Muthafuckin Xmas",
+            "artist": "Eazy-E",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-merry-muthafuckin-xmas-lyrics-eazy-e.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-merry-muthafuckin-xmas-lyrics-eazy-e.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-merry-muthafuckin-xmas-von-eazy-e-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-merry-muthafuckin-xmas-testo-eazy-e-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-merry-muthafuckin-xmas-de-eazy-e-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-merry-muthafuckin-xmas-de-eazy-e-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-merry-muthafuckin-xmas-de-eazy-e-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-merry-muthafuckin-xmas-песни-eazy-e-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-merry-muthafuckin-xmas-piosenki-eazy-e-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 26,
+            "title": "Resenha dos Amigos 2.0 ( Especial ) [feat. Ana Liz, Sofia Reis, Davi Motta & Camila Miranda]",
+            "artist": "DG e Batidão Stronda",
+            "original_language": "pt",
+            "lyrics_url": "https://lyricsfeast.com/song-resenha-dos-amigos-2-0-especial-feat-ana-liz-sofia-reis-davi-motta-camila-miranda-lyrics-dg-e-batidao-stronda.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-resenha-dos-amigos-2-0-especial-feat-ana-liz-sofia-reis-davi-motta-camila-miranda-lyrics-dg-e-batidao-stronda.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-resenha-dos-amigos-2-0-especial-feat-ana-liz-sofia-reis-davi-motta-camila-miranda-von-dg-e-batidao-stronda-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-resenha-dos-amigos-2-0-especial-feat-ana-liz-sofia-reis-davi-motta-camila-miranda-testo-dg-e-batidao-stronda-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-resenha-dos-amigos-2-0-especial-feat-ana-liz-sofia-reis-davi-motta-camila-miranda-de-dg-e-batidao-stronda-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-resenha-dos-amigos-2-0-especial-feat-ana-liz-sofia-reis-davi-motta-camila-miranda-de-dg-e-batidao-stronda-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-resenha-dos-amigos-2-0-especial-feat-ana-liz-sofia-reis-davi-motta-camila-miranda-de-dg-e-batidao-stronda-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-resenha-dos-amigos-2-0-especial-feat-ana-liz-sofia-reis-davi-motta-camila-miranda-piosenki-dg-e-batidao-stronda-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 27,
+            "title": "Xmas Has Been X'ed",
+            "artist": "NOFX",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-xmas-has-been-x-ed-lyrics-nofx.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-xmas-has-been-x-ed-lyrics-nofx.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-xmas-has-been-x-ed-von-nofx-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-xmas-has-been-x-ed-testo-nofx-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-xmas-has-been-x-ed-de-nofx-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-xmas-has-been-x-ed-de-nofx-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-xmas-has-been-x-ed-de-nofx-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-xmas-has-been-x-ed-песни-nofx-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-xmas-has-been-x-ed-piosenki-nofx-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 28,
+            "title": "Snowing",
+            "artist": "Sonya Kitchell",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-snowing-lyrics-sonya-kitchell.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-snowing-lyrics-sonya-kitchell.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-snowing-von-sonya-kitchell-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-snowing-testo-sonya-kitchell-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-snowing-de-sonya-kitchell-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-snowing-de-sonya-kitchell-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-snowing-de-sonya-kitchell-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-snowing-песни-sonya-kitchell-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-snowing-piosenki-sonya-kitchell-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 29,
+            "title": "Creep",
+            "artist": "TLC",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-creep-lyrics-tlc.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-creep-lyrics-tlc.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-creep-von-tlc-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-creep-testo-tlc-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-creep-de-tlc-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-creep-de-tlc-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-creep-de-tlc-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-creep-песни-tlc-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-creep-piosenki-tlc-tekst-po-polsku.html"
+            }
+        },
+        {
+            "rank": 30,
+            "title": "Less Than Electric",
+            "artist": "Maia Toakley",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-less-than-electric-lyrics-maia-toakley.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-less-than-electric-lyrics-maia-toakley.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-less-than-electric-von-maia-toakley-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-less-than-electric-testo-maia-toakley-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-less-than-electric-de-maia-toakley-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-less-than-electric-de-maia-toakley-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-less-than-electric-de-maia-toakley-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-less-than-electric-песни-maia-toakley-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-less-than-electric-piosenki-maia-toakley-tekst-po-polsku.html"
+            }
+        }
+    ]
+}

@@ -1,0 +1,1778 @@
+{
+    "title": "Apple Music most played: Mexico",
+    "description": "Apple Music's most played songs in Mexico on 2026-12-26, with each song's lyrics and translations on LyricsFeast.",
+    "updated": "2026-12-26T20:20:01Z",
+    "source": "Apple Music (chart positions and apple_music_url) and LyricsFeast (lyrics links)",
+    "attribution": "Please credit LyricsFeast (https://lyricsfeast.com/) with a link when you show this data.",
+    "docs": "https://lyricsfeast.com/charts-api.html",
+    "country": "mx",
+    "chart_date": "2026-12-26",
+    "apple_notice": "Chart data from Apple Music. Link to Apple Music with apple_music_url when you show it.",
+    "songs": [
+        {
+            "rank": 1,
+            "title": "ATRAVESAO",
+            "artist": "Rey Quinto",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-atravesao-lyrics-rey-quinto.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-atravesao-lyrics-rey-quinto.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-atravesao-von-rey-quinto-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-atravesao-testo-rey-quinto-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-atravesao-de-rey-quinto-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-atravesao-de-rey-quinto-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-atravesao-de-rey-quinto-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-atravesao-piosenki-rey-quinto-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/mx/album/atravesao/6830348828?i=6830348841&uo=4"
+        },
+        {
+            "rank": 2,
+            "title": "Es de Tejas",
+            "artist": "Fuerza Regida",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-es-de-tejas-lyrics-fuerza-regida.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-es-de-tejas-lyrics-fuerza-regida.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-es-de-tejas-von-fuerza-regida-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-es-de-tejas-testo-fuerza-regida-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-es-de-tejas-de-fuerza-regida-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-es-de-tejas-de-fuerza-regida-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-es-de-tejas-de-fuerza-regida-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-es-de-tejas-piosenki-fuerza-regida-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/mx/album/es-de-tejas/6847755966?i=6847756123&uo=4"
+        },
+        {
+            "rank": 3,
+            "title": "DMX (Olivia La Flaka 2)",
+            "artist": "Natanael Cano",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-dmx-olivia-la-flaka-2-lyrics-natanael-cano.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-dmx-olivia-la-flaka-2-lyrics-natanael-cano.html",
+                "es": "https://es.lyricsfeast.com/letra-dmx-olivia-la-flaka-2-de-natanael-cano-en-espanol.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/mx/album/dmx-olivia-la-flaka-2/6847368486?i=6847368488&uo=4"
+        },
+        {
+            "rank": 4,
+            "title": "Santa Claus Llegó A La Ciudad",
+            "artist": "Luis Miguel",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-santa-claus-llegó-a-la-ciudad-lyrics-luis-miguel.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-santa-claus-llegó-a-la-ciudad-lyrics-luis-miguel.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-santa-claus-llegó-a-la-ciudad-von-luis-miguel-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-santa-claus-llegó-a-la-ciudad-testo-luis-miguel-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-santa-claus-llegó-a-la-ciudad-de-luis-miguel-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-santa-claus-llegó-a-la-ciudad-de-luis-miguel-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-santa-claus-llegó-a-la-ciudad-de-luis-miguel-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-santa-claus-llegó-a-la-ciudad-песни-luis-miguel-текст-русский.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/santa-claus-lleg%C3%B3-a-la-ciudad/203907978?i=203908006&uo=4"
+        },
+        {
+            "rank": 5,
+            "title": "Olimpo",
+            "artist": "Neton Vega",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-olimpo-lyrics-neton-vega.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-olimpo-lyrics-neton-vega.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-olimpo-von-neton-vega-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-olimpo-testo-neton-vega-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-olimpo-de-neton-vega-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-olimpo-de-neton-vega-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-olimpo-de-neton-vega-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-olimpo-piosenki-neton-vega-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/mx/album/olimpo/6825004152?i=6825004153&uo=4"
+        },
+        {
+            "rank": 6,
+            "title": "Suzuki",
+            "artist": "Fuerza Regida",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-suzuki-lyrics-fuerza-regida.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-suzuki-lyrics-fuerza-regida.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-suzuki-von-fuerza-regida-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-suzuki-testo-fuerza-regida-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-suzuki-de-fuerza-regida-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-suzuki-de-fuerza-regida-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-suzuki-de-fuerza-regida-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-suzuki-piosenki-fuerza-regida-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/de/album/suzuki/6812476961?i=6812477298&uo=4"
+        },
+        {
+            "rank": 7,
+            "title": "Last Christmas (Single Version)",
+            "artist": "Wham!",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-last-christmas-single-version-lyrics-wham.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-last-christmas-single-version-lyrics-wham.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-last-christmas-single-version-von-wham-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-last-christmas-single-version-testo-wham-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-last-christmas-single-version-de-wham-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-last-christmas-single-version-de-wham-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-last-christmas-single-version-de-wham-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-last-christmas-single-version-piosenki-wham-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/last-christmas-single-version/202117886?i=202117984&uo=4"
+        },
+        {
+            "rank": 8,
+            "title": "La Noche Perfecta",
+            "artist": "Fuerza Regida",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-la-noche-perfecta-lyrics-fuerza-regida.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-la-noche-perfecta-lyrics-fuerza-regida.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-la-noche-perfecta-von-fuerza-regida-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-la-noche-perfecta-testo-fuerza-regida-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-la-noche-perfecta-de-fuerza-regida-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-la-noche-perfecta-de-fuerza-regida-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-la-noche-perfecta-de-fuerza-regida-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-la-noche-perfecta-piosenki-fuerza-regida-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/mx/album/la-noche-perfecta/6847755966?i=6847756142&uo=4"
+        },
+        {
+            "rank": 9,
+            "title": "All I Want For Christmas Is You",
+            "artist": "Mariah Carey",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-all-i-want-for-christmas-is-you-lyrics-mariah-carey.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-all-i-want-for-christmas-is-you-lyrics-mariah-carey.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-all-i-want-for-christmas-is-you-von-mariah-carey-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-all-i-want-for-christmas-is-you-testo-mariah-carey-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-all-i-want-for-christmas-is-you-de-mariah-carey-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-all-i-want-for-christmas-is-you-de-mariah-carey-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-all-i-want-for-christmas-is-you-de-mariah-carey-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-all-i-want-for-christmas-is-you-песни-mariah-carey-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-all-i-want-for-christmas-is-you-piosenki-mariah-carey-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/all-i-want-for-christmas-is-you/585972750?i=585972803&uo=4"
+        },
+        {
+            "rank": 10,
+            "title": "EXCESOS",
+            "artist": "Fuerza Regida",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-excesos-lyrics-fuerza-regida.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-excesos-lyrics-fuerza-regida.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-excesos-von-fuerza-regida-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-excesos-testo-fuerza-regida-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-excesos-de-fuerza-regida-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-excesos-de-fuerza-regida-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-excesos-de-fuerza-regida-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-excesos-piosenki-fuerza-regida-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/mx/album/excesos/1712362875?i=1712363845&uo=4"
+        },
+        {
+            "rank": 11,
+            "title": "Marlboro Rojo",
+            "artist": "Fuerza Regida",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-marlboro-rojo-lyrics-fuerza-regida.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-marlboro-rojo-lyrics-fuerza-regida.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-marlboro-rojo-von-fuerza-regida-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-marlboro-rojo-testo-fuerza-regida-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-marlboro-rojo-de-fuerza-regida-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-marlboro-rojo-de-fuerza-regida-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-marlboro-rojo-de-fuerza-regida-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-marlboro-rojo-piosenki-fuerza-regida-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/marlboro-rojo/1804142476?i=1804142886&uo=4"
+        },
+        {
+            "rank": 12,
+            "title": "TU SANCHO",
+            "artist": "Fuerza Regida",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-tu-sancho-lyrics-fuerza-regida.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-tu-sancho-lyrics-fuerza-regida.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-tu-sancho-von-fuerza-regida-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-tu-sancho-testo-fuerza-regida-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-tu-sancho-de-fuerza-regida-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-tu-sancho-de-fuerza-regida-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-tu-sancho-de-fuerza-regida-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-tu-sancho-piosenki-fuerza-regida-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/tu-sancho/1804142476?i=1804142885&uo=4"
+        },
+        {
+            "rank": 13,
+            "title": "BbY WOW",
+            "artist": "KAROL G",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-bby-wow-lyrics-karol-g.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-bby-wow-lyrics-karol-g.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-bby-wow-von-karol-g-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-bby-wow-testo-karol-g-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-bby-wow-de-karol-g-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-bby-wow-de-karol-g-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-bby-wow-de-karol-g-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-bby-wow-песни-karol-g-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-bby-wow-piosenki-karol-g-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/bby-wow/6796864741?i=6796864754&uo=4"
+        },
+        {
+            "rank": 14,
+            "title": "gervonta",
+            "artist": "Peso Pluma",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-gervonta-lyrics-peso-pluma.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-gervonta-lyrics-peso-pluma.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-gervonta-von-peso-pluma-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-gervonta-testo-peso-pluma-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-gervonta-de-peso-pluma-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-gervonta-de-peso-pluma-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-gervonta-de-peso-pluma-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-gervonta-piosenki-peso-pluma-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/mx/album/gervonta/1783250949?i=1783250950&uo=4"
+        },
+        {
+            "rank": 15,
+            "title": "King of Watches",
+            "artist": "Omar Camacho",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-king-of-watches-lyrics-omar-camacho.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-king-of-watches-lyrics-omar-camacho.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-king-of-watches-von-omar-camacho-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-king-of-watches-testo-omar-camacho-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-king-of-watches-de-omar-camacho-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-king-of-watches-de-omar-camacho-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-king-of-watches-de-omar-camacho-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-king-of-watches-piosenki-omar-camacho-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/mx/album/king-of-watches/6770709820?i=6770710132&uo=4"
+        },
+        {
+            "rank": 16,
+            "title": "Vuelve",
+            "artist": "Anuel AA",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-vuelve-lyrics-anuel-aa.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-vuelve-lyrics-anuel-aa.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-vuelve-von-anuel-aa-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-vuelve-testo-anuel-aa-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-vuelve-de-anuel-aa-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-vuelve-de-anuel-aa-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-vuelve-de-anuel-aa-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-vuelve-piosenki-anuel-aa-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/es/album/vuelve/6818353344?i=6818353346&uo=4"
+        },
+        {
+            "rank": 17,
+            "title": "ANSIEDAD",
+            "artist": "Fuerza Regida",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-ansiedad-lyrics-fuerza-regida.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-ansiedad-lyrics-fuerza-regida.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-ansiedad-von-fuerza-regida-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-ansiedad-testo-fuerza-regida-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-ansiedad-de-fuerza-regida-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-ansiedad-de-fuerza-regida-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-ansiedad-de-fuerza-regida-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-ansiedad-piosenki-fuerza-regida-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/ansiedad/1804142476?i=1804142884&uo=4"
+        },
+        {
+            "rank": 18,
+            "title": "Feliz Navidad",
+            "artist": "José Feliciano",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-feliz-navidad-lyrics-josé-feliciano.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-feliz-navidad-lyrics-josé-feliciano.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-feliz-navidad-von-josé-feliciano-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-feliz-navidad-testo-josé-feliciano-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-feliz-navidad-de-josé-feliciano-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-feliz-navidad-de-josé-feliciano-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-feliz-navidad-de-josé-feliciano-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-feliz-navidad-piosenki-josé-feliciano-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/feliz-navidad/255615877?i=255615879&uo=4"
+        },
+        {
+            "rank": 19,
+            "title": "HOLLYWOOD",
+            "artist": "Peso Pluma",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-hollywood-lyrics-peso-pluma.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-hollywood-lyrics-peso-pluma.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-hollywood-von-peso-pluma-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-hollywood-testo-peso-pluma-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-hollywood-de-peso-pluma-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-hollywood-de-peso-pluma-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-hollywood-de-peso-pluma-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-hollywood-piosenki-peso-pluma-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/mx/album/hollywood/1748015447?i=1748016028&uo=4"
+        },
+        {
+            "rank": 20,
+            "title": "Niña Mafia",
+            "artist": "Victor Mendivil",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-nina-mafia-lyrics-victor-mendivil.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-nina-mafia-lyrics-victor-mendivil.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-nina-mafia-von-victor-mendivil-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-nina-mafia-testo-victor-mendivil-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-nina-mafia-de-victor-mendivil-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-nina-mafia-de-victor-mendivil-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-nina-mafia-de-victor-mendivil-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-nina-mafia-piosenki-victor-mendivil-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/ni%C3%B1a-mafia/6818554554?i=6818554564&uo=4"
+        },
+        {
+            "rank": 21,
+            "title": "NEL",
+            "artist": "Fuerza Regida",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-nel-lyrics-fuerza-regida.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-nel-lyrics-fuerza-regida.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-nel-von-fuerza-regida-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-nel-testo-fuerza-regida-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-nel-de-fuerza-regida-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-nel-de-fuerza-regida-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-nel-de-fuerza-regida-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-nel-piosenki-fuerza-regida-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/mx/album/nel/1759045282?i=1759045296&uo=4"
+        },
+        {
+            "rank": 22,
+            "title": "Yonaguni",
+            "artist": "Bad Bunny",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-yonaguni-lyrics-bad-bunny.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-yonaguni-lyrics-bad-bunny.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-yonaguni-von-bad-bunny-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-yonaguni-testo-bad-bunny-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-yonaguni-de-bad-bunny-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-yonaguni-de-bad-bunny-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-yonaguni-de-bad-bunny-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-yonaguni-песни-bad-bunny-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-yonaguni-piosenki-bad-bunny-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/yonaguni/1570323047?i=1570323056&uo=4"
+        },
+        {
+            "rank": 23,
+            "title": "OLIVIA LA FLAKA",
+            "artist": "Natanael Cano",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-olivia-la-flaka-lyrics-natanael-cano.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-olivia-la-flaka-lyrics-natanael-cano.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-olivia-la-flaka-von-natanael-cano-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-olivia-la-flaka-testo-natanael-cano-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-olivia-la-flaka-de-natanael-cano-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-olivia-la-flaka-de-natanael-cano-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-olivia-la-flaka-de-natanael-cano-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-olivia-la-flaka-piosenki-natanael-cano-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/mx/album/olivia-la-flaka/6814967310?i=6814967656&uo=4"
+        },
+        {
+            "rank": 24,
+            "title": "Por Esos Ojos",
+            "artist": "Fuerza Regida",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-por-esos-ojos-lyrics-fuerza-regida.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-por-esos-ojos-lyrics-fuerza-regida.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-por-esos-ojos-von-fuerza-regida-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-por-esos-ojos-testo-fuerza-regida-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-por-esos-ojos-de-fuerza-regida-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-por-esos-ojos-de-fuerza-regida-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-por-esos-ojos-de-fuerza-regida-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-por-esos-ojos-piosenki-fuerza-regida-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/mx/album/por-esos-ojos/1811903274?i=1811903397&uo=4"
+        },
+        {
+            "rank": 25,
+            "title": "ME JALO",
+            "artist": "Fuerza Regida",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-me-jalo-lyrics-fuerza-regida.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-me-jalo-lyrics-fuerza-regida.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-me-jalo-von-fuerza-regida-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-me-jalo-testo-fuerza-regida-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-me-jalo-de-fuerza-regida-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-me-jalo-de-fuerza-regida-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-me-jalo-de-fuerza-regida-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-me-jalo-piosenki-fuerza-regida-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/mx/album/me-jalo/1786262009?i=1786262012&uo=4"
+        },
+        {
+            "rank": 26,
+            "title": "Más Altas Que Bajadas",
+            "artist": "Natanael Cano",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-mas-altas-que-bajadas-lyrics-natanael-cano.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-mas-altas-que-bajadas-lyrics-natanael-cano.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-mas-altas-que-bajadas-von-natanael-cano-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-mas-altas-que-bajadas-testo-natanael-cano-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-mas-altas-que-bajadas-de-natanael-cano-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-mas-altas-que-bajadas-de-natanael-cano-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-mas-altas-que-bajadas-de-natanael-cano-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-mas-altas-que-bajadas-piosenki-natanael-cano-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/mx/album/m%C3%A1s-altas-que-bajadas/1694995448?i=1694995919&uo=4"
+        },
+        {
+            "rank": 27,
+            "title": "Ven A Cantar",
+            "artist": "Yuri",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-ven-a-cantar-lyrics-yuri.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-ven-a-cantar-lyrics-yuri.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-ven-a-cantar-von-yuri-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-ven-a-cantar-testo-yuri-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-ven-a-cantar-de-yuri-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-ven-a-cantar-de-yuri-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-ven-a-cantar-de-yuri-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/mx/album/ven-a-cantar/1540485651?i=1540485655&uo=4"
+        },
+        {
+            "rank": 28,
+            "title": "PIÉNSALO",
+            "artist": "Junior H",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-piensalo-lyrics-junior-h.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-piensalo-lyrics-junior-h.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-piensalo-von-junior-h-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-piensalo-testo-junior-h-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-piensalo-de-junior-h-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-piensalo-de-junior-h-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-piensalo-de-junior-h-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-piensalo-piosenki-junior-h-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/pi%C3%A9nsalo/1709355600?i=1709356909&uo=4"
+        },
+        {
+            "rank": 29,
+            "title": "INCREIBLE (feat. Tito Double P)",
+            "artist": "Rey Quinto",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-increible-feat-tito-double-p-lyrics-rey-quinto.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-increible-feat-tito-double-p-lyrics-rey-quinto.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-increible-feat-tito-double-p-von-rey-quinto-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-increible-feat-tito-double-p-testo-rey-quinto-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-increible-feat-tito-double-p-de-rey-quinto-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-increible-feat-tito-double-p-de-rey-quinto-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-increible-feat-tito-double-p-de-rey-quinto-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-increible-feat-tito-double-p-piosenki-rey-quinto-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/mx/album/increible-feat-tito-double-p/6830348828?i=6830349220&uo=4"
+        },
+        {
+            "rank": 30,
+            "title": "FES",
+            "artist": "Victor Mendivil",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-fes-lyrics-victor-mendivil.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-fes-lyrics-victor-mendivil.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-fes-von-victor-mendivil-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-fes-testo-victor-mendivil-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-fes-de-victor-mendivil-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-fes-de-victor-mendivil-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-fes-de-victor-mendivil-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-fes-piosenki-victor-mendivil-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/fes/6818554554?i=6818554565&uo=4"
+        },
+        {
+            "rank": 31,
+            "title": "TÚ NAME",
+            "artist": "Fuerza Regida",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-tu-name-lyrics-fuerza-regida.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-tu-name-lyrics-fuerza-regida.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-tu-name-von-fuerza-regida-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-tu-name-testo-fuerza-regida-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-tu-name-de-fuerza-regida-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-tu-name-de-fuerza-regida-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-tu-name-de-fuerza-regida-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-tu-name-piosenki-fuerza-regida-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/mx/album/t%C3%BA-name/1728939089?i=1728939096&uo=4"
+        },
+        {
+            "rank": 32,
+            "title": "Efecto",
+            "artist": "Bad Bunny",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-efecto-lyrics-bad-bunny.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-efecto-lyrics-bad-bunny.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-efecto-von-bad-bunny-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-efecto-testo-bad-bunny-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-efecto-de-bad-bunny-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-efecto-de-bad-bunny-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-efecto-de-bad-bunny-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-efecto-piosenki-bad-bunny-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/efecto/1622045624?i=1622045954&uo=4"
+        },
+        {
+            "rank": 33,
+            "title": "Disfruto Lo Malo",
+            "artist": "Natanael Cano",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-disfruto-lo-malo-lyrics-natanael-cano.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-disfruto-lo-malo-lyrics-natanael-cano.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-disfruto-lo-malo-von-natanael-cano-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-disfruto-lo-malo-testo-natanael-cano-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-disfruto-lo-malo-de-natanael-cano-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-disfruto-lo-malo-de-natanael-cano-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-disfruto-lo-malo-de-natanael-cano-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-disfruto-lo-malo-piosenki-natanael-cano-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/mx/album/disfruto-lo-malo/1485388187?i=1485388192&uo=4"
+        },
+        {
+            "rank": 34,
+            "title": "Pacas De Billetes",
+            "artist": "Natanael Cano",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-pacas-de-billetes-lyrics-natanael-cano.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-pacas-de-billetes-lyrics-natanael-cano.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-pacas-de-billetes-von-natanael-cano-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-pacas-de-billetes-testo-natanael-cano-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-pacas-de-billetes-de-natanael-cano-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-pacas-de-billetes-de-natanael-cano-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-pacas-de-billetes-de-natanael-cano-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-pacas-de-billetes-piosenki-natanael-cano-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/mx/album/pacas-de-billetes/1694995448?i=1694997864&uo=4"
+        },
+        {
+            "rank": 35,
+            "title": "Blanca Navidad",
+            "artist": "Luis Miguel",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-blanca-navidad-lyrics-luis-miguel.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-blanca-navidad-lyrics-luis-miguel.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-blanca-navidad-von-luis-miguel-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-blanca-navidad-testo-luis-miguel-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-blanca-navidad-de-luis-miguel-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-blanca-navidad-de-luis-miguel-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-blanca-navidad-de-luis-miguel-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-blanca-navidad-песни-luis-miguel-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-blanca-navidad-piosenki-luis-miguel-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/blanca-navidad/203907978?i=203908224&uo=4"
+        },
+        {
+            "rank": 36,
+            "title": "Si No Quieres No",
+            "artist": "Luis R Conriquez",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-si-no-quieres-no-lyrics-luis-r-conriquez.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-si-no-quieres-no-lyrics-luis-r-conriquez.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-si-no-quieres-no-von-luis-r-conriquez-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-si-no-quieres-no-testo-luis-r-conriquez-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-si-no-quieres-no-de-luis-r-conriquez-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-si-no-quieres-no-de-luis-r-conriquez-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-si-no-quieres-no-de-luis-r-conriquez-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-si-no-quieres-no-piosenki-luis-r-conriquez-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/mx/album/si-no-quieres-no/1884753110?i=1884753111&uo=4"
+        },
+        {
+            "rank": 37,
+            "title": "EL LOKERON",
+            "artist": "Tito Double P",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-el-lokeron-lyrics-tito-double-p.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-el-lokeron-lyrics-tito-double-p.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-el-lokeron-von-tito-double-p-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-el-lokeron-testo-tito-double-p-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-el-lokeron-de-tito-double-p-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-el-lokeron-de-tito-double-p-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-el-lokeron-de-tito-double-p-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-el-lokeron-piosenki-tito-double-p-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/mx/album/el-lokeron/1761411580?i=1761412372&uo=4"
+        },
+        {
+            "rank": 38,
+            "title": "LA CHERRY",
+            "artist": "Junior H",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-la-cherry-lyrics-junior-h.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-la-cherry-lyrics-junior-h.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-la-cherry-von-junior-h-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-la-cherry-testo-junior-h-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-la-cherry-de-junior-h-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-la-cherry-de-junior-h-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-la-cherry-de-junior-h-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-la-cherry-piosenki-junior-h-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/la-cherry/1709355600?i=1709356257&uo=4"
+        },
+        {
+            "rank": 39,
+            "title": "Y LLORO",
+            "artist": "Junior H",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-y-lloro-lyrics-junior-h.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-y-lloro-lyrics-junior-h.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-y-lloro-von-junior-h-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-y-lloro-testo-junior-h-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-y-lloro-de-junior-h-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-y-lloro-de-junior-h-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-y-lloro-de-junior-h-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-y-lloro-piosenki-junior-h-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/y-lloro/1709355600?i=1709356377&uo=4"
+        },
+        {
+            "rank": 40,
+            "title": "LADY GAGA",
+            "artist": "Peso Pluma",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-lady-gaga-lyrics-peso-pluma.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-lady-gaga-lyrics-peso-pluma.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-lady-gaga-von-peso-pluma-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-lady-gaga-testo-peso-pluma-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-lady-gaga-de-peso-pluma-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-lady-gaga-de-peso-pluma-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-lady-gaga-de-peso-pluma-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-lady-gaga-piosenki-peso-pluma-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/mx/album/lady-gaga/1694412585?i=1694412892&uo=4"
+        },
+        {
+            "rank": 41,
+            "title": "Loco",
+            "artist": "Neton Vega",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-loco-lyrics-neton-vega.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-loco-lyrics-neton-vega.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-loco-von-neton-vega-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-loco-testo-neton-vega-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-loco-de-neton-vega-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-loco-de-neton-vega-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-loco-de-neton-vega-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-loco-piosenki-neton-vega-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/mx/album/loco/1785305535?i=1785305536&uo=4"
+        },
+        {
+            "rank": 42,
+            "title": "Por Mujeres Cómo Tú",
+            "artist": "Fuerza Regida",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-por-mujeres-como-tu-lyrics-fuerza-regida.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-por-mujeres-como-tu-lyrics-fuerza-regida.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-por-mujeres-como-tu-von-fuerza-regida-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-por-mujeres-como-tu-testo-fuerza-regida-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-por-mujeres-como-tu-de-fuerza-regida-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-por-mujeres-como-tu-de-fuerza-regida-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-por-mujeres-como-tu-de-fuerza-regida-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-por-mujeres-como-tu-piosenki-fuerza-regida-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/mx/album/por-mujeres-c%C3%B3mo-t%C3%BA/6847755966?i=6847756138&uo=4"
+        },
+        {
+            "rank": 43,
+            "title": "It's The Most Wonderful Time Of The Year",
+            "artist": "Andy Williams",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-it-s-the-most-wonderful-time-of-the-year-lyrics-andy-williams.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-it-s-the-most-wonderful-time-of-the-year-lyrics-andy-williams.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-it-s-the-most-wonderful-time-of-the-year-von-andy-williams-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-it-s-the-most-wonderful-time-of-the-year-testo-andy-williams-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-it-s-the-most-wonderful-time-of-the-year-de-andy-williams-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-it-s-the-most-wonderful-time-of-the-year-de-andy-williams-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-it-s-the-most-wonderful-time-of-the-year-de-andy-williams-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-it-s-the-most-wonderful-time-of-the-year-piosenki-andy-williams-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594&uo=4"
+        },
+        {
+            "rank": 44,
+            "title": "Dónde estás",
+            "artist": "Barbas",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-donde-estas-lyrics-barbas.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-donde-estas-lyrics-barbas.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-donde-estas-von-barbas-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-donde-estas-testo-barbas-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-donde-estas-de-barbas-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-donde-estas-de-barbas-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-donde-estas-de-barbas-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-donde-estas-piosenki-barbas-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/mx/album/d%C3%B3nde-est%C3%A1s/6807134197?i=6807134201&uo=4"
+        },
+        {
+            "rank": 45,
+            "title": "RIKI",
+            "artist": "Neton Vega",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-riki-lyrics-neton-vega.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-riki-lyrics-neton-vega.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-riki-von-neton-vega-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-riki-testo-neton-vega-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-riki-de-neton-vega-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-riki-de-neton-vega-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-riki-de-neton-vega-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-riki-piosenki-neton-vega-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/mx/album/riki/6795731290?i=6795731291&uo=4"
+        },
+        {
+            "rank": 46,
+            "title": "Mente Positiva",
+            "artist": "Junior H",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-mente-positiva-lyrics-junior-h.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-mente-positiva-lyrics-junior-h.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-mente-positiva-von-junior-h-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-mente-positiva-testo-junior-h-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-mente-positiva-de-junior-h-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-mente-positiva-de-junior-h-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-mente-positiva-de-junior-h-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-mente-positiva-piosenki-junior-h-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/mx/album/mente-positiva/1514900054?i=1514900063&uo=4"
+        },
+        {
+            "rank": 47,
+            "title": "Bapesta",
+            "artist": "Jorsshh",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-bapesta-lyrics-jorsshh.html",
+            "pages": {},
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/bapesta/1893147492?i=1893147496&uo=4"
+        },
+        {
+            "rank": 48,
+            "title": "LAS MORRAS",
+            "artist": "Peso Pluma",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-las-morras-lyrics-peso-pluma.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-las-morras-lyrics-peso-pluma.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-las-morras-von-peso-pluma-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-las-morras-testo-peso-pluma-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-las-morras-de-peso-pluma-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-las-morras-de-peso-pluma-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-las-morras-de-peso-pluma-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-las-morras-piosenki-peso-pluma-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/mx/album/las-morras/1694412585?i=1694412810&uo=4"
+        },
+        {
+            "rank": 49,
+            "title": "Y Todo Para Qué",
+            "artist": "Fuerza Regida",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-y-todo-para-que-lyrics-fuerza-regida.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-y-todo-para-que-lyrics-fuerza-regida.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-y-todo-para-que-von-fuerza-regida-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-y-todo-para-que-testo-fuerza-regida-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-y-todo-para-que-de-fuerza-regida-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-y-todo-para-que-de-fuerza-regida-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-y-todo-para-que-de-fuerza-regida-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-y-todo-para-que-piosenki-fuerza-regida-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/mx/album/y-todo-para-qu%C3%A9/6847755966?i=6847756129&uo=4"
+        },
+        {
+            "rank": 50,
+            "title": "Tu Boda",
+            "artist": "Oscar Maydon",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-tu-boda-lyrics-oscar-maydon.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-tu-boda-lyrics-oscar-maydon.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-tu-boda-von-oscar-maydon-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-tu-boda-testo-oscar-maydon-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-tu-boda-de-oscar-maydon-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-tu-boda-de-oscar-maydon-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-tu-boda-de-oscar-maydon-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-tu-boda-piosenki-oscar-maydon-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/mx/album/tu-boda/1769510705?i=1769510706&uo=4"
+        },
+        {
+            "rank": 51,
+            "title": "Ojitos Lindos",
+            "artist": "Bad Bunny",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-ojitos-lindos-lyrics-bad-bunny.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-ojitos-lindos-lyrics-bad-bunny.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-ojitos-lindos-von-bad-bunny-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-ojitos-lindos-testo-bad-bunny-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-ojitos-lindos-de-bad-bunny-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-ojitos-lindos-de-bad-bunny-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-ojitos-lindos-de-bad-bunny-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-ojitos-lindos-piosenki-bad-bunny-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/ojitos-lindos/1622045624?i=1622045962&uo=4"
+        },
+        {
+            "rank": 52,
+            "title": "Brillarosa",
+            "artist": "Fuerza Regida",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-brillarosa-lyrics-fuerza-regida.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-brillarosa-lyrics-fuerza-regida.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-brillarosa-von-fuerza-regida-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-brillarosa-testo-fuerza-regida-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-brillarosa-de-fuerza-regida-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-brillarosa-de-fuerza-regida-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-brillarosa-de-fuerza-regida-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-brillarosa-piosenki-fuerza-regida-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/mx/album/brillarosa/1728939089?i=1728939092&uo=4"
+        },
+        {
+            "rank": 53,
+            "title": "Santa Tell Me",
+            "artist": "Ariana Grande",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-santa-tell-me-lyrics-ariana-grande.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-santa-tell-me-lyrics-ariana-grande.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-santa-tell-me-von-ariana-grande-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-santa-tell-me-testo-ariana-grande-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-santa-tell-me-de-ariana-grande-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-santa-tell-me-de-ariana-grande-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-santa-tell-me-de-ariana-grande-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-santa-tell-me-песни-ariana-grande-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-santa-tell-me-piosenki-ariana-grande-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/santa-tell-me/1444319981?i=1444319982&uo=4"
+        },
+        {
+            "rank": 54,
+            "title": "Sentimental",
+            "artist": "Fuerza Regida",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-sentimental-lyrics-fuerza-regida.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-sentimental-lyrics-fuerza-regida.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-sentimental-von-fuerza-regida-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-sentimental-testo-fuerza-regida-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-sentimental-de-fuerza-regida-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-sentimental-de-fuerza-regida-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-sentimental-de-fuerza-regida-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-sentimental-piosenki-fuerza-regida-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/mx/album/sentimental/6847755966?i=6847756133&uo=4"
+        },
+        {
+            "rank": 55,
+            "title": "Vete",
+            "artist": "Bad Bunny",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-vete-lyrics-bad-bunny.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-vete-lyrics-bad-bunny.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-vete-von-bad-bunny-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-vete-testo-bad-bunny-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-vete-de-bad-bunny-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-vete-de-bad-bunny-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-vete-de-bad-bunny-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-vete-piosenki-bad-bunny-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/es/album/vete/1500776322?i=1500776923&uo=4"
+        },
+        {
+            "rank": 56,
+            "title": "Holly Jolly Christmas",
+            "artist": "Michael Buble",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-holly-jolly-christmas-lyrics-michael-buble.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-holly-jolly-christmas-lyrics-michael-buble.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-holly-jolly-christmas-von-michael-buble-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-holly-jolly-christmas-testo-michael-buble-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-holly-jolly-christmas-de-michael-buble-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-holly-jolly-christmas-de-michael-buble-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-holly-jolly-christmas-de-michael-buble-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-holly-jolly-christmas-песни-michael-buble-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-holly-jolly-christmas-piosenki-michael-buble-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/holly-jolly-christmas/1831874210?i=1831874220&uo=4"
+        },
+        {
+            "rank": 57,
+            "title": "Mi Vida Mi Muerte",
+            "artist": "Neton Vega",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-mi-vida-mi-muerte-lyrics-neton-vega.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-mi-vida-mi-muerte-lyrics-neton-vega.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-mi-vida-mi-muerte-von-neton-vega-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-mi-vida-mi-muerte-testo-neton-vega-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-mi-vida-mi-muerte-de-neton-vega-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-mi-vida-mi-muerte-de-neton-vega-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-mi-vida-mi-muerte-de-neton-vega-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-mi-vida-mi-muerte-piosenki-neton-vega-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/mx/album/mi-vida-mi-muerte/1793946413?i=1793946433&uo=4"
+        },
+        {
+            "rank": 58,
+            "title": "Beretta",
+            "artist": "Victor Mendivil",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-beretta-lyrics-victor-mendivil.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-beretta-lyrics-victor-mendivil.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-beretta-von-victor-mendivil-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-beretta-testo-victor-mendivil-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-beretta-de-victor-mendivil-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-beretta-de-victor-mendivil-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-beretta-de-victor-mendivil-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-beretta-piosenki-victor-mendivil-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/beretta/6818554554?i=6818554762&uo=4"
+        },
+        {
+            "rank": 59,
+            "title": "Como Jordan",
+            "artist": "Junior H",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-como-jordan-lyrics-junior-h.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-como-jordan-lyrics-junior-h.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-como-jordan-von-junior-h-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-como-jordan-testo-junior-h-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-como-jordan-de-junior-h-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-como-jordan-de-junior-h-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-como-jordan-de-junior-h-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-como-jordan-piosenki-junior-h-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/mx/album/como-jordan/1608886676?i=1608887407&uo=4"
+        },
+        {
+            "rank": 60,
+            "title": "DOS DÍAS",
+            "artist": "Tito Double P",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-dos-dias-lyrics-tito-double-p.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-dos-dias-lyrics-tito-double-p.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-dos-dias-von-tito-double-p-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-dos-dias-testo-tito-double-p-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-dos-dias-de-tito-double-p-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-dos-dias-de-tito-double-p-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-dos-dias-de-tito-double-p-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-dos-dias-piosenki-tito-double-p-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/mx/album/dos-d%C3%ADas/1761411580?i=1761412603&uo=4"
+        },
+        {
+            "rank": 61,
+            "title": "LA PATRULLA",
+            "artist": "Peso Pluma",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-la-patrulla-lyrics-peso-pluma.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-la-patrulla-lyrics-peso-pluma.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-la-patrulla-von-peso-pluma-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-la-patrulla-testo-peso-pluma-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-la-patrulla-de-peso-pluma-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-la-patrulla-de-peso-pluma-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-la-patrulla-de-peso-pluma-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-la-patrulla-piosenki-peso-pluma-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/mx/album/la-patrulla/1748015447?i=1748015823&uo=4"
+        },
+        {
+            "rank": 62,
+            "title": "M&M",
+            "artist": "Neton Vega",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-m-m-lyrics-neton-vega.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-m-m-lyrics-neton-vega.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-m-m-von-neton-vega-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-m-m-testo-neton-vega-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-m-m-de-neton-vega-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-m-m-de-neton-vega-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-m-m-de-neton-vega-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-m-m-piosenki-neton-vega-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/mx/album/m-m/1793946413?i=1793946427&uo=4"
+        },
+        {
+            "rank": 63,
+            "title": "DÁKITI",
+            "artist": "Bad Bunny",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-dakiti-lyrics-bad-bunny.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-dakiti-lyrics-bad-bunny.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-dakiti-von-bad-bunny-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-dakiti-testo-bad-bunny-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-dakiti-de-bad-bunny-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-dakiti-de-bad-bunny-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-dakiti-de-bad-bunny-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-dakiti-piosenki-bad-bunny-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/es/album/d%C3%A1kiti/1542102907?i=1542103620&uo=4"
+        },
+        {
+            "rank": 64,
+            "title": "Asquerosamente Rico",
+            "artist": "Oscar Maydon",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-asquerosamente-rico-lyrics-oscar-maydon.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-asquerosamente-rico-lyrics-oscar-maydon.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-asquerosamente-rico-von-oscar-maydon-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-asquerosamente-rico-testo-oscar-maydon-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-asquerosamente-rico-de-oscar-maydon-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-asquerosamente-rico-de-oscar-maydon-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-asquerosamente-rico-de-oscar-maydon-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-asquerosamente-rico-piosenki-oscar-maydon-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/mx/album/asquerosamente-rico/1814736319?i=1814736418&uo=4"
+        },
+        {
+            "rank": 65,
+            "title": "Cereza",
+            "artist": "Victor Mendivil",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-cereza-lyrics-victor-mendivil.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-cereza-lyrics-victor-mendivil.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-cereza-von-victor-mendivil-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-cereza-testo-victor-mendivil-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-cereza-de-victor-mendivil-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-cereza-de-victor-mendivil-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-cereza-de-victor-mendivil-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-cereza-piosenki-victor-mendivil-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/cereza/6818554554?i=6818554768&uo=4"
+        },
+        {
+            "rank": 66,
+            "title": "Jingle Bell Rock",
+            "artist": "Bobby Helms",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-jingle-bell-rock-lyrics-bobby-helms.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-jingle-bell-rock-lyrics-bobby-helms.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-jingle-bell-rock-von-bobby-helms-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-jingle-bell-rock-testo-bobby-helms-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-jingle-bell-rock-de-bobby-helms-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-jingle-bell-rock-de-bobby-helms-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-jingle-bell-rock-de-bobby-helms-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-jingle-bell-rock-piosenki-bobby-helms-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/mx/album/jingle-bell-rock/815714405?i=815714668&uo=4"
+        },
+        {
+            "rank": 67,
+            "title": "Snowman",
+            "artist": "Sia",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-snowman-lyrics-sia.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-snowman-lyrics-sia.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-snowman-von-sia-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-snowman-testo-sia-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-snowman-de-sia-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-snowman-de-sia-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-snowman-de-sia-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-snowman-песни-sia-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-snowman-piosenki-sia-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/snowman/1440098012?i=1440098017&uo=4"
+        },
+        {
+            "rank": 68,
+            "title": "El Final de Nuestra Historia",
+            "artist": "La Arrolladora Banda el Limón de René Camacho",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-el-final-de-nuestra-historia-lyrics-la-arrolladora-banda-el-limon-de-rene-camacho.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-el-final-de-nuestra-historia-lyrics-la-arrolladora-banda-el-limon-de-rene-camacho.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-el-final-de-nuestra-historia-von-la-arrolladora-banda-el-limon-de-rene-camacho-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-el-final-de-nuestra-historia-testo-la-arrolladora-banda-el-limon-de-rene-camacho-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-el-final-de-nuestra-historia-de-la-arrolladora-banda-el-limon-de-rene-camacho-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-el-final-de-nuestra-historia-de-la-arrolladora-banda-el-limon-de-rene-camacho-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-el-final-de-nuestra-historia-de-la-arrolladora-banda-el-limon-de-rene-camacho-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-el-final-de-nuestra-historia-песни-la-arrolladora-banda-el-limon-de-rene-camacho-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-el-final-de-nuestra-historia-piosenki-la-arrolladora-banda-el-limon-de-rene-camacho-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/mx/album/el-final-de-nuestra-historia/1444043157?i=1444043720&uo=4"
+        },
+        {
+            "rank": 69,
+            "title": "BAILE INoLVIDABLE",
+            "artist": "Bad Bunny",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-baile-inolvidable-lyrics-bad-bunny.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-baile-inolvidable-lyrics-bad-bunny.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-baile-inolvidable-von-bad-bunny-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-baile-inolvidable-testo-bad-bunny-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-baile-inolvidable-de-bad-bunny-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-baile-inolvidable-de-bad-bunny-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-baile-inolvidable-de-bad-bunny-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-baile-inolvidable-piosenki-bad-bunny-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/baile-inolvidable/1787022393?i=1787022842&uo=4"
+        },
+        {
+            "rank": 70,
+            "title": "Callaita",
+            "artist": "Bad Bunny",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-callaita-lyrics-bad-bunny.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-callaita-lyrics-bad-bunny.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-callaita-von-bad-bunny-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-callaita-testo-bad-bunny-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-callaita-de-bad-bunny-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-callaita-de-bad-bunny-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-callaita-de-bad-bunny-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-callaita-piosenki-bad-bunny-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/es/album/calla%C3%ADta/1465503234?i=1465503235&uo=4"
+        },
+        {
+            "rank": 71,
+            "title": "Que No Quede Huella",
+            "artist": "Fuerza Regida",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-que-no-quede-huella-lyrics-fuerza-regida.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-que-no-quede-huella-lyrics-fuerza-regida.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-que-no-quede-huella-von-fuerza-regida-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-que-no-quede-huella-testo-fuerza-regida-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-que-no-quede-huella-de-fuerza-regida-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-que-no-quede-huella-de-fuerza-regida-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-que-no-quede-huella-de-fuerza-regida-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-que-no-quede-huella-piosenki-fuerza-regida-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/mx/album/que-no-quede-huella/6847755966?i=6847756127&uo=4"
+        },
+        {
+            "rank": 72,
+            "title": "Me Porto Bonito",
+            "artist": "Bad Bunny",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-me-porto-bonito-lyrics-bad-bunny.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-me-porto-bonito-lyrics-bad-bunny.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-me-porto-bonito-von-bad-bunny-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-me-porto-bonito-testo-bad-bunny-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-me-porto-bonito-de-bad-bunny-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-me-porto-bonito-de-bad-bunny-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-me-porto-bonito-de-bad-bunny-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-me-porto-bonito-piosenki-bad-bunny-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/me-porto-bonito/1622045624?i=1622045634&uo=4"
+        },
+        {
+            "rank": 73,
+            "title": "PAYDAY",
+            "artist": "Wicked Outside",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-payday-lyrics-wicked-outside.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-payday-lyrics-wicked-outside.html",
+                "es": "https://es.lyricsfeast.com/letra-payday-de-wicked-outside-en-espanol.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/mx/album/payday/6841153094?i=6841153100&uo=4"
+        },
+        {
+            "rank": 74,
+            "title": "Piensa en Mí",
+            "artist": "Fuerza Regida",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-piensa-en-mi-lyrics-fuerza-regida.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-piensa-en-mi-lyrics-fuerza-regida.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-piensa-en-mi-von-fuerza-regida-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-piensa-en-mi-testo-fuerza-regida-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-piensa-en-mi-de-fuerza-regida-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-piensa-en-mi-de-fuerza-regida-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-piensa-en-mi-de-fuerza-regida-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-piensa-en-mi-piosenki-fuerza-regida-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/mx/album/piensa-en-m%C3%AD/6847755966?i=6847756131&uo=4"
+        },
+        {
+            "rank": 75,
+            "title": "Underneath The Tree",
+            "artist": "Kelly Clarkson",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-underneath-the-tree-lyrics-kelly-clarkson.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-underneath-the-tree-lyrics-kelly-clarkson.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-underneath-the-tree-von-kelly-clarkson-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-underneath-the-tree-testo-kelly-clarkson-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-underneath-the-tree-de-kelly-clarkson-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-underneath-the-tree-de-kelly-clarkson-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-underneath-the-tree-de-kelly-clarkson-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-underneath-the-tree-песни-kelly-clarkson-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-underneath-the-tree-piosenki-kelly-clarkson-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/underneath-the-tree/1537216364?i=1537216368&uo=4"
+        },
+        {
+            "rank": 76,
+            "title": "Cansada",
+            "artist": "Victor Mendivil",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-cansada-lyrics-victor-mendivil.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-cansada-lyrics-victor-mendivil.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-cansada-von-victor-mendivil-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-cansada-testo-victor-mendivil-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-cansada-de-victor-mendivil-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-cansada-de-victor-mendivil-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-cansada-de-victor-mendivil-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-cansada-piosenki-victor-mendivil-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/cansada/6818554554?i=6818554571&uo=4"
+        },
+        {
+            "rank": 77,
+            "title": "Sleigh Ride",
+            "artist": "The Ronettes",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-sleigh-ride-lyrics-the-ronettes.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-sleigh-ride-lyrics-the-ronettes.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-sleigh-ride-von-the-ronettes-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-sleigh-ride-testo-the-ronettes-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-sleigh-ride-de-the-ronettes-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-sleigh-ride-de-the-ronettes-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-sleigh-ride-de-the-ronettes-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-sleigh-ride-песни-the-ronettes-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-sleigh-ride-piosenki-the-ronettes-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/sleigh-ride/336036941?i=336037282&uo=4"
+        },
+        {
+            "rank": 78,
+            "title": "Para Que Regreses",
+            "artist": "Fuerza Regida",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-para-que-regreses-lyrics-fuerza-regida.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-para-que-regreses-lyrics-fuerza-regida.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-para-que-regreses-von-fuerza-regida-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-para-que-regreses-testo-fuerza-regida-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-para-que-regreses-de-fuerza-regida-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-para-que-regreses-de-fuerza-regida-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-para-que-regreses-de-fuerza-regida-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-para-que-regreses-piosenki-fuerza-regida-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/mx/album/para-que-regreses/6847755966?i=6847756145&uo=4"
+        },
+        {
+            "rank": 79,
+            "title": "Let It Snow! Let It Snow! Let It Snow!",
+            "artist": "Dean Martin",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-let-it-snow-let-it-snow-let-it-snow-lyrics-dean-martin.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-let-it-snow-let-it-snow-let-it-snow-lyrics-dean-martin.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-let-it-snow-let-it-snow-let-it-snow-von-dean-martin-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-let-it-snow-let-it-snow-let-it-snow-testo-dean-martin-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-let-it-snow-let-it-snow-let-it-snow-de-dean-martin-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-let-it-snow-let-it-snow-let-it-snow-de-dean-martin-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-let-it-snow-let-it-snow-let-it-snow-de-dean-martin-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-let-it-snow-let-it-snow-let-it-snow-piosenki-dean-martin-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243&uo=4"
+        },
+        {
+            "rank": 80,
+            "title": "It's Beginning To Look A Lot Like Christmas",
+            "artist": "Michael Buble",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-it-s-beginning-to-look-a-lot-like-christmas-lyrics-michael-buble.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-it-s-beginning-to-look-a-lot-like-christmas-lyrics-michael-buble.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-it-s-beginning-to-look-a-lot-like-christmas-von-michael-buble-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-it-s-beginning-to-look-a-lot-like-christmas-testo-michael-buble-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-it-s-beginning-to-look-a-lot-like-christmas-de-michael-buble-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-it-s-beginning-to-look-a-lot-like-christmas-de-michael-buble-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-it-s-beginning-to-look-a-lot-like-christmas-de-michael-buble-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-it-s-beginning-to-look-a-lot-like-christmas-песни-michael-buble-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-it-s-beginning-to-look-a-lot-like-christmas-piosenki-michael-buble-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/its-beginning-to-look-a-lot-like-christmas/1831874210?i=1831874211&uo=4"
+        },
+        {
+            "rank": 81,
+            "title": "Pvta Luna",
+            "artist": "Neton Vega",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-pvta-luna-lyrics-neton-vega.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-pvta-luna-lyrics-neton-vega.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-pvta-luna-von-neton-vega-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-pvta-luna-testo-neton-vega-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-pvta-luna-de-neton-vega-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-pvta-luna-de-neton-vega-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-pvta-luna-de-neton-vega-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-pvta-luna-piosenki-neton-vega-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/mx/album/pvta-luna/1838021972?i=1838021973&uo=4"
+        },
+        {
+            "rank": 82,
+            "title": "KOKO",
+            "artist": "Omar Courtz",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-koko-lyrics-omar-courtz.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-koko-lyrics-omar-courtz.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-koko-von-omar-courtz-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-koko-testo-omar-courtz-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-koko-de-omar-courtz-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-koko-de-omar-courtz-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-koko-de-omar-courtz-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-koko-piosenki-omar-courtz-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/koko/1877481995?i=1877482633&uo=4"
+        },
+        {
+            "rank": 83,
+            "title": "SIETE",
+            "artist": "Clave Especial",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-siete-lyrics-clave-especial.html",
+            "pages": {},
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/mx/album/siete/6846275765?i=6846275773&uo=4"
+        },
+        {
+            "rank": 84,
+            "title": "Rockin' Around the Christmas Tree (Single Version)",
+            "artist": "Brenda Lee",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-rockin-around-the-christmas-tree-single-version-lyrics-brenda-lee.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-rockin-around-the-christmas-tree-single-version-lyrics-brenda-lee.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-rockin-around-the-christmas-tree-single-version-von-brenda-lee-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-rockin-around-the-christmas-tree-single-version-testo-brenda-lee-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-rockin-around-the-christmas-tree-single-version-de-brenda-lee-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-rockin-around-the-christmas-tree-single-version-de-brenda-lee-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-rockin-around-the-christmas-tree-single-version-de-brenda-lee-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/rockin-around-the-christmas-tree-single-version/1434774684?i=1434774881&uo=4"
+        },
+        {
+            "rank": 85,
+            "title": "3",
+            "artist": "Neton Vega",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-3-lyrics-neton-vega.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-3-lyrics-neton-vega.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-3-von-neton-vega-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-3-testo-neton-vega-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-3-de-neton-vega-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-3-de-neton-vega-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-3-de-neton-vega-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-3-piosenki-neton-vega-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/mx/album/3/1793946413?i=1793946421&uo=4"
+        },
+        {
+            "rank": 86,
+            "title": "Frecuencia",
+            "artist": "Los Dareyes De La Sierra",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-frecuencia-lyrics-los-dareyes-de-la-sierra.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-frecuencia-lyrics-los-dareyes-de-la-sierra.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-frecuencia-von-los-dareyes-de-la-sierra-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-frecuencia-testo-los-dareyes-de-la-sierra-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-frecuencia-de-los-dareyes-de-la-sierra-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-frecuencia-de-los-dareyes-de-la-sierra-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-frecuencia-de-los-dareyes-de-la-sierra-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-frecuencia-песни-los-dareyes-de-la-sierra-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-frecuencia-piosenki-los-dareyes-de-la-sierra-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/mx/album/frecuencia/1817706015?i=1817706421&uo=4"
+        },
+        {
+            "rank": 87,
+            "title": "SUPERESTRELLA",
+            "artist": "Aitana",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-superestrella-lyrics-aitana.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-superestrella-lyrics-aitana.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-superestrella-von-aitana-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-superestrella-testo-aitana-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-superestrella-de-aitana-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-superestrella-de-aitana-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-superestrella-de-aitana-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-superestrella-piosenki-aitana-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/es/album/superestrella/1814146266?i=1814146675&uo=4"
+        },
+        {
+            "rank": 88,
+            "title": "Amor Tumbado",
+            "artist": "Natanael Cano",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-amor-tumbado-lyrics-natanael-cano.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-amor-tumbado-lyrics-natanael-cano.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-amor-tumbado-von-natanael-cano-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-amor-tumbado-testo-natanael-cano-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-amor-tumbado-de-natanael-cano-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-amor-tumbado-de-natanael-cano-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-amor-tumbado-de-natanael-cano-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-amor-tumbado-piosenki-natanael-cano-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/mx/album/amor-tumbado/1492159473?i=1492159746&uo=4"
+        },
+        {
+            "rank": 89,
+            "title": "Qué Onda",
+            "artist": "Calle 24",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-que-onda-lyrics-calle-24.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-que-onda-lyrics-calle-24.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-que-onda-von-calle-24-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-que-onda-testo-calle-24-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-que-onda-de-calle-24-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-que-onda-de-calle-24-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-que-onda-de-calle-24-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-que-onda-piosenki-calle-24-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/mx/album/qu%C3%A9-onda/1705125165?i=1705125233&uo=4"
+        },
+        {
+            "rank": 90,
+            "title": "El Beneficio De La Duda",
+            "artist": "Grupo Firme",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-el-beneficio-de-la-duda-lyrics-grupo-firme.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-el-beneficio-de-la-duda-lyrics-grupo-firme.html",
+                "es": "https://es.lyricsfeast.com/letra-el-beneficio-de-la-duda-de-grupo-firme-en-espanol.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-el-beneficio-de-la-duda-piosenki-grupo-firme-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/mx/album/el-beneficio-de-la-duda/1747762611?i=1747762614&uo=4"
+        },
+        {
+            "rank": 91,
+            "title": "Mar Azul",
+            "artist": "Natanael Cano",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-mar-azul-lyrics-natanael-cano.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-mar-azul-lyrics-natanael-cano.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-mar-azul-von-natanael-cano-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-mar-azul-testo-natanael-cano-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-mar-azul-de-natanael-cano-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-mar-azul-de-natanael-cano-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-mar-azul-de-natanael-cano-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-mar-azul-piosenki-natanael-cano-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/mx/album/mar-azul/6797945945?i=6797946321&uo=4"
+        },
+        {
+            "rank": 92,
+            "title": "El Próximo Viernes",
+            "artist": "Fuerza Regida",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-el-proximo-viernes-lyrics-fuerza-regida.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-el-proximo-viernes-lyrics-fuerza-regida.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-el-proximo-viernes-von-fuerza-regida-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-el-proximo-viernes-testo-fuerza-regida-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-el-proximo-viernes-de-fuerza-regida-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-el-proximo-viernes-de-fuerza-regida-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-el-proximo-viernes-de-fuerza-regida-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-el-proximo-viernes-piosenki-fuerza-regida-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/mx/album/el-pr%C3%B3ximo-viernes/6847755966?i=6847756134&uo=4"
+        },
+        {
+            "rank": 93,
+            "title": "RELOJ",
+            "artist": "Peso Pluma",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-reloj-lyrics-peso-pluma.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-reloj-lyrics-peso-pluma.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-reloj-von-peso-pluma-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-reloj-testo-peso-pluma-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-reloj-de-peso-pluma-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-reloj-de-peso-pluma-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-reloj-de-peso-pluma-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-reloj-piosenki-peso-pluma-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/mx/album/reloj/1748015447?i=1748016030&uo=4"
+        },
+        {
+            "rank": 94,
+            "title": "Chichabeba",
+            "artist": "La Obsesion",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-chichabeba-lyrics-la-obsesion.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-chichabeba-lyrics-la-obsesion.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-chichabeba-von-la-obsesion-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-chichabeba-testo-la-obsesion-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-chichabeba-de-la-obsesion-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-chichabeba-de-la-obsesion-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-chichabeba-de-la-obsesion-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-chichabeba-piosenki-la-obsesion-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/mx/album/chichabeba/1846217873?i=1846217901&uo=4"
+        },
+        {
+            "rank": 95,
+            "title": "La Ciudad del Sol",
+            "artist": "Omar Camacho",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-la-ciudad-del-sol-lyrics-omar-camacho.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-la-ciudad-del-sol-lyrics-omar-camacho.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-la-ciudad-del-sol-von-omar-camacho-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-la-ciudad-del-sol-testo-omar-camacho-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-la-ciudad-del-sol-de-omar-camacho-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-la-ciudad-del-sol-de-omar-camacho-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-la-ciudad-del-sol-de-omar-camacho-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-la-ciudad-del-sol-piosenki-omar-camacho-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/mx/album/la-ciudad-del-sol/6770744212?i=6770744498&uo=4"
+        },
+        {
+            "rank": 96,
+            "title": "Mi Segunda Vida",
+            "artist": "La Arrolladora Banda el Limón de René Camacho",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-mi-segunda-vida-lyrics-la-arrolladora-banda-el-limon-de-rene-camacho.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-mi-segunda-vida-lyrics-la-arrolladora-banda-el-limon-de-rene-camacho.html",
+                "es": "https://es.lyricsfeast.com/letra-mi-segunda-vida-de-la-arrolladora-banda-el-limon-de-rene-camacho-en-espanol.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/mx/album/mi-segunda-vida/1442265251?i=1442265612&uo=4"
+        },
+        {
+            "rank": 97,
+            "title": "ESCÁPATE",
+            "artist": "Tito Double P",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-escapate-lyrics-tito-double-p.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-escapate-lyrics-tito-double-p.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-escapate-von-tito-double-p-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-escapate-testo-tito-double-p-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-escapate-de-tito-double-p-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-escapate-de-tito-double-p-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-escapate-de-tito-double-p-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-escapate-piosenki-tito-double-p-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/mx/album/esc%C3%A1pate/1761411580?i=1761412893&uo=4"
+        },
+        {
+            "rank": 98,
+            "title": "El Color de Tus Ojos",
+            "artist": "Banda MS de Sergio Lizárraga",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-el-color-de-tus-ojos-lyrics-banda-ms-de-sergio-lizarraga.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-el-color-de-tus-ojos-lyrics-banda-ms-de-sergio-lizarraga.html",
+                "es": "https://es.lyricsfeast.com/letra-el-color-de-tus-ojos-de-banda-ms-de-sergio-lizarraga-en-espanol.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/mx/album/el-color-de-tus-ojos/1222097377?i=1222097824&uo=4"
+        },
+        {
+            "rank": 99,
+            "title": "Ya Fue",
+            "artist": "Fuerza Regida",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-ya-fue-lyrics-fuerza-regida.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-ya-fue-lyrics-fuerza-regida.html",
+                "es": "https://es.lyricsfeast.com/letra-ya-fue-de-fuerza-regida-en-espanol.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/mx/album/ya-fue/6847755966?i=6847756119&uo=4"
+        },
+        {
+            "rank": 100,
+            "title": "Qué Pasaría...",
+            "artist": "Rauw Alejandro",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-que-pasaria-lyrics-rauw-alejandro.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-que-pasaria-lyrics-rauw-alejandro.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-que-pasaria-von-rauw-alejandro-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-que-pasaria-testo-rauw-alejandro-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-que-pasaria-de-rauw-alejandro-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-que-pasaria-de-rauw-alejandro-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-que-pasaria-de-rauw-alejandro-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-que-pasaria-piosenki-rauw-alejandro-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/es/album/qu%C3%A9-pasar%C3%ADa/1775462846?i=1775462855&uo=4"
+        }
+    ]
+}

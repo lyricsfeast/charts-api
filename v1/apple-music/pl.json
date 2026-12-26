@@ -1,0 +1,1607 @@
+{
+    "title": "Apple Music most played: Poland",
+    "description": "Apple Music's most played songs in Poland on 2026-12-26, with each song's lyrics and translations on LyricsFeast.",
+    "updated": "2026-12-26T20:20:01Z",
+    "source": "Apple Music (chart positions and apple_music_url) and LyricsFeast (lyrics links)",
+    "attribution": "Please credit LyricsFeast (https://lyricsfeast.com/) with a link when you show this data.",
+    "docs": "https://lyricsfeast.com/charts-api.html",
+    "country": "pl",
+    "chart_date": "2026-12-26",
+    "apple_notice": "Chart data from Apple Music. Link to Apple Music with apple_music_url when you show it.",
+    "songs": [
+        {
+            "rank": 1,
+            "title": "All I Want For Christmas Is You",
+            "artist": "Mariah Carey",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-all-i-want-for-christmas-is-you-lyrics-mariah-carey.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-all-i-want-for-christmas-is-you-lyrics-mariah-carey.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-all-i-want-for-christmas-is-you-von-mariah-carey-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-all-i-want-for-christmas-is-you-testo-mariah-carey-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-all-i-want-for-christmas-is-you-de-mariah-carey-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-all-i-want-for-christmas-is-you-de-mariah-carey-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-all-i-want-for-christmas-is-you-de-mariah-carey-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-all-i-want-for-christmas-is-you-песни-mariah-carey-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-all-i-want-for-christmas-is-you-piosenki-mariah-carey-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/all-i-want-for-christmas-is-you/585972750?i=585972803&uo=4"
+        },
+        {
+            "rank": 2,
+            "title": "Jingle Bell Rock",
+            "artist": "Bobby Helms",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-jingle-bell-rock-lyrics-bobby-helms.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-jingle-bell-rock-lyrics-bobby-helms.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-jingle-bell-rock-von-bobby-helms-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-jingle-bell-rock-testo-bobby-helms-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-jingle-bell-rock-de-bobby-helms-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-jingle-bell-rock-de-bobby-helms-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-jingle-bell-rock-de-bobby-helms-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-jingle-bell-rock-piosenki-bobby-helms-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/jingle-bell-rock/1358462130?i=1358462132&uo=4"
+        },
+        {
+            "rank": 3,
+            "title": "It's The Most Wonderful Time Of The Year",
+            "artist": "Andy Williams",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-it-s-the-most-wonderful-time-of-the-year-lyrics-andy-williams.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-it-s-the-most-wonderful-time-of-the-year-lyrics-andy-williams.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-it-s-the-most-wonderful-time-of-the-year-von-andy-williams-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-it-s-the-most-wonderful-time-of-the-year-testo-andy-williams-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-it-s-the-most-wonderful-time-of-the-year-de-andy-williams-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-it-s-the-most-wonderful-time-of-the-year-de-andy-williams-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-it-s-the-most-wonderful-time-of-the-year-de-andy-williams-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-it-s-the-most-wonderful-time-of-the-year-piosenki-andy-williams-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594&uo=4"
+        },
+        {
+            "rank": 4,
+            "title": "Let It Snow! Let It Snow! Let It Snow!",
+            "artist": "Dean Martin",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-let-it-snow-let-it-snow-let-it-snow-lyrics-dean-martin.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-let-it-snow-let-it-snow-let-it-snow-lyrics-dean-martin.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-let-it-snow-let-it-snow-let-it-snow-von-dean-martin-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-let-it-snow-let-it-snow-let-it-snow-testo-dean-martin-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-let-it-snow-let-it-snow-let-it-snow-de-dean-martin-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-let-it-snow-let-it-snow-let-it-snow-de-dean-martin-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-let-it-snow-let-it-snow-let-it-snow-de-dean-martin-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-let-it-snow-let-it-snow-let-it-snow-piosenki-dean-martin-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243&uo=4"
+        },
+        {
+            "rank": 5,
+            "title": "Rockin' Around the Christmas Tree (Single)",
+            "artist": "Brenda Lee",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-rockin-around-the-christmas-tree-single-lyrics-brenda-lee.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-rockin-around-the-christmas-tree-single-lyrics-brenda-lee.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-rockin-around-the-christmas-tree-single-von-brenda-lee-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-rockin-around-the-christmas-tree-single-testo-brenda-lee-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-rockin-around-the-christmas-tree-single-de-brenda-lee-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-rockin-around-the-christmas-tree-single-de-brenda-lee-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-rockin-around-the-christmas-tree-single-de-brenda-lee-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-rockin-around-the-christmas-tree-single-piosenki-brenda-lee-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/rockin-around-the-christmas-tree-single/1444032014?i=1444032015&uo=4"
+        },
+        {
+            "rank": 6,
+            "title": "Sleigh Ride",
+            "artist": "The Ronettes",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-sleigh-ride-lyrics-the-ronettes.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-sleigh-ride-lyrics-the-ronettes.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-sleigh-ride-von-the-ronettes-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-sleigh-ride-testo-the-ronettes-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-sleigh-ride-de-the-ronettes-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-sleigh-ride-de-the-ronettes-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-sleigh-ride-de-the-ronettes-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-sleigh-ride-песни-the-ronettes-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-sleigh-ride-piosenki-the-ronettes-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/sleigh-ride/336036941?i=336037282&uo=4"
+        },
+        {
+            "rank": 7,
+            "title": "Underneath The Tree",
+            "artist": "Kelly Clarkson",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-underneath-the-tree-lyrics-kelly-clarkson.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-underneath-the-tree-lyrics-kelly-clarkson.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-underneath-the-tree-von-kelly-clarkson-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-underneath-the-tree-testo-kelly-clarkson-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-underneath-the-tree-de-kelly-clarkson-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-underneath-the-tree-de-kelly-clarkson-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-underneath-the-tree-de-kelly-clarkson-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-underneath-the-tree-песни-kelly-clarkson-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-underneath-the-tree-piosenki-kelly-clarkson-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/underneath-the-tree/1537216364?i=1537216368&uo=4"
+        },
+        {
+            "rank": 8,
+            "title": "Last Christmas (Single Version)",
+            "artist": "Wham!",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-last-christmas-single-version-lyrics-wham.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-last-christmas-single-version-lyrics-wham.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-last-christmas-single-version-von-wham-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-last-christmas-single-version-testo-wham-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-last-christmas-single-version-de-wham-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-last-christmas-single-version-de-wham-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-last-christmas-single-version-de-wham-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-last-christmas-single-version-piosenki-wham-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/last-christmas-single-version/202117886?i=202117984&uo=4"
+        },
+        {
+            "rank": 9,
+            "title": "The Christmas Song (Merry Christmas To You)",
+            "artist": "Nat King Cole",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-the-christmas-song-merry-christmas-to-you-lyrics-nat-king-cole.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-the-christmas-song-merry-christmas-to-you-lyrics-nat-king-cole.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-the-christmas-song-merry-christmas-to-you-von-nat-king-cole-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-the-christmas-song-merry-christmas-to-you-testo-nat-king-cole-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-the-christmas-song-merry-christmas-to-you-de-nat-king-cole-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-the-christmas-song-merry-christmas-to-you-de-nat-king-cole-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-the-christmas-song-merry-christmas-to-you-de-nat-king-cole-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-the-christmas-song-merry-christmas-to-you-песни-nat-king-cole-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-the-christmas-song-merry-christmas-to-you-piosenki-nat-king-cole-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062&uo=4"
+        },
+        {
+            "rank": 10,
+            "title": "Snowman",
+            "artist": "Sia",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-snowman-lyrics-sia.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-snowman-lyrics-sia.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-snowman-von-sia-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-snowman-testo-sia-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-snowman-de-sia-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-snowman-de-sia-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-snowman-de-sia-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-snowman-песни-sia-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-snowman-piosenki-sia-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/snowman/1440098012?i=1440098017&uo=4"
+        },
+        {
+            "rank": 11,
+            "title": "Step Into Christmas",
+            "artist": "Elton John",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-step-into-christmas-lyrics-elton-john.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-step-into-christmas-lyrics-elton-john.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-step-into-christmas-von-elton-john-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-step-into-christmas-testo-elton-john-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-step-into-christmas-de-elton-john-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-step-into-christmas-de-elton-john-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-step-into-christmas-de-elton-john-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-step-into-christmas-piosenki-elton-john-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/step-into-christmas/1484997755?i=1484999360&uo=4"
+        },
+        {
+            "rank": 12,
+            "title": "It's Beginning To Look A Lot Like Christmas",
+            "artist": "Michael Buble",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-it-s-beginning-to-look-a-lot-like-christmas-lyrics-michael-buble.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-it-s-beginning-to-look-a-lot-like-christmas-lyrics-michael-buble.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-it-s-beginning-to-look-a-lot-like-christmas-von-michael-buble-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-it-s-beginning-to-look-a-lot-like-christmas-testo-michael-buble-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-it-s-beginning-to-look-a-lot-like-christmas-de-michael-buble-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-it-s-beginning-to-look-a-lot-like-christmas-de-michael-buble-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-it-s-beginning-to-look-a-lot-like-christmas-de-michael-buble-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-it-s-beginning-to-look-a-lot-like-christmas-песни-michael-buble-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-it-s-beginning-to-look-a-lot-like-christmas-piosenki-michael-buble-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/its-beginning-to-look-a-lot-like-christmas/1831874210?i=1831874211&uo=4"
+        },
+        {
+            "rank": 13,
+            "title": "Last Christmas",
+            "artist": "George Michael",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-last-christmas-lyrics-george-michael.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-last-christmas-lyrics-george-michael.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-last-christmas-von-george-michael-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-last-christmas-testo-george-michael-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-last-christmas-de-george-michael-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-last-christmas-de-george-michael-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-last-christmas-de-george-michael-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-last-christmas-piosenki-george-michael-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/last-christmas/282658449?i=282658482&uo=4"
+        },
+        {
+            "rank": 14,
+            "title": "Merry Christmas",
+            "artist": "Ed Sheeran",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-merry-christmas-lyrics-ed-sheeran.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-merry-christmas-lyrics-ed-sheeran.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-merry-christmas-von-ed-sheeran-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-merry-christmas-testo-ed-sheeran-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-merry-christmas-de-ed-sheeran-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-merry-christmas-de-ed-sheeran-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-merry-christmas-de-ed-sheeran-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-merry-christmas-piosenki-ed-sheeran-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/merry-christmas/1597450880?i=1597450885&uo=4"
+        },
+        {
+            "rank": 15,
+            "title": "Santa Baby (Remastered 2001)",
+            "artist": "Eartha Kitt",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-santa-baby-remastered-2001-lyrics-eartha-kitt.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-santa-baby-remastered-2001-lyrics-eartha-kitt.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-santa-baby-remastered-2001-von-eartha-kitt-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-santa-baby-remastered-2001-testo-eartha-kitt-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-santa-baby-remastered-2001-de-eartha-kitt-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-santa-baby-remastered-2001-de-eartha-kitt-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-santa-baby-remastered-2001-de-eartha-kitt-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-santa-baby-remastered-2001-песни-eartha-kitt-текст-русский.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/santa-baby-remastered-2001/348905957?i=348906128&uo=4"
+        },
+        {
+            "rank": 16,
+            "title": "Santa Tell Me",
+            "artist": "Ariana Grande",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-santa-tell-me-lyrics-ariana-grande.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-santa-tell-me-lyrics-ariana-grande.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-santa-tell-me-von-ariana-grande-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-santa-tell-me-testo-ariana-grande-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-santa-tell-me-de-ariana-grande-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-santa-tell-me-de-ariana-grande-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-santa-tell-me-de-ariana-grande-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-santa-tell-me-песни-ariana-grande-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-santa-tell-me-piosenki-ariana-grande-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/santa-tell-me/1444319981?i=1444319982&uo=4"
+        },
+        {
+            "rank": 17,
+            "title": "Please Come Home For Christmas",
+            "artist": "Eagles",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-please-come-home-for-christmas-lyrics-eagles.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-please-come-home-for-christmas-lyrics-eagles.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-please-come-home-for-christmas-von-eagles-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-please-come-home-for-christmas-testo-eagles-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-please-come-home-for-christmas-de-eagles-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-please-come-home-for-christmas-de-eagles-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-please-come-home-for-christmas-de-eagles-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-please-come-home-for-christmas-piosenki-eagles-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/please-come-home-for-christmas/635815754?i=635815759&uo=4"
+        },
+        {
+            "rank": 18,
+            "title": "Santa, Can't You Hear Me",
+            "artist": "Kelly Clarkson",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-santa-can-t-you-hear-me-2-lyrics-kelly-clarkson.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-santa-can-t-you-hear-me-2-lyrics-kelly-clarkson.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-santa-can-t-you-hear-me-2-von-kelly-clarkson-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-santa-can-t-you-hear-me-2-testo-kelly-clarkson-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-santa-can-t-you-hear-me-2-de-kelly-clarkson-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-santa-can-t-you-hear-me-2-de-kelly-clarkson-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-santa-can-t-you-hear-me-2-de-kelly-clarkson-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-santa-can-t-you-hear-me-2-piosenki-kelly-clarkson-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/santa-cant-you-hear-me/1586039341?i=1586039529&uo=4"
+        },
+        {
+            "rank": 19,
+            "title": "A Holly Jolly Christmas (Single Version)",
+            "artist": "Burl Ives",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-a-holly-jolly-christmas-single-version-lyrics-burl-ives.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-a-holly-jolly-christmas-single-version-lyrics-burl-ives.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-a-holly-jolly-christmas-single-version-von-burl-ives-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-a-holly-jolly-christmas-single-version-testo-burl-ives-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-a-holly-jolly-christmas-single-version-de-burl-ives-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-a-holly-jolly-christmas-single-version-de-burl-ives-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-a-holly-jolly-christmas-single-version-de-burl-ives-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/a-holly-jolly-christmas-single-version/1444213347?i=1444213351&uo=4"
+        },
+        {
+            "rank": 20,
+            "title": "Rudolph The Red-Nosed Reindeer",
+            "artist": "Gene Autry",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-rudolph-the-red-nosed-reindeer-lyrics-gene-autry.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-rudolph-the-red-nosed-reindeer-lyrics-gene-autry.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-rudolph-the-red-nosed-reindeer-von-gene-autry-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-rudolph-the-red-nosed-reindeer-testo-gene-autry-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-rudolph-the-red-nosed-reindeer-de-gene-autry-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-rudolph-the-red-nosed-reindeer-de-gene-autry-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-rudolph-the-red-nosed-reindeer-de-gene-autry-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-rudolph-the-red-nosed-reindeer-piosenki-gene-autry-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/rudolph-the-red-nosed-reindeer/200299213?i=200299291&uo=4"
+        },
+        {
+            "rank": 21,
+            "title": "Here Comes Santa Claus (Down Santa Claus Lane)",
+            "artist": "Doris Day",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-here-comes-santa-claus-down-santa-claus-lane-lyrics-doris-day.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-here-comes-santa-claus-down-santa-claus-lane-lyrics-doris-day.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-here-comes-santa-claus-down-santa-claus-lane-von-doris-day-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-here-comes-santa-claus-down-santa-claus-lane-testo-doris-day-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-here-comes-santa-claus-down-santa-claus-lane-de-doris-day-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-here-comes-santa-claus-down-santa-claus-lane-de-doris-day-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-here-comes-santa-claus-down-santa-claus-lane-de-doris-day-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-here-comes-santa-claus-down-santa-claus-lane-piosenki-doris-day-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/here-comes-santa-claus-down-santa-claus-lane/186748057?i=186748283&uo=4"
+        },
+        {
+            "rank": 22,
+            "title": "Merry Christmas Everyone",
+            "artist": "Shakin' Stevens",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-merry-christmas-everyone-lyrics-shakin-stevens.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-merry-christmas-everyone-lyrics-shakin-stevens.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-merry-christmas-everyone-von-shakin-stevens-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-merry-christmas-everyone-testo-shakin-stevens-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-merry-christmas-everyone-de-shakin-stevens-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-merry-christmas-everyone-de-shakin-stevens-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-merry-christmas-everyone-de-shakin-stevens-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-merry-christmas-everyone-piosenki-shakin-stevens-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/merry-christmas-everyone/347010666?i=347010852&uo=4"
+        },
+        {
+            "rank": 23,
+            "title": "Wśród Nocnej Ciszy",
+            "artist": "Studio Accantus",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-wsrod-nocnej-ciszy-lyrics-studio-accantus.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-wsrod-nocnej-ciszy-lyrics-studio-accantus.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-wsrod-nocnej-ciszy-von-studio-accantus-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-wsrod-nocnej-ciszy-testo-studio-accantus-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-wsrod-nocnej-ciszy-de-studio-accantus-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-wsrod-nocnej-ciszy-de-studio-accantus-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-wsrod-nocnej-ciszy-de-studio-accantus-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-wsrod-nocnej-ciszy-песни-studio-accantus-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-wsrod-nocnej-ciszy-piosenki-studio-accantus-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/w%C5%9Br%C3%B3d-nocnej-ciszy/1544047565?i=1544047747&uo=4"
+        },
+        {
+            "rank": 24,
+            "title": "What Christmas Means To Me",
+            "artist": "Stevie Wonder",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-what-christmas-means-to-me-lyrics-stevie-wonder.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-what-christmas-means-to-me-lyrics-stevie-wonder.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-what-christmas-means-to-me-von-stevie-wonder-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-what-christmas-means-to-me-testo-stevie-wonder-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-what-christmas-means-to-me-de-stevie-wonder-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-what-christmas-means-to-me-de-stevie-wonder-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-what-christmas-means-to-me-de-stevie-wonder-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-what-christmas-means-to-me-песни-stevie-wonder-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-what-christmas-means-to-me-piosenki-stevie-wonder-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/what-christmas-means-to-me/1749926249?i=1749926433&uo=4"
+        },
+        {
+            "rank": 25,
+            "title": "Like It's Christmas",
+            "artist": "Jonas Brothers",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-like-it-s-christmas-lyrics-jonas-brothers.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-like-it-s-christmas-lyrics-jonas-brothers.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-like-it-s-christmas-von-jonas-brothers-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-like-it-s-christmas-testo-jonas-brothers-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-like-it-s-christmas-de-jonas-brothers-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-like-it-s-christmas-de-jonas-brothers-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-like-it-s-christmas-de-jonas-brothers-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-like-it-s-christmas-piosenki-jonas-brothers-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/like-its-christmas/1485796557?i=1485796558&uo=4"
+        },
+        {
+            "rank": 26,
+            "title": "Christmas (Baby Please Come Home)",
+            "artist": "Darlene Love",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-christmas-baby-please-come-home-lyrics-darlene-love.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-christmas-baby-please-come-home-lyrics-darlene-love.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-christmas-baby-please-come-home-von-darlene-love-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-christmas-baby-please-come-home-testo-darlene-love-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-christmas-baby-please-come-home-de-darlene-love-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-christmas-baby-please-come-home-de-darlene-love-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-christmas-baby-please-come-home-de-darlene-love-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-christmas-baby-please-come-home-piosenki-darlene-love-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/christmas-baby-please-come-home/336036941?i=336037344&uo=4"
+        },
+        {
+            "rank": 27,
+            "title": "This Christmas",
+            "artist": "Donny Hathaway",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-this-christmas-lyrics-donny-hathaway.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-this-christmas-lyrics-donny-hathaway.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-this-christmas-von-donny-hathaway-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-this-christmas-testo-donny-hathaway-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-this-christmas-de-donny-hathaway-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-this-christmas-de-donny-hathaway-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-this-christmas-de-donny-hathaway-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-this-christmas-piosenki-donny-hathaway-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/this-christmas/281714087?i=281714391&uo=4"
+        },
+        {
+            "rank": 28,
+            "title": "Cozy Little Christmas",
+            "artist": "Katy Perry",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-cozy-little-christmas-lyrics-katy-perry.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-cozy-little-christmas-lyrics-katy-perry.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-cozy-little-christmas-von-katy-perry-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-cozy-little-christmas-testo-katy-perry-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-cozy-little-christmas-de-katy-perry-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-cozy-little-christmas-de-katy-perry-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-cozy-little-christmas-de-katy-perry-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-cozy-little-christmas-песни-katy-perry-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-cozy-little-christmas-piosenki-katy-perry-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/cozy-little-christmas/1484609633?i=1484609636&uo=4"
+        },
+        {
+            "rank": 29,
+            "title": "Feliz Navidad",
+            "artist": "José Feliciano",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-feliz-navidad-lyrics-josé-feliciano.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-feliz-navidad-lyrics-josé-feliciano.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-feliz-navidad-von-josé-feliciano-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-feliz-navidad-testo-josé-feliciano-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-feliz-navidad-de-josé-feliciano-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-feliz-navidad-de-josé-feliciano-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-feliz-navidad-de-josé-feliciano-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-feliz-navidad-piosenki-josé-feliciano-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/feliz-navidad/255615877?i=255615879&uo=4"
+        },
+        {
+            "rank": 30,
+            "title": "Dzien Jeden W Roku",
+            "artist": "Czerwone Gitary",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-dzien-jeden-w-roku-lyrics-czerwone-gitary.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-dzien-jeden-w-roku-lyrics-czerwone-gitary.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-dzien-jeden-w-roku-piosenki-czerwone-gitary-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/dzien-jeden-w-roku/1062830873?i=1062831230&uo=4"
+        },
+        {
+            "rank": 31,
+            "title": "Driving Home For Christmas",
+            "artist": "Chris Rea",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-driving-home-for-christmas-lyrics-chris-rea.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-driving-home-for-christmas-lyrics-chris-rea.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-driving-home-for-christmas-von-chris-rea-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-driving-home-for-christmas-testo-chris-rea-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-driving-home-for-christmas-de-chris-rea-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-driving-home-for-christmas-de-chris-rea-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-driving-home-for-christmas-de-chris-rea-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-driving-home-for-christmas-piosenki-chris-rea-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/driving-home-for-christmas/1309541739?i=1309544023&uo=4"
+        },
+        {
+            "rank": 32,
+            "title": "Deck The Hall",
+            "artist": "Nat King Cole",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-deck-the-hall-lyrics-nat-king-cole.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-deck-the-hall-lyrics-nat-king-cole.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-deck-the-hall-von-nat-king-cole-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-deck-the-hall-testo-nat-king-cole-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-deck-the-hall-de-nat-king-cole-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-deck-the-hall-de-nat-king-cole-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-deck-the-hall-de-nat-king-cole-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-deck-the-hall-песни-nat-king-cole-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-deck-the-hall-piosenki-nat-king-cole-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/deck-the-hall/1435551048?i=1435551063&uo=4"
+        },
+        {
+            "rank": 33,
+            "title": "You Make It Feel Like Christmas (feat. Blake Shelton)",
+            "artist": "Gwen Stefani",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-you-make-it-feel-like-christmas-feat-blake-shelton-lyrics-gwen-stefani.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-you-make-it-feel-like-christmas-feat-blake-shelton-lyrics-gwen-stefani.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-you-make-it-feel-like-christmas-feat-blake-shelton-von-gwen-stefani-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-you-make-it-feel-like-christmas-feat-blake-shelton-testo-gwen-stefani-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-you-make-it-feel-like-christmas-feat-blake-shelton-de-gwen-stefani-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-you-make-it-feel-like-christmas-feat-blake-shelton-de-gwen-stefani-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-you-make-it-feel-like-christmas-feat-blake-shelton-de-gwen-stefani-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-you-make-it-feel-like-christmas-feat-blake-shelton-piosenki-gwen-stefani-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/you-make-it-feel-like-christmas-feat-blake-shelton/1536494800?i=1536494812&uo=4"
+        },
+        {
+            "rank": 34,
+            "title": "Flower In A Hurricane",
+            "artist": "Justice",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-flower-in-a-hurricane-lyrics-justice.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-flower-in-a-hurricane-lyrics-justice.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-flower-in-a-hurricane-von-justice-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-flower-in-a-hurricane-testo-justice-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-flower-in-a-hurricane-de-justice-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-flower-in-a-hurricane-de-justice-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-flower-in-a-hurricane-de-justice-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-flower-in-a-hurricane-piosenki-justice-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/flower-in-a-hurricane/6812476961?i=6812477273&uo=4"
+        },
+        {
+            "rank": 35,
+            "title": "Run Rudolph Run",
+            "artist": "Chuck Berry",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-run-rudolph-run-lyrics-chuck-berry.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-run-rudolph-run-lyrics-chuck-berry.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-run-rudolph-run-von-chuck-berry-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-run-rudolph-run-testo-chuck-berry-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-run-rudolph-run-de-chuck-berry-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-run-rudolph-run-de-chuck-berry-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-run-rudolph-run-de-chuck-berry-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-run-rudolph-run-piosenki-chuck-berry-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/run-rudolph-run/1443831031?i=1443832242&uo=4"
+        },
+        {
+            "rank": 36,
+            "title": "Jezus Malusieńki",
+            "artist": "Studio Accantus",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-jezus-malusienki-lyrics-studio-accantus.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-jezus-malusienki-lyrics-studio-accantus.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-jezus-malusienki-von-studio-accantus-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-jezus-malusienki-testo-studio-accantus-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-jezus-malusienki-de-studio-accantus-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-jezus-malusienki-de-studio-accantus-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-jezus-malusienki-de-studio-accantus-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-jezus-malusienki-piosenki-studio-accantus-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/jezus-malusie%C5%84ki/1544047565?i=1544047748&uo=4"
+        },
+        {
+            "rank": 37,
+            "title": "Officially Christmas",
+            "artist": "Dan + Shay",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-officially-christmas-lyrics-dan-shay.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-officially-christmas-lyrics-dan-shay.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-officially-christmas-von-dan-shay-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-officially-christmas-testo-dan-shay-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-officially-christmas-de-dan-shay-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-officially-christmas-de-dan-shay-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-officially-christmas-de-dan-shay-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-officially-christmas-piosenki-dan-shay-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/officially-christmas/1591112849?i=1591113017&uo=4"
+        },
+        {
+            "rank": 38,
+            "title": "Z Kopyta Kulig Rwie",
+            "artist": "Skaldowie",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-z-kopyta-kulig-rwie-lyrics-skaldowie.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-z-kopyta-kulig-rwie-lyrics-skaldowie.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-z-kopyta-kulig-rwie-piosenki-skaldowie-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/z-kopyta-kulig-rwie/1066512310?i=1066512620&uo=4"
+        },
+        {
+            "rank": 39,
+            "title": "Mistletoe",
+            "artist": "Justin Bieber",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-mistletoe-lyrics-justin-bieber.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-mistletoe-lyrics-justin-bieber.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-mistletoe-von-justin-bieber-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-mistletoe-testo-justin-bieber-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-mistletoe-de-justin-bieber-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-mistletoe-de-justin-bieber-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-mistletoe-de-justin-bieber-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-mistletoe-песни-justin-bieber-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-mistletoe-piosenki-justin-bieber-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/mistletoe/1440667793?i=1440667795&uo=4"
+        },
+        {
+            "rank": 40,
+            "title": "Dzisiaj w Betlejem",
+            "artist": "Studio Accantus",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-dzisiaj-w-betlejem-lyrics-studio-accantus.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-dzisiaj-w-betlejem-lyrics-studio-accantus.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-dzisiaj-w-betlejem-von-studio-accantus-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-dzisiaj-w-betlejem-testo-studio-accantus-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-dzisiaj-w-betlejem-de-studio-accantus-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-dzisiaj-w-betlejem-de-studio-accantus-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-dzisiaj-w-betlejem-de-studio-accantus-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-dzisiaj-w-betlejem-песни-studio-accantus-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-dzisiaj-w-betlejem-piosenki-studio-accantus-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/dzisiaj-w-betlejem/1544047565?i=1544047752&uo=4"
+        },
+        {
+            "rank": 41,
+            "title": "Pójdźmy Wszyscy Do Stajenki",
+            "artist": "Studio Accantus",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-pojdzmy-wszyscy-do-stajenki-lyrics-studio-accantus.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-pojdzmy-wszyscy-do-stajenki-lyrics-studio-accantus.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-pojdzmy-wszyscy-do-stajenki-piosenki-studio-accantus-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/p%C3%B3jd%C5%BAmy-wszyscy-do-stajenki/1544047565?i=1544047751&uo=4"
+        },
+        {
+            "rank": 42,
+            "title": "Gdy śliczna Panna",
+            "artist": "Studio Accantus",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-gdy-sliczna-panna-lyrics-studio-accantus.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-gdy-sliczna-panna-lyrics-studio-accantus.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-gdy-sliczna-panna-von-studio-accantus-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-gdy-sliczna-panna-testo-studio-accantus-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-gdy-sliczna-panna-de-studio-accantus-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-gdy-sliczna-panna-de-studio-accantus-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-gdy-sliczna-panna-de-studio-accantus-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-gdy-sliczna-panna-песни-studio-accantus-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-gdy-sliczna-panna-piosenki-studio-accantus-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/gdy-%C5%9Bliczna-panna/1544047565?i=1544047749&uo=4"
+        },
+        {
+            "rank": 43,
+            "title": "Wonderful Christmastime (Edited Version)",
+            "artist": "Paul McCartney",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-wonderful-christmastime-edited-version-lyrics-paul-mccartney.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-wonderful-christmastime-edited-version-lyrics-paul-mccartney.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-wonderful-christmastime-edited-version-von-paul-mccartney-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-wonderful-christmastime-edited-version-testo-paul-mccartney-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-wonderful-christmastime-edited-version-de-paul-mccartney-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-wonderful-christmastime-edited-version-de-paul-mccartney-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-wonderful-christmastime-edited-version-de-paul-mccartney-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-wonderful-christmastime-edited-version-piosenki-paul-mccartney-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/wonderful-christmastime-edited-version/1440953750?i=1440953981&uo=4"
+        },
+        {
+            "rank": 44,
+            "title": "Blue Christmas",
+            "artist": "Elvis Presley",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-blue-christmas-lyrics-elvis-presley.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-blue-christmas-lyrics-elvis-presley.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/blue-christmas/1711274083?i=1711274085&uo=4"
+        },
+        {
+            "rank": 45,
+            "title": "Jingle Bells",
+            "artist": "Frank Sinatra",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-jingle-bells-lyrics-frank-sinatra.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-jingle-bells-lyrics-frank-sinatra.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/jingle-bells/1440880106?i=1440880353&uo=4"
+        },
+        {
+            "rank": 46,
+            "title": "Przybieżeli do Betlejem",
+            "artist": "Studio Accantus",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-przybiezeli-do-betlejem-lyrics-studio-accantus.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-przybiezeli-do-betlejem-lyrics-studio-accantus.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-przybiezeli-do-betlejem-von-studio-accantus-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-przybiezeli-do-betlejem-testo-studio-accantus-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-przybiezeli-do-betlejem-de-studio-accantus-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-przybiezeli-do-betlejem-de-studio-accantus-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-przybiezeli-do-betlejem-de-studio-accantus-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-przybiezeli-do-betlejem-piosenki-studio-accantus-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/przybie%C5%BCeli-do-betlejem/1544047565?i=1544047757&uo=4"
+        },
+        {
+            "rank": 47,
+            "title": "White Christmas",
+            "artist": "Bing Crosby",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-white-christmas-lyrics-bing-crosby.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-white-christmas-lyrics-bing-crosby.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-white-christmas-von-bing-crosby-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-white-christmas-testo-bing-crosby-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-white-christmas-de-bing-crosby-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-white-christmas-de-bing-crosby-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-white-christmas-de-bing-crosby-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-white-christmas-piosenki-bing-crosby-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/white-christmas/1425234668?i=1425235073&uo=4"
+        },
+        {
+            "rank": 48,
+            "title": "W Żłobie Leży",
+            "artist": "Studio Accantus",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-w-zlobie-lezy-lyrics-studio-accantus.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-w-zlobie-lezy-lyrics-studio-accantus.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-w-zlobie-lezy-piosenki-studio-accantus-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/w-%C5%BC%C5%82obie-le%C5%BCy/1544047565?i=1544047750&uo=4"
+        },
+        {
+            "rank": 49,
+            "title": "Santa Claus Is Coming To Town",
+            "artist": "Jackson 5",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-santa-claus-is-coming-to-town-lyrics-jackson-5.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-santa-claus-is-coming-to-town-lyrics-jackson-5.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-santa-claus-is-coming-to-town-von-jackson-5-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-santa-claus-is-coming-to-town-testo-jackson-5-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-santa-claus-is-coming-to-town-de-jackson-5-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-santa-claus-is-coming-to-town-de-jackson-5-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-santa-claus-is-coming-to-town-de-jackson-5-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-santa-claus-is-coming-to-town-piosenki-jackson-5-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/santa-claus-is-coming-to-town/1452949481?i=1452949489&uo=4"
+        },
+        {
+            "rank": 50,
+            "title": "Happy Xmas (War Is Over) [The Ultimate Mix]",
+            "artist": "John Lennon",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-happy-xmas-war-is-over-the-ultimate-mix-lyrics-john-lennon.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-happy-xmas-war-is-over-the-ultimate-mix-lyrics-john-lennon.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-happy-xmas-war-is-over-the-ultimate-mix-von-john-lennon-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-happy-xmas-war-is-over-the-ultimate-mix-testo-john-lennon-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-happy-xmas-war-is-over-the-ultimate-mix-de-john-lennon-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-happy-xmas-war-is-over-the-ultimate-mix-de-john-lennon-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-happy-xmas-war-is-over-the-ultimate-mix-de-john-lennon-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-happy-xmas-war-is-over-the-ultimate-mix-piosenki-john-lennon-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/happy-xmas-war-is-over-the-ultimate-mix/1527740882?i=1527742022&uo=4"
+        },
+        {
+            "rank": 51,
+            "title": "Lulajże, Jezuniu",
+            "artist": "Studio Accantus",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-lulajze-jezuniu-lyrics-studio-accantus.html",
+            "pages": {},
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/lulaj%C5%BCe-jezuniu/1544047565?i=1544047754&uo=4"
+        },
+        {
+            "rank": 52,
+            "title": "1 Wish",
+            "artist": "Ava Max",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-1-wish-lyrics-ava-max.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-1-wish-lyrics-ava-max.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/1-wish/1776300100?i=1776300101&uo=4"
+        },
+        {
+            "rank": 53,
+            "title": "Mizerna, Cicha",
+            "artist": "Studio Accantus",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-mizerna-cicha-lyrics-studio-accantus.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-mizerna-cicha-lyrics-studio-accantus.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-mizerna-cicha-von-studio-accantus-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-mizerna-cicha-testo-studio-accantus-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-mizerna-cicha-de-studio-accantus-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-mizerna-cicha-de-studio-accantus-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-mizerna-cicha-de-studio-accantus-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/mizerna-cicha/1544047565?i=1544047753&uo=4"
+        },
+        {
+            "rank": 54,
+            "title": "Let It Snow! Let It Snow! Let It Snow! (with The B. Swanson Quartet)",
+            "artist": "Frank Sinatra",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-let-it-snow-let-it-snow-let-it-snow-with-the-b-swanson-quartet-lyrics-frank-sinatra.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-let-it-snow-let-it-snow-let-it-snow-with-the-b-swanson-quartet-lyrics-frank-sinatra.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-let-it-snow-let-it-snow-let-it-snow-with-the-b-swanson-quartet-von-frank-sinatra-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-let-it-snow-let-it-snow-let-it-snow-with-the-b-swanson-quartet-testo-frank-sinatra-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-let-it-snow-let-it-snow-let-it-snow-with-the-b-swanson-quartet-de-frank-sinatra-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-let-it-snow-let-it-snow-let-it-snow-with-the-b-swanson-quartet-de-frank-sinatra-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-let-it-snow-let-it-snow-let-it-snow-with-the-b-swanson-quartet-de-frank-sinatra-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-let-it-snow-let-it-snow-let-it-snow-with-the-b-swanson-quartet-piosenki-frank-sinatra-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow-with-the-b-swanson-quartet/923608491?i=923608498&uo=4"
+        },
+        {
+            "rank": 55,
+            "title": "Baby, It's Cold Outside (feat. Kelly Clarkson)",
+            "artist": "John Legend",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-baby-it-s-cold-outside-feat-kelly-clarkson-lyrics-john-legend.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-baby-it-s-cold-outside-feat-kelly-clarkson-lyrics-john-legend.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/baby-its-cold-outside-feat-kelly-clarkson/1485014022?i=1485014354&uo=4"
+        },
+        {
+            "rank": 56,
+            "title": "Christmas Tree Farm",
+            "artist": "Taylor Swift",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-christmas-tree-farm-lyrics-taylor-swift.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-christmas-tree-farm-lyrics-taylor-swift.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-christmas-tree-farm-von-taylor-swift-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-christmas-tree-farm-testo-taylor-swift-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-christmas-tree-farm-de-taylor-swift-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-christmas-tree-farm-de-taylor-swift-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-christmas-tree-farm-de-taylor-swift-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-christmas-tree-farm-piosenki-taylor-swift-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/christmas-tree-farm/1490369893?i=1490369895&uo=4"
+        },
+        {
+            "rank": 58,
+            "title": "Gdy się Chrystus rodzi",
+            "artist": "Studio Accantus",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-gdy-sie-chrystus-rodzi-lyrics-studio-accantus.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-gdy-sie-chrystus-rodzi-lyrics-studio-accantus.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-gdy-sie-chrystus-rodzi-piosenki-studio-accantus-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/gdy-si%C4%99-chrystus-rodzi/1544047565?i=1544047756&uo=4"
+        },
+        {
+            "rank": 59,
+            "title": "Oj, Maluśki, Maluśki",
+            "artist": "Studio Accantus",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-oj-maluski-maluski-lyrics-studio-accantus.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-oj-maluski-maluski-lyrics-studio-accantus.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-oj-maluski-maluski-piosenki-studio-accantus-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/oj-malu%C5%9Bki-malu%C5%9Bki/1544047565?i=1544047755&uo=4"
+        },
+        {
+            "rank": 60,
+            "title": "Winter Wonderland",
+            "artist": "Aretha Franklin",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-winter-wonderland-lyrics-aretha-franklin.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-winter-wonderland-lyrics-aretha-franklin.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-winter-wonderland-von-aretha-franklin-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-winter-wonderland-testo-aretha-franklin-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-winter-wonderland-de-aretha-franklin-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-winter-wonderland-de-aretha-franklin-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-winter-wonderland-de-aretha-franklin-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-winter-wonderland-песни-aretha-franklin-текст-русский.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/winter-wonderland/425847724?i=425847943&uo=4"
+        },
+        {
+            "rank": 61,
+            "title": "Pada śnieg (feat. Krzysztof Antkowiak) [2020 Remaster]",
+            "artist": "Edyta Gorniak",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-pada-snieg-feat-krzysztof-antkowiak-2020-remaster-lyrics-edyta-gorniak.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-pada-snieg-feat-krzysztof-antkowiak-2020-remaster-lyrics-edyta-gorniak.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-pada-snieg-feat-krzysztof-antkowiak-2020-remaster-piosenki-edyta-gorniak-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/pada-%C5%9Bnieg-feat-krzysztof-antkowiak-2020-remaster/1511028566?i=1511028616&uo=4"
+        },
+        {
+            "rank": 62,
+            "title": "Do They Know It's Christmas? (Original 1984 Version)",
+            "artist": "Band Aid",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-do-they-know-it-s-christmas-original-1984-version-lyrics-band-aid.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-do-they-know-it-s-christmas-original-1984-version-lyrics-band-aid.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-do-they-know-it-s-christmas-original-1984-version-piosenki-band-aid-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/do-they-know-its-christmas-original-1984-version/1445001415?i=1445001424&uo=4"
+        },
+        {
+            "rank": 63,
+            "title": "Someday At Christmas",
+            "artist": "Stevie Wonder",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-someday-at-christmas-lyrics-stevie-wonder.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-someday-at-christmas-lyrics-stevie-wonder.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-someday-at-christmas-von-stevie-wonder-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-someday-at-christmas-testo-stevie-wonder-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-someday-at-christmas-de-stevie-wonder-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-someday-at-christmas-de-stevie-wonder-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-someday-at-christmas-de-stevie-wonder-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-someday-at-christmas-песни-stevie-wonder-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-someday-at-christmas-piosenki-stevie-wonder-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/someday-at-christmas/1749926249?i=1749926250&uo=4"
+        },
+        {
+            "rank": 65,
+            "title": "All I Want For Christmas Is You",
+            "artist": "Kelly Clarkson",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-all-i-want-for-christmas-is-you-lyrics-kelly-clarkson.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-all-i-want-for-christmas-is-you-lyrics-kelly-clarkson.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-all-i-want-for-christmas-is-you-von-kelly-clarkson-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-all-i-want-for-christmas-is-you-testo-kelly-clarkson-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-all-i-want-for-christmas-is-you-de-kelly-clarkson-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-all-i-want-for-christmas-is-you-de-kelly-clarkson-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-all-i-want-for-christmas-is-you-de-kelly-clarkson-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-all-i-want-for-christmas-is-you-piosenki-kelly-clarkson-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/all-i-want-for-christmas-is-you/1537186680?i=1537186681&uo=4"
+        },
+        {
+            "rank": 66,
+            "title": "Holly Jolly Christmas",
+            "artist": "Michael Buble",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-holly-jolly-christmas-lyrics-michael-buble.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-holly-jolly-christmas-lyrics-michael-buble.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-holly-jolly-christmas-von-michael-buble-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-holly-jolly-christmas-testo-michael-buble-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-holly-jolly-christmas-de-michael-buble-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-holly-jolly-christmas-de-michael-buble-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-holly-jolly-christmas-de-michael-buble-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-holly-jolly-christmas-песни-michael-buble-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-holly-jolly-christmas-piosenki-michael-buble-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/holly-jolly-christmas/1831874210?i=1831874220&uo=4"
+        },
+        {
+            "rank": 67,
+            "title": "Wśród Nocnej Ciszy (Instrumental)",
+            "artist": "Studio Accantus",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-wsrod-nocnej-ciszy-instrumental-lyrics-studio-accantus.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-wsrod-nocnej-ciszy-instrumental-lyrics-studio-accantus.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-wsrod-nocnej-ciszy-instrumental-piosenki-studio-accantus-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/w%C5%9Br%C3%B3d-nocnej-ciszy-instrumental/1544047565?i=1544047758&uo=4"
+        },
+        {
+            "rank": 68,
+            "title": "Mami",
+            "artist": "730 Huncho",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-mami-lyrics-730-huncho.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-mami-lyrics-730-huncho.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-mami-piosenki-730-huncho-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/mami/6814768751?i=6814768754&uo=4"
+        },
+        {
+            "rank": 69,
+            "title": "(There's No Place Like) Home for the Holidays (1954 Version)",
+            "artist": "Perry Como",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-there-s-no-place-like-home-for-the-holidays-1954-version-lyrics-perry-como.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-there-s-no-place-like-home-for-the-holidays-1954-version-lyrics-perry-como.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-there-s-no-place-like-home-for-the-holidays-1954-version-von-perry-como-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-there-s-no-place-like-home-for-the-holidays-1954-version-testo-perry-como-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-there-s-no-place-like-home-for-the-holidays-1954-version-de-perry-como-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-there-s-no-place-like-home-for-the-holidays-1954-version-de-perry-como-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-there-s-no-place-like-home-for-the-holidays-1954-version-de-perry-como-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/theres-no-place-like-home-for-the-holidays-1954-version/919420075?i=919420123&uo=4"
+        },
+        {
+            "rank": 70,
+            "title": "Jezus Malusieńki (Instrumental)",
+            "artist": "Studio Accantus",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-jezus-malusienki-instrumental-lyrics-studio-accantus.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-jezus-malusienki-instrumental-lyrics-studio-accantus.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-jezus-malusienki-instrumental-piosenki-studio-accantus-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/jezus-malusie%C5%84ki-instrumental/1544047565?i=1544047759&uo=4"
+        },
+        {
+            "rank": 71,
+            "title": "Up On The House Top (Ho Ho Ho) [with Carl Cotner and His Orchestra]",
+            "artist": "Gene Autry",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-up-on-the-house-top-ho-ho-ho-with-carl-cotner-and-his-orchestra-lyrics-gene-autry.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-up-on-the-house-top-ho-ho-ho-with-carl-cotner-and-his-orchestra-lyrics-gene-autry.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-up-on-the-house-top-ho-ho-ho-with-carl-cotner-and-his-orchestra-von-gene-autry-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-up-on-the-house-top-ho-ho-ho-with-carl-cotner-and-his-orchestra-testo-gene-autry-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-up-on-the-house-top-ho-ho-ho-with-carl-cotner-and-his-orchestra-de-gene-autry-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-up-on-the-house-top-ho-ho-ho-with-carl-cotner-and-his-orchestra-de-gene-autry-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-up-on-the-house-top-ho-ho-ho-with-carl-cotner-and-his-orchestra-de-gene-autry-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/up-on-the-house-top-ho-ho-ho-with-carl-cotner-and-his-orchestra/200299213?i=200304082&uo=4"
+        },
+        {
+            "rank": 72,
+            "title": "I Saw Mommy Kissing Santa Claus",
+            "artist": "Jackson 5",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-i-saw-mommy-kissing-santa-claus-lyrics-jackson-5.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-i-saw-mommy-kissing-santa-claus-lyrics-jackson-5.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-i-saw-mommy-kissing-santa-claus-von-jackson-5-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-i-saw-mommy-kissing-santa-claus-testo-jackson-5-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-i-saw-mommy-kissing-santa-claus-de-jackson-5-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-i-saw-mommy-kissing-santa-claus-de-jackson-5-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-i-saw-mommy-kissing-santa-claus-de-jackson-5-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-i-saw-mommy-kissing-santa-claus-песни-jackson-5-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-i-saw-mommy-kissing-santa-claus-piosenki-jackson-5-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/i-saw-mommy-kissing-santa-claus/1452949481?i=1452949759&uo=4"
+        },
+        {
+            "rank": 73,
+            "title": "Silver Bells (feat. Naturally 7)",
+            "artist": "Michael Buble",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-silver-bells-feat-naturally-7-lyrics-michael-buble.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-silver-bells-feat-naturally-7-lyrics-michael-buble.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-silver-bells-feat-naturally-7-von-michael-buble-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-silver-bells-feat-naturally-7-testo-michael-buble-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-silver-bells-feat-naturally-7-de-michael-buble-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-silver-bells-feat-naturally-7-de-michael-buble-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-silver-bells-feat-naturally-7-de-michael-buble-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/silver-bells-feat-naturally-7/1831874210?i=1831874373&uo=4"
+        },
+        {
+            "rank": 74,
+            "title": "Gdy śliczna Panna (Instrumental)",
+            "artist": "Studio Accantus",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-gdy-sliczna-panna-instrumental-lyrics-studio-accantus.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-gdy-sliczna-panna-instrumental-lyrics-studio-accantus.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-gdy-sliczna-panna-instrumental-von-studio-accantus-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-gdy-sliczna-panna-instrumental-testo-studio-accantus-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-gdy-sliczna-panna-instrumental-de-studio-accantus-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-gdy-sliczna-panna-instrumental-de-studio-accantus-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-gdy-sliczna-panna-instrumental-de-studio-accantus-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-gdy-sliczna-panna-instrumental-piosenki-studio-accantus-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/gdy-%C5%9Bliczna-panna-instrumental/1544047565?i=1544047760&uo=4"
+        },
+        {
+            "rank": 75,
+            "title": "Housewife",
+            "artist": "Tate McRae",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-housewife-lyrics-tate-mcrae.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-housewife-lyrics-tate-mcrae.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-housewife-von-tate-mcrae-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-housewife-testo-tate-mcrae-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-housewife-de-tate-mcrae-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-housewife-de-tate-mcrae-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-housewife-de-tate-mcrae-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-housewife-песни-tate-mcrae-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-housewife-piosenki-tate-mcrae-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/housewife/6822497770?i=6822497774&uo=4"
+        },
+        {
+            "rank": 76,
+            "title": "Oh Santa! (feat. Ariana Grande & Jennifer Hudson)",
+            "artist": "Mariah Carey",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-oh-santa-feat-ariana-grande-jennifer-hudson-lyrics-mariah-carey.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-oh-santa-feat-ariana-grande-jennifer-hudson-lyrics-mariah-carey.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-oh-santa-feat-ariana-grande-jennifer-hudson-von-mariah-carey-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-oh-santa-feat-ariana-grande-jennifer-hudson-testo-mariah-carey-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-oh-santa-feat-ariana-grande-jennifer-hudson-de-mariah-carey-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-oh-santa-feat-ariana-grande-jennifer-hudson-de-mariah-carey-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-oh-santa-feat-ariana-grande-jennifer-hudson-de-mariah-carey-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-oh-santa-feat-ariana-grande-jennifer-hudson-piosenki-mariah-carey-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/oh-santa-feat-ariana-grande-jennifer-hudson/1541405636?i=1541405918&uo=4"
+        },
+        {
+            "rank": 77,
+            "title": "Hold Me Closer",
+            "artist": "Britney Spears",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-hold-me-closer-lyrics-britney-spears.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-hold-me-closer-lyrics-britney-spears.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-hold-me-closer-von-britney-spears-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-hold-me-closer-testo-britney-spears-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-hold-me-closer-de-britney-spears-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-hold-me-closer-de-britney-spears-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-hold-me-closer-de-britney-spears-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/hold-me-closer/1641082201?i=1641082205&uo=4"
+        },
+        {
+            "rank": 78,
+            "title": "NIENAWIDZĘ WARSZAWY",
+            "artist": "Otsochodzi",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-nienawidze-warszawy-lyrics-otsochodzi.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-nienawidze-warszawy-lyrics-otsochodzi.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-nienawidze-warszawy-piosenki-otsochodzi-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/pl/album/nienawidz%C4%99-warszawy/6812310434?i=6812310454&uo=4"
+        },
+        {
+            "rank": 79,
+            "title": "W Żłobie Leży (Instrumental)",
+            "artist": "Studio Accantus",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-w-zlobie-lezy-instrumental-lyrics-studio-accantus.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-w-zlobie-lezy-instrumental-lyrics-studio-accantus.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-w-zlobie-lezy-instrumental-piosenki-studio-accantus-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/w-%C5%BC%C5%82obie-le%C5%BCy-instrumental/1544047565?i=1544047761&uo=4"
+        },
+        {
+            "rank": 80,
+            "title": "Jingle Bell Rock (Daryl's Version)",
+            "artist": "Rachael Ray",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-jingle-bell-rock-daryl-s-version-lyrics-rachael-ray.html",
+            "pages": {},
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/jingle-bell-rock-daryls-version/402052715?i=402052858&uo=4"
+        },
+        {
+            "rank": 81,
+            "title": "One More Sleep",
+            "artist": "Leona Lewis",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-one-more-sleep-lyrics-leona-lewis.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-one-more-sleep-lyrics-leona-lewis.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-one-more-sleep-von-leona-lewis-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-one-more-sleep-testo-leona-lewis-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-one-more-sleep-de-leona-lewis-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-one-more-sleep-de-leona-lewis-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-one-more-sleep-de-leona-lewis-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-one-more-sleep-песни-leona-lewis-текст-русский.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/one-more-sleep/731437243?i=731437256&uo=4"
+        },
+        {
+            "rank": 82,
+            "title": "Pójdźmy Wszyscy Do Stajenki (Instrumental)",
+            "artist": "Studio Accantus",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-pojdzmy-wszyscy-do-stajenki-instrumental-lyrics-studio-accantus.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-pojdzmy-wszyscy-do-stajenki-instrumental-lyrics-studio-accantus.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-pojdzmy-wszyscy-do-stajenki-instrumental-piosenki-studio-accantus-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/p%C3%B3jd%C5%BAmy-wszyscy-do-stajenki-instrumental/1544047565?i=1544047762&uo=4"
+        },
+        {
+            "rank": 83,
+            "title": "My Only Wish (This Year)",
+            "artist": "Britney Spears",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-my-only-wish-this-year-lyrics-britney-spears.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-my-only-wish-this-year-lyrics-britney-spears.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-my-only-wish-this-year-von-britney-spears-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-my-only-wish-this-year-testo-britney-spears-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-my-only-wish-this-year-de-britney-spears-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-my-only-wish-this-year-de-britney-spears-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-my-only-wish-this-year-de-britney-spears-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-my-only-wish-this-year-piosenki-britney-spears-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/my-only-wish-this-year/1537659108?i=1537659110&uo=4"
+        },
+        {
+            "rank": 84,
+            "title": "Shotta's.",
+            "artist": "Season 25",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-shotta-s-lyrics-season-25.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-shotta-s-lyrics-season-25.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-shotta-s-von-season-25-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-shotta-s-testo-season-25-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-shotta-s-de-season-25-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-shotta-s-de-season-25-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-shotta-s-de-season-25-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-shotta-s-piosenki-season-25-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/de/album/shottas/6828537513?i=6828537514&uo=4"
+        },
+        {
+            "rank": 85,
+            "title": "Pryzybie Eli Do Betlejem",
+            "artist": "Stanisław Soyka",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-pryzybie-eli-do-betlejem-lyrics-stanislaw-soyka.html",
+            "pages": {},
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/pryzybie-eli-do-betlejem/688331830?i=688331834&uo=4"
+        },
+        {
+            "rank": 86,
+            "title": "Dzisiaj w Betlejem (Instrumental)",
+            "artist": "Studio Accantus",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-dzisiaj-w-betlejem-instrumental-lyrics-studio-accantus.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-dzisiaj-w-betlejem-instrumental-lyrics-studio-accantus.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-dzisiaj-w-betlejem-instrumental-piosenki-studio-accantus-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/dzisiaj-w-betlejem-instrumental/1544047565?i=1544047763&uo=4"
+        },
+        {
+            "rank": 87,
+            "title": "It's Beginning to Look a Lot Like Christmas (with Mitchell Ayres and His Orchestra)",
+            "artist": "Perry Como",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-it-s-beginning-to-look-a-lot-like-christmas-with-mitchell-ayres-and-his-orchestra-lyrics-perry-como.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-it-s-beginning-to-look-a-lot-like-christmas-with-mitchell-ayres-and-his-orchestra-lyrics-perry-como.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-it-s-beginning-to-look-a-lot-like-christmas-with-mitchell-ayres-and-his-orchestra-von-perry-como-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-it-s-beginning-to-look-a-lot-like-christmas-with-mitchell-ayres-and-his-orchestra-testo-perry-como-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-it-s-beginning-to-look-a-lot-like-christmas-with-mitchell-ayres-and-his-orchestra-de-perry-como-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-it-s-beginning-to-look-a-lot-like-christmas-with-mitchell-ayres-and-his-orchestra-de-perry-como-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-it-s-beginning-to-look-a-lot-like-christmas-with-mitchell-ayres-and-his-orchestra-de-perry-como-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-it-s-beginning-to-look-a-lot-like-christmas-with-mitchell-ayres-and-his-orchestra-песни-perry-como-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-it-s-beginning-to-look-a-lot-like-christmas-with-mitchell-ayres-and-his-orchestra-piosenki-perry-como-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/its-beginning-to-look-a-lot-like-christmas-with/268456140?i=268456213&uo=4"
+        },
+        {
+            "rank": 88,
+            "title": "Christmas Lights",
+            "artist": "Coldplay",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-christmas-lights-lyrics-coldplay.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-christmas-lights-lyrics-coldplay.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-christmas-lights-von-coldplay-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-christmas-lights-testo-coldplay-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-christmas-lights-de-coldplay-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-christmas-lights-de-coldplay-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-christmas-lights-de-coldplay-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-christmas-lights-песни-coldplay-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-christmas-lights-piosenki-coldplay-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/christmas-lights/693525980?i=693526009&uo=4"
+        },
+        {
+            "rank": 89,
+            "title": "Fairytale of New York (feat. Kirsty MacColl)",
+            "artist": "The Pogues",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-fairytale-of-new-york-feat-kirsty-maccoll-lyrics-the-pogues.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-fairytale-of-new-york-feat-kirsty-maccoll-lyrics-the-pogues.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-fairytale-of-new-york-feat-kirsty-maccoll-von-the-pogues-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-fairytale-of-new-york-feat-kirsty-maccoll-testo-the-pogues-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-fairytale-of-new-york-feat-kirsty-maccoll-de-the-pogues-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-fairytale-of-new-york-feat-kirsty-maccoll-de-the-pogues-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-fairytale-of-new-york-feat-kirsty-maccoll-de-the-pogues-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/fairytale-of-new-york-feat-kirsty-maccoll/52576005?i=52576042&uo=4"
+        },
+        {
+            "rank": 90,
+            "title": "Mizerna, Cicha (Instrumental)",
+            "artist": "Studio Accantus",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-mizerna-cicha-instrumental-lyrics-studio-accantus.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-mizerna-cicha-instrumental-lyrics-studio-accantus.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/mizerna-cicha-instrumental/1544047565?i=1544047764&uo=4"
+        },
+        {
+            "rank": 91,
+            "title": "Gourmet",
+            "artist": "Young Multi",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-gourmet-lyrics-young-multi.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-gourmet-lyrics-young-multi.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-gourmet-piosenki-young-multi-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/gourmet/6845812459?i=6845812799&uo=4"
+        },
+        {
+            "rank": 92,
+            "title": "Blue Christmas",
+            "artist": "Elvis Presley",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-blue-christmas-lyrics-elvis-presley.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-blue-christmas-lyrics-elvis-presley.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/blue-christmas/676288305?i=676288368&uo=4"
+        },
+        {
+            "rank": 93,
+            "title": "Bóg Się Rodzi",
+            "artist": "Mazowsze",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-bog-sie-rodzi-lyrics-mazowsze.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-bog-sie-rodzi-lyrics-mazowsze.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-bog-sie-rodzi-piosenki-mazowsze-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/b%C3%B3g-si%C4%99-rodzi/1308437525?i=1308438499&uo=4"
+        },
+        {
+            "rank": 94,
+            "title": "Lulajże, Jezuniu (Instrumental)",
+            "artist": "Studio Accantus",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-lulajze-jezuniu-instrumental-lyrics-studio-accantus.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-lulajze-jezuniu-instrumental-lyrics-studio-accantus.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/lulaj%C5%BCe-jezuniu-instrumental/1544047565?i=1544047765&uo=4"
+        },
+        {
+            "rank": 96,
+            "title": "Have Yourself A Merry Little Christmas",
+            "artist": "Christina Aguilera",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-have-yourself-a-merry-little-christmas-lyrics-christina-aguilera.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-have-yourself-a-merry-little-christmas-lyrics-christina-aguilera.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-have-yourself-a-merry-little-christmas-von-christina-aguilera-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-have-yourself-a-merry-little-christmas-testo-christina-aguilera-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-have-yourself-a-merry-little-christmas-de-christina-aguilera-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-have-yourself-a-merry-little-christmas-de-christina-aguilera-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-have-yourself-a-merry-little-christmas-de-christina-aguilera-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-have-yourself-a-merry-little-christmas-песни-christina-aguilera-текст-русский.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/have-yourself-a-merry-little-christmas/402051707?i=402051746&uo=4"
+        },
+        {
+            "rank": 97,
+            "title": "Stop The Wedding!",
+            "artist": "Ashe",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-stop-the-wedding-lyrics-ashe.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-stop-the-wedding-lyrics-ashe.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-stop-the-wedding-von-ashe-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-stop-the-wedding-testo-ashe-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-stop-the-wedding-de-ashe-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-stop-the-wedding-de-ashe-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-stop-the-wedding-de-ashe-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-stop-the-wedding-песни-ashe-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-stop-the-wedding-piosenki-ashe-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/stop-the-wedding/6795697684?i=6795697687&uo=4"
+        },
+        {
+            "rank": 98,
+            "title": "Bog Sie Rodzi",
+            "artist": "Ryszard Rynkowski",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-bog-sie-rodzi-lyrics-ryszard-rynkowski.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-bog-sie-rodzi-lyrics-ryszard-rynkowski.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-bog-sie-rodzi-piosenki-ryszard-rynkowski-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/bog-sie-rodzi/696675672?i=696676247&uo=4"
+        },
+        {
+            "rank": 99,
+            "title": "Grudniowy",
+            "artist": "LemON",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-grudniowy-lyrics-lemon.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-grudniowy-lyrics-lemon.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-grudniowy-piosenki-lemon-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/grudniowy/1054407317?i=1054408801&uo=4"
+        },
+        {
+            "rank": 100,
+            "title": "Oj, Maluśki, Maluśki (Instrumental)",
+            "artist": "Studio Accantus",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-oj-maluski-maluski-instrumental-lyrics-studio-accantus.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-oj-maluski-maluski-instrumental-lyrics-studio-accantus.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-oj-maluski-maluski-instrumental-piosenki-studio-accantus-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/oj-malu%C5%9Bki-malu%C5%9Bki-instrumental/1544047565?i=1544047766&uo=4"
+        }
+    ]
+}
