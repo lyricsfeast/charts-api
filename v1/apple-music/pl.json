@@ -1,0 +1,1538 @@
+{
+    "title": "Apple Music most played: Poland",
+    "description": "Apple Music's most played songs in Poland on 2027-01-02, with each song's lyrics and translations on LyricsFeast.",
+    "updated": "2027-01-02T17:20:01Z",
+    "source": "Apple Music (chart positions and apple_music_url) and LyricsFeast (lyrics links)",
+    "attribution": "Please credit LyricsFeast (https://lyricsfeast.com/) with a link when you show this data.",
+    "docs": "https://lyricsfeast.com/charts-api.html",
+    "country": "pl",
+    "chart_date": "2027-01-02",
+    "apple_notice": "Chart data from Apple Music. Link to Apple Music with apple_music_url when you show it.",
+    "songs": [
+        {
+            "rank": 1,
+            "title": "Flower In A Hurricane",
+            "artist": "Justice",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-flower-in-a-hurricane-lyrics-justice.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-flower-in-a-hurricane-lyrics-justice.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-flower-in-a-hurricane-von-justice-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-flower-in-a-hurricane-testo-justice-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-flower-in-a-hurricane-de-justice-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-flower-in-a-hurricane-de-justice-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-flower-in-a-hurricane-de-justice-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-flower-in-a-hurricane-piosenki-justice-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/flower-in-a-hurricane/6812476961?i=6812477273&uo=4"
+        },
+        {
+            "rank": 2,
+            "title": "Mami",
+            "artist": "730 Huncho",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-mami-lyrics-730-huncho.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-mami-lyrics-730-huncho.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-mami-piosenki-730-huncho-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/mami/6814768751?i=6814768754&uo=4"
+        },
+        {
+            "rank": 3,
+            "title": "w ogień",
+            "artist": "lovebombing",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-w-ogien-lyrics-lovebombing.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-w-ogien-lyrics-lovebombing.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-w-ogien-piosenki-lovebombing-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/w-ogie%C5%84/6850335162?i=6850335166&uo=4"
+        },
+        {
+            "rank": 4,
+            "title": "8:08",
+            "artist": "Sobel",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-8-08-lyrics-sobel.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-8-08-lyrics-sobel.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-8-08-piosenki-sobel-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/pl/album/8-08/6848175406?i=6848175527&uo=4"
+        },
+        {
+            "rank": 5,
+            "title": "Housewife",
+            "artist": "Tate McRae",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-housewife-lyrics-tate-mcrae.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-housewife-lyrics-tate-mcrae.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-housewife-von-tate-mcrae-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-housewife-testo-tate-mcrae-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-housewife-de-tate-mcrae-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-housewife-de-tate-mcrae-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-housewife-de-tate-mcrae-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-housewife-песни-tate-mcrae-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-housewife-piosenki-tate-mcrae-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/housewife/6822497770?i=6822497774&uo=4"
+        },
+        {
+            "rank": 6,
+            "title": "Stop The Wedding!",
+            "artist": "Ashe",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-stop-the-wedding-lyrics-ashe.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-stop-the-wedding-lyrics-ashe.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-stop-the-wedding-von-ashe-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-stop-the-wedding-testo-ashe-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-stop-the-wedding-de-ashe-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-stop-the-wedding-de-ashe-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-stop-the-wedding-de-ashe-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-stop-the-wedding-песни-ashe-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-stop-the-wedding-piosenki-ashe-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/stop-the-wedding/6795697684?i=6795697687&uo=4"
+        },
+        {
+            "rank": 7,
+            "title": "NIENAWIDZĘ WARSZAWY",
+            "artist": "Otsochodzi",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-nienawidze-warszawy-lyrics-otsochodzi.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-nienawidze-warszawy-lyrics-otsochodzi.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-nienawidze-warszawy-piosenki-otsochodzi-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/pl/album/nienawidz%C4%99-warszawy/6812310434?i=6812310454&uo=4"
+        },
+        {
+            "rank": 8,
+            "title": "Shotta's.",
+            "artist": "Season 25",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-shotta-s-lyrics-season-25.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-shotta-s-lyrics-season-25.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-shotta-s-von-season-25-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-shotta-s-testo-season-25-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-shotta-s-de-season-25-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-shotta-s-de-season-25-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-shotta-s-de-season-25-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-shotta-s-piosenki-season-25-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/de/album/shottas/6828537513?i=6828537514&uo=4"
+        },
+        {
+            "rank": 9,
+            "title": "I Ciebie też, bardzo (feat. Daria Zawiałow, Dawid Podsiadło & Vito Bambino)",
+            "artist": "Męskie Granie Orkiestra",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-i-ciebie-tez-bardzo-feat-daria-zawialow-dawid-podsiadlo-vito-bambino-lyrics-meskie-granie-orkiestra.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-i-ciebie-tez-bardzo-feat-daria-zawialow-dawid-podsiadlo-vito-bambino-lyrics-meskie-granie-orkiestra.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-i-ciebie-tez-bardzo-feat-daria-zawialow-dawid-podsiadlo-vito-bambino-piosenki-meskie-granie-orkiestra-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/i-ciebie-te%C5%BC-bardzo-feat-daria-zawia%C5%82ow-dawid-podsiad%C5%82o/1574525552?i=1574525856&uo=4"
+        },
+        {
+            "rank": 10,
+            "title": "Billie Jean",
+            "artist": "Michael Jackson",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-billie-jean-lyrics-michael-jackson.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-billie-jean-lyrics-michael-jackson.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-billie-jean-von-michael-jackson-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-billie-jean-testo-michael-jackson-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-billie-jean-de-michael-jackson-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-billie-jean-de-michael-jackson-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-billie-jean-de-michael-jackson-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-billie-jean-песни-michael-jackson-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-billie-jean-piosenki-michael-jackson-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/billie-jean/269572838?i=269573364&uo=4"
+        },
+        {
+            "rank": 11,
+            "title": "Nicole Kidman",
+            "artist": "ADÉLA",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-nicole-kidman-lyrics-adela.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-nicole-kidman-lyrics-adela.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-nicole-kidman-von-adela-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-nicole-kidman-testo-adela-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-nicole-kidman-de-adela-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-nicole-kidman-de-adela-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-nicole-kidman-de-adela-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-nicole-kidman-песни-adela-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-nicole-kidman-piosenki-adela-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/de/album/nicole-kidman/6792883860?i=6792884088&uo=4"
+        },
+        {
+            "rank": 12,
+            "title": "WHERE IS MY HUSBAND!",
+            "artist": "RAYE",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-where-is-my-husband-lyrics-raye.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-where-is-my-husband-lyrics-raye.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-where-is-my-husband-von-raye-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-where-is-my-husband-testo-raye-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-where-is-my-husband-de-raye-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-where-is-my-husband-de-raye-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-where-is-my-husband-de-raye-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-where-is-my-husband-песни-raye-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-where-is-my-husband-piosenki-raye-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/where-is-my-husband/1838737596?i=1838737598&uo=4"
+        },
+        {
+            "rank": 13,
+            "title": "Nareszcie",
+            "artist": "Męskie Granie Orkiestra",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-nareszcie-lyrics-meskie-granie-orkiestra.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-nareszcie-lyrics-meskie-granie-orkiestra.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-nareszcie-piosenki-meskie-granie-orkiestra-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/nareszcie/1893020731?i=1893020735&uo=4"
+        },
+        {
+            "rank": 14,
+            "title": "Movin' To The Sun",
+            "artist": "HUGEL",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-movin-to-the-sun-lyrics-hugel.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-movin-to-the-sun-lyrics-hugel.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-movin-to-the-sun-von-hugel-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-movin-to-the-sun-testo-hugel-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-movin-to-the-sun-de-hugel-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-movin-to-the-sun-de-hugel-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-movin-to-the-sun-de-hugel-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-movin-to-the-sun-песни-hugel-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-movin-to-the-sun-piosenki-hugel-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/movin-to-the-sun/6769069923?i=6769070199&uo=4"
+        },
+        {
+            "rank": 15,
+            "title": "BUBBLETEA",
+            "artist": "Quebonafide",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-bubbletea-lyrics-quebonafide.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-bubbletea-lyrics-quebonafide.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-bubbletea-piosenki-quebonafide-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/bubbletea/1633288384?i=1633289330&uo=4"
+        },
+        {
+            "rank": 16,
+            "title": "Stateside (with Zara Larsson)",
+            "artist": "PinkPantheress",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-stateside-with-zara-larsson-lyrics-pinkpantheress.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-stateside-with-zara-larsson-lyrics-pinkpantheress.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-stateside-with-zara-larsson-von-pinkpantheress-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-stateside-with-zara-larsson-testo-pinkpantheress-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-stateside-with-zara-larsson-de-pinkpantheress-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-stateside-with-zara-larsson-de-pinkpantheress-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-stateside-with-zara-larsson-de-pinkpantheress-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-stateside-with-zara-larsson-песни-pinkpantheress-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-stateside-with-zara-larsson-piosenki-pinkpantheress-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/stateside-with-zara-larsson/1843595790?i=1843595808&uo=4"
+        },
+        {
+            "rank": 17,
+            "title": "Man I Need",
+            "artist": "Olivia Dean",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-man-i-need-lyrics-olivia-dean.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-man-i-need-lyrics-olivia-dean.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-man-i-need-von-olivia-dean-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-man-i-need-testo-olivia-dean-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-man-i-need-de-olivia-dean-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-man-i-need-de-olivia-dean-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-man-i-need-de-olivia-dean-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-man-i-need-piosenki-olivia-dean-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/man-i-need/1817609404?i=1817609509&uo=4"
+        },
+        {
+            "rank": 18,
+            "title": "Beauty and a Beat (feat. Nicki Minaj)",
+            "artist": "Justin Bieber",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-beauty-and-a-beat-feat-nicki-minaj-lyrics-justin-bieber.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-beauty-and-a-beat-feat-nicki-minaj-lyrics-justin-bieber.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-beauty-and-a-beat-feat-nicki-minaj-von-justin-bieber-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-beauty-and-a-beat-feat-nicki-minaj-testo-justin-bieber-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-beauty-and-a-beat-feat-nicki-minaj-de-justin-bieber-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-beauty-and-a-beat-feat-nicki-minaj-de-justin-bieber-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-beauty-and-a-beat-feat-nicki-minaj-de-justin-bieber-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-beauty-and-a-beat-feat-nicki-minaj-piosenki-justin-bieber-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/beauty-and-a-beat-feat-nicki-minaj/1440650852?i=1440650961&uo=4"
+        },
+        {
+            "rank": 19,
+            "title": "After",
+            "artist": "Tax Free",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-after-lyrics-tax-free.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-after-lyrics-tax-free.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-after-piosenki-tax-free-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/pl/album/after/1867178513?i=1867178514&uo=4"
+        },
+        {
+            "rank": 20,
+            "title": "BbY WOW",
+            "artist": "KAROL G",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-bby-wow-lyrics-karol-g.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-bby-wow-lyrics-karol-g.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-bby-wow-von-karol-g-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-bby-wow-testo-karol-g-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-bby-wow-de-karol-g-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-bby-wow-de-karol-g-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-bby-wow-de-karol-g-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-bby-wow-песни-karol-g-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-bby-wow-piosenki-karol-g-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/bby-wow/6796864741?i=6796864754&uo=4"
+        },
+        {
+            "rank": 21,
+            "title": "VOGUE",
+            "artist": "Don Toliver",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-vogue-lyrics-don-toliver.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-vogue-lyrics-don-toliver.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-vogue-von-don-toliver-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-vogue-testo-don-toliver-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-vogue-de-don-toliver-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-vogue-de-don-toliver-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-vogue-de-don-toliver-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-vogue-piosenki-don-toliver-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/vogue/6842594048?i=6842594052&uo=4"
+        },
+        {
+            "rank": 22,
+            "title": "Ain't In LA",
+            "artist": "ADÉLA",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-ain-t-in-la-lyrics-adela.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-ain-t-in-la-lyrics-adela.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-ain-t-in-la-von-adela-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-ain-t-in-la-testo-adela-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-ain-t-in-la-de-adela-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-ain-t-in-la-de-adela-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-ain-t-in-la-de-adela-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-ain-t-in-la-piosenki-adela-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/de/album/aint-in-la/6792883860?i=6792884101&uo=4"
+        },
+        {
+            "rank": 23,
+            "title": "WASTED",
+            "artist": "Naarly",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-wasted-lyrics-naarly.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-wasted-lyrics-naarly.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/wasted/6786358333?i=6786358334&uo=4"
+        },
+        {
+            "rank": 24,
+            "title": "Choosin' Texas",
+            "artist": "Ella Langley",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-choosin-texas-lyrics-ella-langley.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-choosin-texas-lyrics-ella-langley.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-choosin-texas-von-ella-langley-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-choosin-texas-testo-ella-langley-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-choosin-texas-de-ella-langley-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-choosin-texas-de-ella-langley-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-choosin-texas-de-ella-langley-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-choosin-texas-песни-ella-langley-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-choosin-texas-piosenki-ella-langley-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150&uo=4"
+        },
+        {
+            "rank": 25,
+            "title": "All I Want For Christmas Is You",
+            "artist": "Mariah Carey",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-all-i-want-for-christmas-is-you-lyrics-mariah-carey.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-all-i-want-for-christmas-is-you-lyrics-mariah-carey.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-all-i-want-for-christmas-is-you-von-mariah-carey-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-all-i-want-for-christmas-is-you-testo-mariah-carey-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-all-i-want-for-christmas-is-you-de-mariah-carey-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-all-i-want-for-christmas-is-you-de-mariah-carey-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-all-i-want-for-christmas-is-you-de-mariah-carey-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-all-i-want-for-christmas-is-you-песни-mariah-carey-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-all-i-want-for-christmas-is-you-piosenki-mariah-carey-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/all-i-want-for-christmas-is-you/585972750?i=585972803&uo=4"
+        },
+        {
+            "rank": 27,
+            "title": "Just Keep Watching",
+            "artist": "Tate McRae",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-just-keep-watching-lyrics-tate-mcrae.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-just-keep-watching-lyrics-tate-mcrae.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-just-keep-watching-von-tate-mcrae-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-just-keep-watching-testo-tate-mcrae-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-just-keep-watching-de-tate-mcrae-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-just-keep-watching-de-tate-mcrae-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-just-keep-watching-de-tate-mcrae-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-just-keep-watching-piosenki-tate-mcrae-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/just-keep-watching/1810796698?i=1810796703&uo=4"
+        },
+        {
+            "rank": 28,
+            "title": "hate that i made you love me",
+            "artist": "Ariana Grande",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-hate-that-i-made-you-love-me-lyrics-ariana-grande.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-hate-that-i-made-you-love-me-lyrics-ariana-grande.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-hate-that-i-made-you-love-me-von-ariana-grande-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-hate-that-i-made-you-love-me-testo-ariana-grande-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-hate-that-i-made-you-love-me-de-ariana-grande-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-hate-that-i-made-you-love-me-de-ariana-grande-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-hate-that-i-made-you-love-me-de-ariana-grande-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-hate-that-i-made-you-love-me-piosenki-ariana-grande-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/hate-that-i-made-you-love-me/1895420989?i=6763656876&uo=4"
+        },
+        {
+            "rank": 29,
+            "title": "Do I Wanna Know?",
+            "artist": "Arctic Monkeys",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-do-i-wanna-know-lyrics-arctic-monkeys.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-do-i-wanna-know-lyrics-arctic-monkeys.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-do-i-wanna-know-von-arctic-monkeys-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-do-i-wanna-know-testo-arctic-monkeys-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-do-i-wanna-know-de-arctic-monkeys-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-do-i-wanna-know-de-arctic-monkeys-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-do-i-wanna-know-de-arctic-monkeys-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-do-i-wanna-know-песни-arctic-monkeys-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-do-i-wanna-know-piosenki-arctic-monkeys-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/it/album/do-i-wanna-know/663097964?i=663097965&uo=4"
+        },
+        {
+            "rank": 30,
+            "title": "Не виновен",
+            "artist": "Icegergert",
+            "original_language": "ru",
+            "lyrics_url": "https://lyricsfeast.com/song-ne-vinoven-lyrics-icegergert.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-ne-vinoven-lyrics-icegergert.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-ne-vinoven-песни-icegergert-текст-русский.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/pl/album/%D0%BD%D0%B5-%D0%B2%D0%B8%D0%BD%D0%BE%D0%B2%D0%B5%D0%BD/6832523736?i=6832523739&uo=4"
+        },
+        {
+            "rank": 31,
+            "title": "Go Easy",
+            "artist": "Dua Lipa",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-go-easy-lyrics-dua-lipa.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-go-easy-lyrics-dua-lipa.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-go-easy-von-dua-lipa-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-go-easy-testo-dua-lipa-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-go-easy-de-dua-lipa-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-go-easy-de-dua-lipa-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-go-easy-de-dua-lipa-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-go-easy-piosenki-dua-lipa-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/go-easy/6812476961?i=6812477282&uo=4"
+        },
+        {
+            "rank": 32,
+            "title": "Gourmet",
+            "artist": "Young Multi",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-gourmet-lyrics-young-multi.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-gourmet-lyrics-young-multi.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-gourmet-piosenki-young-multi-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/gourmet/6845812459?i=6845812799&uo=4"
+        },
+        {
+            "rank": 33,
+            "title": "Zabiore Cię Tam",
+            "artist": "Fukaj",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-zabiore-cie-tam-lyrics-fukaj.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-zabiore-cie-tam-lyrics-fukaj.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-zabiore-cie-tam-piosenki-fukaj-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/zabiore-ci%C4%99-tam/1832474326?i=1832474332&uo=4"
+        },
+        {
+            "rank": 34,
+            "title": "the cure",
+            "artist": "Olivia Rodrigo",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-the-cure-lyrics-olivia-rodrigo.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-the-cure-lyrics-olivia-rodrigo.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-the-cure-von-olivia-rodrigo-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-the-cure-testo-olivia-rodrigo-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-the-cure-de-olivia-rodrigo-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-the-cure-de-olivia-rodrigo-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-the-cure-de-olivia-rodrigo-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-the-cure-песни-olivia-rodrigo-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-the-cure-piosenki-olivia-rodrigo-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/de/album/the-cure/1889992111?i=1889992123&uo=4"
+        },
+        {
+            "rank": 35,
+            "title": "Supermoce (feat. IGO, Mrozu & Vito Bambino)",
+            "artist": "Męskie Granie Orkiestra",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-supermoce-feat-igo-mrozu-vito-bambino-lyrics-meskie-granie-orkiestra.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-supermoce-feat-igo-mrozu-vito-bambino-lyrics-meskie-granie-orkiestra.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-supermoce-feat-igo-mrozu-vito-bambino-piosenki-meskie-granie-orkiestra-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/supermoce-feat-igo-mrozu-vito-bambino/1686911968?i=1686911971&uo=4"
+        },
+        {
+            "rank": 36,
+            "title": "Don't Stop The Music",
+            "artist": "Rihanna",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-don-t-stop-the-music-lyrics-rihanna.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-don-t-stop-the-music-lyrics-rihanna.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-don-t-stop-the-music-von-rihanna-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-don-t-stop-the-music-testo-rihanna-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-don-t-stop-the-music-de-rihanna-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-don-t-stop-the-music-de-rihanna-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-don-t-stop-the-music-de-rihanna-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-don-t-stop-the-music-песни-rihanna-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-don-t-stop-the-music-piosenki-rihanna-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/dont-stop-the-music/1441154435?i=1441154439&uo=4"
+        },
+        {
+            "rank": 37,
+            "title": "Training Season",
+            "artist": "Dua Lipa",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-training-season-lyrics-dua-lipa.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-training-season-lyrics-dua-lipa.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-training-season-von-dua-lipa-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-training-season-testo-dua-lipa-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-training-season-de-dua-lipa-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-training-season-de-dua-lipa-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-training-season-de-dua-lipa-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-training-season-песни-dua-lipa-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-training-season-piosenki-dua-lipa-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/training-season/1727526670?i=1727526894&uo=4"
+        },
+        {
+            "rank": 38,
+            "title": "Dai Dai",
+            "artist": "Shakira",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-dai-dai-lyrics-shakira.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-dai-dai-lyrics-shakira.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-dai-dai-von-shakira-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-dai-dai-testo-shakira-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-dai-dai-de-shakira-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-dai-dai-de-shakira-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-dai-dai-de-shakira-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-dai-dai-piosenki-shakira-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/dai-dai/6768469975?i=6768469976&uo=4"
+        },
+        {
+            "rank": 39,
+            "title": "Shape Of You",
+            "artist": "Ed Sheeran",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-shape-of-you-lyrics-ed-sheeran.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-shape-of-you-lyrics-ed-sheeran.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-shape-of-you-von-ed-sheeran-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-shape-of-you-testo-ed-sheeran-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-shape-of-you-de-ed-sheeran-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-shape-of-you-de-ed-sheeran-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-shape-of-you-de-ed-sheeran-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-shape-of-you-песни-ed-sheeran-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-shape-of-you-piosenki-ed-sheeran-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/shape-of-you/1193701079?i=1193701392&uo=4"
+        },
+        {
+            "rank": 40,
+            "title": "Espresso",
+            "artist": "Sabrina Carpenter",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-espresso-lyrics-sabrina-carpenter.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-espresso-lyrics-sabrina-carpenter.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-espresso-von-sabrina-carpenter-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-espresso-testo-sabrina-carpenter-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-espresso-de-sabrina-carpenter-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-espresso-de-sabrina-carpenter-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-espresso-de-sabrina-carpenter-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-espresso-песни-sabrina-carpenter-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-espresso-piosenki-sabrina-carpenter-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/br/album/espresso/1740212432?i=1740212434&uo=4"
+        },
+        {
+            "rank": 41,
+            "title": "Chwila zapomnienia",
+            "artist": "Julia Wieniawa",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-chwila-zapomnienia-lyrics-julia-wieniawa.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-chwila-zapomnienia-lyrics-julia-wieniawa.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-chwila-zapomnienia-piosenki-julia-wieniawa-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/chwila-zapomnienia/6829797991?i=6829797993&uo=4"
+        },
+        {
+            "rank": 42,
+            "title": "Ordinary",
+            "artist": "Alex Warren",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-ordinary-lyrics-alex-warren.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-ordinary-lyrics-alex-warren.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-ordinary-von-alex-warren-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-ordinary-testo-alex-warren-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-ordinary-de-alex-warren-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-ordinary-de-alex-warren-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-ordinary-de-alex-warren-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-ordinary-piosenki-alex-warren-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/ordinary/1793663382?i=1793663645&uo=4"
+        },
+        {
+            "rank": 43,
+            "title": "Levitating",
+            "artist": "Dua Lipa",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-levitating-lyrics-dua-lipa.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-levitating-lyrics-dua-lipa.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-levitating-von-dua-lipa-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-levitating-testo-dua-lipa-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-levitating-de-dua-lipa-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-levitating-de-dua-lipa-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-levitating-de-dua-lipa-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/levitating/1538003494?i=1538003843&uo=4"
+        },
+        {
+            "rank": 44,
+            "title": "Molly",
+            "artist": "PRO8L3M",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-molly-lyrics-pro8l3m.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-molly-lyrics-pro8l3m.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-molly-piosenki-pro8l3m-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/molly/1678486522?i=1678486911&uo=4"
+        },
+        {
+            "rank": 45,
+            "title": "Sexy Bitch (feat. Akon)",
+            "artist": "David Guetta",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-sexy-bitch-feat-akon-lyrics-david-guetta.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-sexy-bitch-feat-akon-lyrics-david-guetta.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-sexy-bitch-feat-akon-von-david-guetta-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-sexy-bitch-feat-akon-testo-david-guetta-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-sexy-bitch-feat-akon-de-david-guetta-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-sexy-bitch-feat-akon-de-david-guetta-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-sexy-bitch-feat-akon-de-david-guetta-tradução-português.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/de/album/sexy-bitch-feat-akon/1715686450?i=1715687117&uo=4"
+        },
+        {
+            "rank": 46,
+            "title": "Janice STFU",
+            "artist": "Drake",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-janice-stfu-lyrics-drake.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-janice-stfu-lyrics-drake.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-janice-stfu-von-drake-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-janice-stfu-testo-drake-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-janice-stfu-de-drake-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-janice-stfu-de-drake-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-janice-stfu-de-drake-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-janice-stfu-песни-drake-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-janice-stfu-piosenki-drake-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/janice-stfu/6769568449?i=6769568596&uo=4"
+        },
+        {
+            "rank": 47,
+            "title": "Golden",
+            "artist": "KPop Demon Hunters Cast",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-golden-lyrics-kpop-demon-hunters-cast.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-golden-lyrics-kpop-demon-hunters-cast.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-golden-von-kpop-demon-hunters-cast-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-golden-testo-kpop-demon-hunters-cast-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-golden-de-kpop-demon-hunters-cast-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-golden-de-kpop-demon-hunters-cast-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-golden-de-kpop-demon-hunters-cast-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-golden-песни-kpop-demon-hunters-cast-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-golden-piosenki-kpop-demon-hunters-cast-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/golden/1820264137?i=1820264150&uo=4"
+        },
+        {
+            "rank": 48,
+            "title": "APT.",
+            "artist": "Rose",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-apt-lyrics-rose.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-apt-lyrics-rose.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-apt-von-rose-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-apt-testo-rose-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-apt-de-rose-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-apt-de-rose-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-apt-de-rose-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/apt/1773452219?i=1773452221&uo=4"
+        },
+        {
+            "rank": 49,
+            "title": "Lush Life",
+            "artist": "Zara Larsson",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-lush-life-lyrics-zara-larsson.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-lush-life-lyrics-zara-larsson.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-lush-life-von-zara-larsson-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-lush-life-testo-zara-larsson-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-lush-life-de-zara-larsson-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-lush-life-de-zara-larsson-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-lush-life-de-zara-larsson-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-lush-life-песни-zara-larsson-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-lush-life-piosenki-zara-larsson-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/lush-life/1201058048?i=1201058113&uo=4"
+        },
+        {
+            "rank": 50,
+            "title": "housewife",
+            "artist": "lovebombing",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-housewife-lyrics-lovebombing.html",
+            "pages": {},
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/housewife/6850335162?i=6850335170&uo=4"
+        },
+        {
+            "rank": 51,
+            "title": "fantazje",
+            "artist": "MIÜ",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-fantazje-lyrics-miu.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-fantazje-lyrics-miu.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-fantazje-piosenki-miu-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/fantazje/1883059574?i=1883059814&uo=4"
+        },
+        {
+            "rank": 52,
+            "title": "BALETY",
+            "artist": "Sycha",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-balety-lyrics-sycha.html",
+            "pages": {},
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/balety/6825809928?i=6825809929&uo=4"
+        },
+        {
+            "rank": 54,
+            "title": "brand new chanel$",
+            "artist": "Slayyyter",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-brand-new-chanel-lyrics-slayyyter.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-brand-new-chanel-lyrics-slayyyter.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-brand-new-chanel-von-slayyyter-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-brand-new-chanel-testo-slayyyter-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-brand-new-chanel-de-slayyyter-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-brand-new-chanel-de-slayyyter-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-brand-new-chanel-de-slayyyter-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-brand-new-chanel-piosenki-slayyyter-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/br/album/brand-new-chanel%24/6793636947?i=6793636948&uo=4"
+        },
+        {
+            "rank": 55,
+            "title": "New Rules",
+            "artist": "Dua Lipa",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-new-rules-lyrics-dua-lipa.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-new-rules-lyrics-dua-lipa.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-new-rules-von-dua-lipa-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-new-rules-testo-dua-lipa-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-new-rules-de-dua-lipa-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-new-rules-de-dua-lipa-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-new-rules-de-dua-lipa-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-new-rules-песни-dua-lipa-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-new-rules-piosenki-dua-lipa-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/new-rules/1228739599?i=1228739609&uo=4"
+        },
+        {
+            "rank": 56,
+            "title": "stupid song",
+            "artist": "Olivia Rodrigo",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-stupid-song-lyrics-olivia-rodrigo.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-stupid-song-lyrics-olivia-rodrigo.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-stupid-song-von-olivia-rodrigo-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-stupid-song-testo-olivia-rodrigo-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-stupid-song-de-olivia-rodrigo-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-stupid-song-de-olivia-rodrigo-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-stupid-song-de-olivia-rodrigo-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-stupid-song-песни-olivia-rodrigo-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-stupid-song-piosenki-olivia-rodrigo-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/stupid-song/1889992111?i=1889992115&uo=4"
+        },
+        {
+            "rank": 57,
+            "title": "Loser",
+            "artist": "Tame Impala",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-loser-lyrics-tame-impala.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-loser-lyrics-tame-impala.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-loser-von-tame-impala-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-loser-testo-tame-impala-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-loser-de-tame-impala-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-loser-de-tame-impala-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-loser-de-tame-impala-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-loser-piosenki-tame-impala-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/de/album/loser/1836226516?i=1836226731&uo=4"
+        },
+        {
+            "rank": 59,
+            "title": "S&M",
+            "artist": "Rihanna",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-s-m-lyrics-rihanna.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-s-m-lyrics-rihanna.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-s-m-von-rihanna-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-s-m-testo-rihanna-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-s-m-de-rihanna-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-s-m-de-rihanna-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-s-m-de-rihanna-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-s-m-песни-rihanna-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-s-m-piosenki-rihanna-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/de/album/s-m/1440895867?i=1440895995&uo=4"
+        },
+        {
+            "rank": 60,
+            "title": "I Just Might",
+            "artist": "Bruno Mars",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-i-just-might-lyrics-bruno-mars.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-i-just-might-lyrics-bruno-mars.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-i-just-might-von-bruno-mars-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-i-just-might-testo-bruno-mars-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-i-just-might-de-bruno-mars-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-i-just-might-de-bruno-mars-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-i-just-might-de-bruno-mars-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/i-just-might/1866732792?i=1866732800&uo=4"
+        },
+        {
+            "rank": 61,
+            "title": "Snowman",
+            "artist": "Sia",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-snowman-lyrics-sia.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-snowman-lyrics-sia.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-snowman-von-sia-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-snowman-testo-sia-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-snowman-de-sia-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-snowman-de-sia-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-snowman-de-sia-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-snowman-песни-sia-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-snowman-piosenki-sia-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/snowman/1440098012?i=1440098017&uo=4"
+        },
+        {
+            "rank": 62,
+            "title": "Kryzysowa narzeczona",
+            "artist": "Lady Pank",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-kryzysowa-narzeczona-lyrics-lady-pank.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-kryzysowa-narzeczona-lyrics-lady-pank.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-kryzysowa-narzeczona-piosenki-lady-pank-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/kryzysowa-narzeczona/1484081246?i=1484081273&uo=4"
+        },
+        {
+            "rank": 63,
+            "title": "ZA KAŻDYM RA2EM",
+            "artist": "Young Multi",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-za-kazdym-ra2em-lyrics-young-multi.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-za-kazdym-ra2em-lyrics-young-multi.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-za-kazdym-ra2em-piosenki-young-multi-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/za-ka%C5%BCdym-ra2em/6836876495?i=6836876496&uo=4"
+        },
+        {
+            "rank": 64,
+            "title": "Stan Deweloperski",
+            "artist": "Cypis",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-stan-deweloperski-lyrics-cypis.html",
+            "pages": {},
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/pl/album/stan-deweloperski/1894999698?i=6762762139&uo=4"
+        },
+        {
+            "rank": 65,
+            "title": "BlackBerry",
+            "artist": "Hellfield",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-blackberry-lyrics-hellfield.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-blackberry-lyrics-hellfield.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-blackberry-piosenki-hellfield-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/pl/album/blackberry/6829760759?i=6829760775&uo=4"
+        },
+        {
+            "rank": 66,
+            "title": "Saudi",
+            "artist": "Tax Free",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-saudi-lyrics-tax-free.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-saudi-lyrics-tax-free.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-saudi-piosenki-tax-free-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/pl/album/saudi/1895190108?i=6763160733&uo=4"
+        },
+        {
+            "rank": 67,
+            "title": "In The End",
+            "artist": "Linkin Park",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-in-the-end-lyrics-linkin-park.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-in-the-end-lyrics-linkin-park.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-in-the-end-von-linkin-park-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-in-the-end-testo-linkin-park-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-in-the-end-de-linkin-park-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-in-the-end-de-linkin-park-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-in-the-end-de-linkin-park-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-in-the-end-песни-linkin-park-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-in-the-end-piosenki-linkin-park-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/in-the-end/590431776?i=590431785&uo=4"
+        },
+        {
+            "rank": 69,
+            "title": "3K (KRESKA KROPKA KRESKA)",
+            "artist": "OG ENZO",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-3k-kreska-kropka-kreska-lyrics-og-enzo.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-3k-kreska-kropka-kreska-lyrics-og-enzo.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-3k-kreska-kropka-kreska-piosenki-og-enzo-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/pl/album/3k-kreska-kropka-kreska/6819265271?i=6819265759&uo=4"
+        },
+        {
+            "rank": 70,
+            "title": "GATSBY",
+            "artist": "SVM!R",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-gatsby-lyrics-svm-r.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-gatsby-lyrics-svm-r.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-gatsby-piosenki-svm-r-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/pl/album/gatsby/6830243931?i=6830244200&uo=4"
+        },
+        {
+            "rank": 71,
+            "title": "Kalinka",
+            "artist": "Majki",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-kalinka-lyrics-majki.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-kalinka-lyrics-majki.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-kalinka-piosenki-majki-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/pl/album/kalinka/1846826410?i=1846826417&uo=4"
+        },
+        {
+            "rank": 72,
+            "title": "Jungle Boyz",
+            "artist": "Malik Montana",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-jungle-boyz-lyrics-malik-montana.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-jungle-boyz-lyrics-malik-montana.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-jungle-boyz-piosenki-malik-montana-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/pl/album/jungle-boyz/1536801069?i=1536801071&uo=4"
+        },
+        {
+            "rank": 73,
+            "title": "Lloret de Mar",
+            "artist": "Mata",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-lloret-de-mar-lyrics-mata.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-lloret-de-mar-lyrics-mata.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-lloret-de-mar-piosenki-mata-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/lloret-de-mar/1768684069?i=1768684070&uo=4"
+        },
+        {
+            "rank": 74,
+            "title": "Just Dance (feat. Colby O'Donis)",
+            "artist": "Lady Gaga",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-just-dance-feat-colby-o-donis-lyrics-lady-gaga.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-just-dance-feat-colby-o-donis-lyrics-lady-gaga.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-just-dance-feat-colby-o-donis-von-lady-gaga-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-just-dance-feat-colby-o-donis-testo-lady-gaga-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-just-dance-feat-colby-o-donis-de-lady-gaga-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-just-dance-feat-colby-o-donis-de-lady-gaga-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-just-dance-feat-colby-o-donis-de-lady-gaga-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-just-dance-feat-colby-o-donis-песни-lady-gaga-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-just-dance-feat-colby-o-donis-piosenki-lady-gaga-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/just-dance-feat-colby-odonis/1476727669?i=1476727861&uo=4"
+        },
+        {
+            "rank": 75,
+            "title": "KAMIKAZE",
+            "artist": "Mata",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-kamikaze-lyrics-mata.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-kamikaze-lyrics-mata.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-kamikaze-piosenki-mata-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/kamikaze/1832044924?i=1832045146&uo=4"
+        },
+        {
+            "rank": 76,
+            "title": "Kwadrat",
+            "artist": "Majki",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-kwadrat-lyrics-majki.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-kwadrat-lyrics-majki.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-kwadrat-piosenki-majki-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/pl/album/kwadrat/1844822075?i=1844822345&uo=4"
+        },
+        {
+            "rank": 77,
+            "title": "Mimo najlepszych chęci",
+            "artist": "Vito Bambino",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-mimo-najlepszych-checi-lyrics-vito-bambino.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-mimo-najlepszych-checi-lyrics-vito-bambino.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-mimo-najlepszych-checi-piosenki-vito-bambino-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/mimo-najlepszych-ch%C4%99ci/6820073380?i=6820073602&uo=4"
+        },
+        {
+            "rank": 78,
+            "title": "Self Aware",
+            "artist": "Temper City",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-self-aware-lyrics-temper-city.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-self-aware-lyrics-temper-city.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-self-aware-von-temper-city-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-self-aware-testo-temper-city-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-self-aware-de-temper-city-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-self-aware-de-temper-city-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-self-aware-de-temper-city-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-self-aware-piosenki-temper-city-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/self-aware/1877803357?i=1877803360&uo=4"
+        },
+        {
+            "rank": 79,
+            "title": "So Easy (To Fall In Love)",
+            "artist": "Olivia Dean",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-so-easy-to-fall-in-love-lyrics-olivia-dean.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-so-easy-to-fall-in-love-lyrics-olivia-dean.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-so-easy-to-fall-in-love-von-olivia-dean-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-so-easy-to-fall-in-love-testo-olivia-dean-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-so-easy-to-fall-in-love-de-olivia-dean-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-so-easy-to-fall-in-love-de-olivia-dean-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-so-easy-to-fall-in-love-de-olivia-dean-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-so-easy-to-fall-in-love-piosenki-olivia-dean-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/so-easy-to-fall-in-love/1817609404?i=1817609507&uo=4"
+        },
+        {
+            "rank": 80,
+            "title": "7 Rings",
+            "artist": "Ariana Grande",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-7-rings-lyrics-ariana-grande.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-7-rings-lyrics-ariana-grande.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-7-rings-von-ariana-grande-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-7-rings-testo-ariana-grande-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-7-rings-de-ariana-grande-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-7-rings-de-ariana-grande-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-7-rings-de-ariana-grande-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-7-rings-песни-ariana-grande-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-7-rings-piosenki-ariana-grande-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/br/album/7-rings/1450330588?i=1450330685&uo=4"
+        },
+        {
+            "rank": 81,
+            "title": "Kosa w chxj",
+            "artist": "Brokies",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-kosa-w-chxj-lyrics-brokies.html",
+            "pages": {},
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/kosa-w-chxj/6851183888?i=6851183890&uo=4"
+        },
+        {
+            "rank": 82,
+            "title": "Only Girl (In The World)",
+            "artist": "Rihanna",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-only-girl-in-the-world-lyrics-rihanna.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-only-girl-in-the-world-lyrics-rihanna.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-only-girl-in-the-world-von-rihanna-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-only-girl-in-the-world-testo-rihanna-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-only-girl-in-the-world-de-rihanna-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-only-girl-in-the-world-de-rihanna-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-only-girl-in-the-world-de-rihanna-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-only-girl-in-the-world-песни-rihanna-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-only-girl-in-the-world-piosenki-rihanna-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/only-girl-in-the-world/1440895867?i=1440896009&uo=4"
+        },
+        {
+            "rank": 83,
+            "title": "Rundki (feat. Diho, Alberto & Bibič)",
+            "artist": "Malik Montana",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-rundki-feat-diho-alberto-bibic-lyrics-malik-montana.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-rundki-feat-diho-alberto-bibic-lyrics-malik-montana.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-rundki-feat-diho-alberto-bibic-piosenki-malik-montana-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/pl/album/rundki-feat-diho-alberto-bibi%C4%8D/1513895317?i=1513895322&uo=4"
+        },
+        {
+            "rank": 84,
+            "title": "Smells Like Teen Spirit",
+            "artist": "Nirvana",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-smells-like-teen-spirit-lyrics-nirvana.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-smells-like-teen-spirit-lyrics-nirvana.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-smells-like-teen-spirit-von-nirvana-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-smells-like-teen-spirit-testo-nirvana-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-smells-like-teen-spirit-de-nirvana-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-smells-like-teen-spirit-de-nirvana-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-smells-like-teen-spirit-de-nirvana-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-smells-like-teen-spirit-песни-nirvana-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-smells-like-teen-spirit-piosenki-nirvana-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/smells-like-teen-spirit/1440783617?i=1440783625&uo=4"
+        },
+        {
+            "rank": 85,
+            "title": "Last Christmas (Single Version)",
+            "artist": "Wham!",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-last-christmas-single-version-lyrics-wham.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-last-christmas-single-version-lyrics-wham.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-last-christmas-single-version-von-wham-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-last-christmas-single-version-testo-wham-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-last-christmas-single-version-de-wham-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-last-christmas-single-version-de-wham-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-last-christmas-single-version-de-wham-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-last-christmas-single-version-piosenki-wham-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/last-christmas-single-version/202117886?i=202117984&uo=4"
+        },
+        {
+            "rank": 86,
+            "title": "dopóki się nie znüdzisz",
+            "artist": "MIÜ",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-dopoki-sie-nie-znudzisz-lyrics-miu.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-dopoki-sie-nie-znudzisz-lyrics-miu.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-dopoki-sie-nie-znudzisz-von-miu-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-dopoki-sie-nie-znudzisz-testo-miu-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-dopoki-sie-nie-znudzisz-de-miu-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-dopoki-sie-nie-znudzisz-de-miu-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-dopoki-sie-nie-znudzisz-de-miu-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-dopoki-sie-nie-znudzisz-песни-miu-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-dopoki-sie-nie-znudzisz-piosenki-miu-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/dop%C3%B3ki-si%C4%99-nie-zn%C3%BCdzisz/1830987250?i=1830987251&uo=4"
+        },
+        {
+            "rank": 87,
+            "title": "Początek (feat. Dawid Podsiadło, Kortez & Krzysztof Zalewski)",
+            "artist": "Męskie Granie Orkiestra",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-poczatek-feat-dawid-podsiadlo-kortez-krzysztof-zalewski-lyrics-meskie-granie-orkiestra.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-poczatek-feat-dawid-podsiadlo-kortez-krzysztof-zalewski-lyrics-meskie-granie-orkiestra.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-poczatek-feat-dawid-podsiadlo-kortez-krzysztof-zalewski-piosenki-meskie-granie-orkiestra-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/pocz%C4%85tek-feat-dawid-podsiad%C5%82o-kortez-krzysztof-zalewski/1501148300?i=1501148303&uo=4"
+        },
+        {
+            "rank": 88,
+            "title": "DtMF",
+            "artist": "Bad Bunny",
+            "original_language": "es",
+            "lyrics_url": "https://lyricsfeast.com/song-dtmf-lyrics-bad-bunny.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-dtmf-lyrics-bad-bunny.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-dtmf-von-bad-bunny-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-dtmf-testo-bad-bunny-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-dtmf-de-bad-bunny-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-dtmf-de-bad-bunny-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-dtmf-de-bad-bunny-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-dtmf-piosenki-bad-bunny-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/us/album/dtmf/1787022393?i=1787023936&uo=4"
+        },
+        {
+            "rank": 89,
+            "title": "In The Air Tonight",
+            "artist": "Phil Collins",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-in-the-air-tonight-lyrics-phil-collins.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-in-the-air-tonight-lyrics-phil-collins.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/in-the-air-tonight/1076779219?i=1076779225&uo=4"
+        },
+        {
+            "rank": 90,
+            "title": "mori",
+            "artist": "Dawid Podsiadło",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-mori-lyrics-dawid-podsiadlo.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-mori-lyrics-dawid-podsiadlo.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-mori-piosenki-dawid-podsiadlo-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/mori/1648263504?i=1648264111&uo=4"
+        },
+        {
+            "rank": 91,
+            "title": "Dlugość dźwięku samotności",
+            "artist": "Myslovitz",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-dlugosc-dzwieku-samotnosci-lyrics-myslovitz.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-dlugosc-dzwieku-samotnosci-lyrics-myslovitz.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-dlugosc-dzwieku-samotnosci-von-myslovitz-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-dlugosc-dzwieku-samotnosci-testo-myslovitz-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-dlugosc-dzwieku-samotnosci-de-myslovitz-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-dlugosc-dzwieku-samotnosci-de-myslovitz-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-dlugosc-dzwieku-samotnosci-de-myslovitz-tradução-português.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/dlugo%C5%9B%C4%87-d%C5%BAwi%C4%99ku-samotno%C5%9Bci/1511556411?i=1511556424&uo=4"
+        },
+        {
+            "rank": 92,
+            "title": "VHS",
+            "artist": "PRO8L3M",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-vhs-lyrics-pro8l3m.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-vhs-lyrics-pro8l3m.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-vhs-piosenki-pro8l3m-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/vhs/1678486522?i=1678486530&uo=4"
+        },
+        {
+            "rank": 93,
+            "title": "Czempion (feat. Malik Montana)",
+            "artist": "Kizo",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-czempion-feat-malik-montana-lyrics-kizo.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-czempion-feat-malik-montana-lyrics-kizo.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-czempion-feat-malik-montana-piosenki-kizo-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/czempion-feat-malik-montana/1694537902?i=1694538205&uo=4"
+        },
+        {
+            "rank": 94,
+            "title": "12 to 12",
+            "artist": "sombr",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-12-to-12-lyrics-sombr.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-12-to-12-lyrics-sombr.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-12-to-12-von-sombr-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-12-to-12-testo-sombr-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-12-to-12-de-sombr-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-12-to-12-de-sombr-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-12-to-12-de-sombr-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-12-to-12-песни-sombr-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-12-to-12-piosenki-sombr-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/de/album/12-to-12/1828036634?i=1828036635&uo=4"
+        },
+        {
+            "rank": 95,
+            "title": "WIĘCEJ NIEBA",
+            "artist": "Otsochodzi",
+            "original_language": "pl",
+            "lyrics_url": "https://lyricsfeast.com/song-wiecej-nieba-lyrics-otsochodzi.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-wiecej-nieba-lyrics-otsochodzi.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-wiecej-nieba-piosenki-otsochodzi-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/pl/album/wi%C4%99cej-nieba/6795483322?i=6795483323&uo=4"
+        },
+        {
+            "rank": 96,
+            "title": "Die With A Smile",
+            "artist": "Lady Gaga",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-die-with-a-smile-lyrics-lady-gaga.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-die-with-a-smile-lyrics-lady-gaga.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-die-with-a-smile-von-lady-gaga-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-die-with-a-smile-testo-lady-gaga-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-die-with-a-smile-de-lady-gaga-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-die-with-a-smile-de-lady-gaga-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-die-with-a-smile-de-lady-gaga-tradução-português.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-die-with-a-smile-piosenki-lady-gaga-tekst-po-polsku.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/br/album/die-with-a-smile/1762656724?i=1762656732&uo=4"
+        },
+        {
+            "rank": 97,
+            "title": "Poker Face",
+            "artist": "Lady Gaga",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-poker-face-lyrics-lady-gaga.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-poker-face-lyrics-lady-gaga.html",
+                "de": "https://de.lyricsfeast.com/uebersetzung-poker-face-von-lady-gaga-songtext-deutsch.html",
+                "it": "https://it.lyricsfeast.com/traduzione-poker-face-testo-lady-gaga-tradotto-in-italiano.html",
+                "fr": "https://fr.lyricsfeast.com/paroles-poker-face-de-lady-gaga-traduction-francais.html",
+                "es": "https://es.lyricsfeast.com/letra-poker-face-de-lady-gaga-en-espanol.html",
+                "pt": "https://pt.lyricsfeast.com/letra-poker-face-de-lady-gaga-tradução-português.html",
+                "ru": "https://ru.lyricsfeast.com/перевод-poker-face-песни-lady-gaga-текст-русский.html",
+                "pl": "https://pl.lyricsfeast.com/tłumaczenie-poker-face-piosenki-lady-gaga-tekst-po-polsku.html"
+            },
+            "explicit": true,
+            "apple_music_url": "https://music.apple.com/de/album/poker-face/1476727669?i=1476727864&uo=4"
+        },
+        {
+            "rank": 98,
+            "title": "tylko to, co znasz",
+            "artist": "Dawid Podsiadło",
+            "original_language": null,
+            "lyrics_url": "https://lyricsfeast.com/song-tylko-to-co-znasz-lyrics-dawid-podsiadlo.html",
+            "pages": {},
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/tylko-to-co-znasz/6839270769?i=6839271048&uo=4"
+        },
+        {
+            "rank": 99,
+            "title": "Don't Speak",
+            "artist": "No Doubt",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-don-t-speak-lyrics-no-doubt.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-don-t-speak-lyrics-no-doubt.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/us/album/dont-speak/1440845400?i=1440845557&uo=4"
+        },
+        {
+            "rank": 100,
+            "title": "How Deep Is Your Love",
+            "artist": "Calvin Harris",
+            "original_language": "en",
+            "lyrics_url": "https://lyricsfeast.com/song-how-deep-is-your-love-lyrics-calvin-harris.html",
+            "pages": {
+                "en": "https://lyricsfeast.com/song-how-deep-is-your-love-lyrics-calvin-harris.html"
+            },
+            "explicit": false,
+            "apple_music_url": "https://music.apple.com/pl/album/how-deep-is-your-love/1001677304?i=1001677305&uo=4"
+        }
+    ]
+}
